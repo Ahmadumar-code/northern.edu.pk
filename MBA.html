@@ -1,0 +1,2135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            text-align: center;
+        } */
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            margin-top: 20px;
+            color: #555;
+        } */
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+        
+        
+        .hec-hat-icon {
+        width: 50px;
+        height: auto;
+      }
+      .hec-hat-image img {
+        max-width: 380px;
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;}
+        
+        
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        @media (min-width: 768px) and (max-width: 991px){
+
+            #eng-container {
+                line-height: 1.6;
+                max-width: 700px;
+                margin: 0 auto;
+                padding: 30px;
+                background-color: white;
+            }
+            
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .content{
+                margin-bottom: -150px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+
+            #main-head {
+                font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 14px !important;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              /* margin-left: -46px;
+              width: 308px; */
+              margin-bottom: -150px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .fixed-navbar {
+              border-bottom: 2px solid #3e4095;
+              position: fixed;
+              top: 0;
+              left: 0;
+              background-color: white;
+              padding: 10px 20px;
+              z-index: 1000;
+              margin-top: -30px;
+              margin-left: -30px;
+              width: 115% !important;
+            }
+            
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 20px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+            }
+
+            .apply-para {
+              margin-left: -70px;
+            }
+
+            .apply-para-2 {
+              margin-top: 45px;
+            }
+
+            #admision-form {
+                margin-left: -70px;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            #text-center{
+                text-align: center;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width:  100%;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width:  100%;
+              margin-bottom: -150px;
+            }
+
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+        }   
+        
+        
+        @media (max-width: 400px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 335px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 330px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 380px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 17px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 327px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 318px;
+              margin-bottom: -150px;
+            }
+
+        }  
+
+        @media (max-width:  100%) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 16px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 312px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -11px;
+              width: 310px;
+              margin-bottom: -150px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+        } 
+
+
+        @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+</head>
+<body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <img src="assets1/images/MBA.webp" alt="">
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">2 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">Thesis & Research</li>
+                        <!-- <li class="list-group-item" id="program-list" type="button" data-target="accreditation">Accreditation</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="Teaching-hospital">Teaching Hospital</li> -->
+                        <!-- <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li> -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+<div id="hod-message" class="content mt-3 bottom">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">HoD Message</h2><br />
+
+                    <p class="desc">Welcome to the Department of Business Administration at Northern University.</p>
+                    <div>
+                        <p class="desc">The business world is evolving at an unprecedented pace, and it is imperative to equip future leaders with the knowledge, skills, and ethical foundation required to navigate and excel in this dynamic environment. At the Department of Business Administration, we are committed to fostering academic excellence, innovation, and a culture of critical thinking.
+                        </p>
+                        <p class="desc">Our programs are designed to bridge the gap between theory and practice, providing students with a comprehensive understanding of core business principles while preparing them to address real-world challenges. With a highly qualified faculty, a focus on research and practical learning, and strong industry linkages, we ensure our graduates are well-prepared to contribute meaningfully to the corporate sector, entrepreneurship, and beyond.
+                        </p>
+                        <p class="desc">As the Head of the Department, I am dedicated to creating an environment that inspires academic growth, nurtures talent, and promotes lifelong learning. Whether through our academic offerings, industry collaborations, or research initiatives, we strive to empower our students to become effective leaders and change-makers in their respective fields.
+                        </p>
+                        <p class="desc">Thank you for visiting our department's page. I encourage you to explore our programs and initiatives and look forward to welcoming you to our community of learners and leaders.</p>
+                    </div>
+                </div>
+<div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Thesis or Research in the MBA Program</h2>
+
+            <p class="mb-5 desc">
+                The Thesis and Research component of the Master of Business Administration (MBA) program is the pinnacle of the program, offering students the chance to engage in applied executive research that contributes directly to the fields of business and commerce. This critical stage of the program involves several key aspects:
+            </p>
+
+            <div>
+                <div class="mt-4">            
+                    <h3>Research Topic Selection and Proposal Development:</h3>
+                    <p class="desc">In consultation with their advisors, students select a research or thesis topic based on their professional interests and current industrial trends in business management. They then develop a detailed strategic research proposal that outlines their corporate objectives, business frameworks, methodology, and anticipated contributions to the market.</p>
+                </div>
+                <div class="mt-4">
+                    <h3>Methodology and Data Collection:</h3>
+                    <p class="desc">Students apply advanced qualitative and quantitative research techniques, data analytics, and corporate simulations to explore their chosen topic. Depending on their area of focus, students may use deep-dive case studies, empirical financial modeling, market surveys, or organizational data collection as part of their methodology.</p>
+                </div>
+                <div class="mt-4">
+                    <h3>Thesis Writing and Documentation:</h3>
+                    <p class="desc">The thesis process involves extensive business reporting and academic writing, where students document their strategic journey, explain their methodologies, and present strategic recommendations clearly and concisely. This process includes continuous feedback and revisions in collaboration with senior faculty advisors.</p>
+                </div>
+                <div class="mt-4">
+                    <h3>Oral Defense and Presentation:</h3>
+                    <p class="desc">Upon completion of their thesis, students present and defend their research findings before a panel of corporate experts, faculty members, and peers. The defense assesses their understanding of the management domain, their ability to articulate strategic solutions, and the professional contribution of their findings.</p>
+                </div>
+                <div class="mt-4">
+                    <h3>Publication and Research Contributions:</h3>
+                    <p class="desc">High-quality MBA research and industry whitepapers are strongly encouraged for publication in peer-reviewed business journals or corporate publications. This opportunity helps students establish themselves in the corporate sector and share their innovative solutions with a wider business audience.</p>
+                </div>
+            </div>
+            <br/>
+
+             <p class="mb-5 desc">
+                The thesis and research component of the MBA program is designed to empower students to conduct innovative business research, build advanced leadership expertise in a specialized area, and lay the foundation for future executive roles or entrepreneurial ventures in industry.
+            </p>
+        </div>
+       <div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Degree Description</h1>
+        <p class="desc">
+            The MBA program at Northern University, Nowshera, offers a comprehensive education in business management, strategic decision-making, and leadership development. Our curriculum spans key areas including finance, marketing, human resource management, entrepreneurship, and organizational behavior, with a strong emphasis on case studies, real-world business simulations, and applied research.
+            <br><br>
+            Under the guidance of experienced faculty and industry professionals, students gain the analytical, managerial, and leadership skills needed to succeed in corporate environments, startups, and public sector organizations. Join us to become a dynamic business leader and shape the future of commerce and industry.
+        </p>
+
+        <br/>
+
+        <div class="accordion" id="accordionMBA">
+            
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOneMBA">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseOneMBA" aria-expanded="false" aria-controls="collapseOneMBA">
+                        What career opportunities are available for MBA graduates?
+                    </button>
+                </h2>
+                <div id="collapseOneMBA" class="accordion-collapse collapse" aria-labelledby="headingOneMBA"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">MBA graduates can pursue careers in a wide range of industries, including banking, marketing agencies, consulting firms, and multinational corporations, where they play a key role in strategic planning, organizational management, and business development.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwoMBA">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseTwoMBA" aria-expanded="false" aria-controls="collapseTwoMBA">
+                        How does the MBA program enhance communication skills?
+                    </button>
+                </h2>
+                <div id="collapseTwoMBA" class="accordion-collapse collapse" aria-labelledby="headingTwoMBA"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">The MBA program enhances communication skills by immersing students in real-world business scenarios. Through presentations, group projects, and leadership exercises, students learn to articulate ideas confidently and persuasively.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThreeMBA">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseThreeMBA" aria-expanded="false" aria-controls="collapseThreeMBA">
+                        Are there any research opportunities available for students?
+                    </button>
+                </h2>
+                <div id="collapseThreeMBA" class="accordion-collapse collapse" aria-labelledby="headingThreeMBA"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">Yes, MBA students have access to various research opportunities, including faculty-supervised research projects, business case studies, and applied research in areas such as market analysis and financial modeling.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourMBA">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseFourMBA" aria-expanded="false" aria-controls="collapseFourMBA">
+                        What types of extracurricular activities are offered?
+                    </button>
+                </h2>
+                <div id="collapseFourMBA" class="accordion-collapse collapse" aria-labelledby="headingFourMBA"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">The MBA program offers activities designed to develop leadership, including participation in business case competitions, entrepreneurship challenges, and industry simulation games.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFiveMBA">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseFiveMBA" aria-expanded="false" aria-controls="collapseFiveMBA">
+                        How can students get involved in the MBA program community?
+                    </button>
+                </h2>
+                <div id="collapseFiveMBA" class="accordion-collapse collapse" aria-labelledby="headingFiveMBA"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">Students can get involved through workshops, seminars, and volunteer opportunities. They can also participate in business conferences, leadership societies, and outreach events organized by the university.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</div>
+
+               <div class="col-lg-12 mt-3 bottom">
+            
+            <div id="Teaching-hospital" class="content">
+                <div class="empty"></div>
+                <h1 class="title" id="main-head">Teaching Hospital</h1>
+                <p class="desc">At Northern University, the Department of Allied Health Sciences provides students with more than just classroom learning. 
+                    As part of their studies, students are taken to teaching hospitals for clinical training and hands-on practical experience. This allows 
+                    them to work in real healthcare settings under the guidance of experienced professionals. Through this training, students gain valuable skills, 
+                    build confidence, and prepare to become capable and caring health professionals in their field.
+                </p>
+                <br/>
+            </div>
+            
+            <div class="container my-5">
+              <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue" id="main-head">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                                    
+                                        <p class="desc apply-para apply-para-2">Students with a 16-year Business background like BBA, B.Com (Hons), BS Business Administration, or other equivalent qualifications with a minimum of 45% marks are eligible to apply for this Program </p>
+                                                            <p class="desc apply-para">
+                        Passing marks in NTS/GAT/University Exam.
+                      </p>
+                                </div>
+                            </div>
+
+                             <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue" id="apply-head">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc apply-para">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                        <p class="desc apply-para">•	Bachelors Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue" id="apply-head">2. Campus Visit</p>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Selection</h3>
+                                  <p class="desc apply-para apply-para-2">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            
+                            <div>
+                  <div class="d-flex align-items-center mb-3">
+                    <img
+                      src="assets/img/icon/Hechat (2).webp"
+                      alt="HEC HAT notice icon"
+                      class="me-2 hec-hat-icon"
+                    />
+                    <h3 class="text-start fs-5 blue mb-0">
+                      HEC HAT admission notice
+                    </h3>
+                  </div>
+                  <div class="col-lg-8 mt-4 hec-hat-image">
+                    <img
+                      src="assets1/images/HEC HAT.webp"
+                      alt="Advanced research and literary studies - MPhil English program at Northern University"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+                        </div>
+                    </div>
+                </div>
+<div id="credit-hours" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue fee" id="main-head">Degree Requirements (Credit Hours)</h2>
+    <div class="table-responsive">
+     <table class="table table-bordered main-table">
+        <thead>
+            <tr class="table-colored-row">
+                <th class="table-col">Areas</th>
+                <th class="table-col">Courses</th>
+                <th class="table-col">Credit Hours</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="table-row">
+                <td class="table-col"><strong>Core Courses</strong></td>
+                <td class="table-col"><strong>4 </strong></td>
+                <td class="table-col"><strong>12 </strong></td>
+            </tr>
+            <tr class="table-row">
+                <td class="table-col"><strong>Elective/Specialization Courses</strong></td>
+                <td class="table-col"><strong>4 </strong></td>
+                <td class="table-col"><strong>12 </strong></td>
+            </tr>
+            <tr class="table-row">
+                <td class="table-col"><strong>Thesis/Two Courses</strong></td>
+                <td class="table-col"><strong>- </strong></td>
+                <td class="table-col"><strong>06 </strong></td>
+            </tr>
+            <tr class="table-row">
+                <td class="table-col" colspan="3">
+                    <strong>Master of Business Administration – MBA- 30 Credit Hours</strong><br>
+                    
+                </td>
+            </tr>
+        </tbody>
+
+    </table>
+    </div>
+</div>
+
+
+  <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue" id="main-head">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                                    
+                                        <p class="desc apply-para apply-para-2">Students with 16 years Non-Business background like BS, BE, MBBS, MA, M.Sc, Law and other equivalent qualification with minimum 45% marks are eligible to apply for this Program.</p>
+                                        <!-- <p class="desc apply-para">Passing marks in NTS/GAT/University Exam.</p> -->
+                                </div>
+                            </div>
+
+                             <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue" id="apply-head">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc apply-para">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                        <p class="desc apply-para">•	Bachelors Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue" id="apply-head">2. Campus Visit</p>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Selection</h3>
+                                  <p class="desc apply-para apply-para-2">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                               <div id="accreditation" class="content mt-3 bottom">
+    
+    <div>
+        <h2 class="title blue" id="main-head">Accreditation</h2>
+        
+        <p class="desc">
+            The <strong>BS Surgical Technology</strong> degree is accredited by the <strong>Allied Health Professionals Council (AHPC)</strong>.
+        </p>
+       <div class="mt-3 text-center">
+    <img src="assets/img/MBA.webp" alt="AHPC Logo" style="max-width: 150px;">
+</div>
+    </div>
+</div>
+
+      <div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <!-- <p class="desc" style="color: #3e4095;">MBA Program</p> -->
+
+    <!-- Responsive Table Wrapper -->
+    <div class="table-responsive">
+        <table class="table table-bordered main-table">
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Semester</th>
+                    <th>Academic Term</th>
+                    <th>Tuition Fee</th>
+                    <th>Admission Fee</th>
+                    <th>Extracurricular Fees</th>
+                    <th>Total Payable</th>
+                </tr>
+            </thead>
+            <tbody>
+                   <tr>
+                    <td rowspan="2" style="vertical-align: middle; text-align: center;">MBA</td>
+                    <td>1st Semester</td>
+                    <td>Fall 2026</td>
+                    <td>50,000</td>
+                    <td>16,000</td>
+                    <td>1000</td>
+                    <td>67,000</td>
+                </tr>
+                <tr>
+                    <!--<td>MBA</td>-->
+                    <td>2nd & 3rd Semester</td>
+                    <td>Spring 2026<br>Fall 2025<br></td>
+                    <td>50,000</td>
+                    <td>-</td>
+                    <td>1000</td>
+                    <td>51,000</td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+             
+                <li>A fee increment of 10–15% may be applied at the beginning of next academic year</li>
+                
+            </ul>
+        </p>
+    </div>
+</div>
+
+        <div id="PLOs" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Learning Outcomes</h2><br />
+    <p class="desc">Upon successful completion of the MBA program, graduates will be able to:</p><br>
+
+    <div>
+        <div>
+            <p><strong class="blue">1. Demonstrate Strategic and Analytical Thinking:</strong></p>
+            <p class="desc ms-4">Analyze complex business scenarios and develop effective strategies using critical thinking and problem-solving skills.</p>
+        </div><br>
+
+        <div>
+            <p><strong class="blue">2. Apply Core Business Knowledge:</strong></p>
+            <p class="desc ms-4">Utilize knowledge of finance, marketing, management, operations, and economics to make sound business decisions.</p>
+        </div><br>
+
+        <div>
+            <p><strong class="blue">3. Exhibit Leadership and Team Management Skills:</strong></p>
+            <p class="desc ms-4">Demonstrate the ability to lead diverse teams, manage conflict, and inspire organizational growth through effective leadership practices.</p>
+        </div><br>
+
+        <div>
+            <p><strong class="blue">4. Practice Ethical and Social Responsibility:</strong></p>
+            <p class="desc ms-4">Understand and apply ethical principles in business decision-making while promoting sustainability and corporate social responsibility.</p>
+        </div><br>
+
+        <div>
+            <p><strong class="blue">5. Utilize Data for Informed Decision-Making:</strong></p>
+            <p class="desc ms-4">Interpret business data and analytics to make evidence-based decisions that improve organizational performance.</p>
+        </div><br>
+
+        <div>
+            <p><strong class="blue">6. Communicate Effectively in Business Settings:</strong></p>
+            <p class="desc ms-4">Deliver clear, concise, and impactful messages through written reports, presentations, and interpersonal communication.</p>
+        </div><br>
+
+        <div>
+            <p><strong class="blue">7. Manage Innovation and Change:</strong></p>
+            <p class="desc ms-4">Implement innovative solutions and effectively manage organizational change in dynamic business environments.</p>
+        </div><br>
+
+        <div>
+            <p><strong class="blue">8. Demonstrate Global Business Awareness:</strong></p>
+            <p class="desc ms-4">Understand the implications of global economic trends, international trade, and cross-cultural management in business decisions.</p>
+        </div><br>
+
+        <div>
+            <p><strong class="blue">9. Develop Entrepreneurial Skills:</strong></p>
+            <p class="desc ms-4">Create and evaluate business plans, identify new opportunities, and apply entrepreneurial principles to real-world ventures.</p>
+        </div><br>
+
+        <div>
+            <p><strong class="blue">10. Engage in Lifelong Learning and Professional Development:</strong></p>
+            <p class="desc ms-4">Pursue ongoing learning, attend professional seminars, and stay updated with industry trends to enhance business expertise.</p>
+        </div>
+    </div>
+</div>
+
+<div id="4-year-timetable" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">2 Year Plan</h2><br/>
+    <p class="desc">
+        Two-year standardized Scheme of Studies for MBA (Relevant 16 Years Education) is given below
+    </p>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 1</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 1</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="table-body text-center">
+                <tr>
+                    <td>1</td>
+                    <td>Strategic Business Management</td>
+                    <td>AMG769</td>
+                    <td>3 (3-0)</td>
+                    
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Strategic Marketing</td>
+                    <td>AMG804</td>
+                    <td>3 (3-0)</td>
+                    
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Elective/Specialization I</td>
+                    <td>AMG-XXX</td>
+                    <td>3 (3-0)</td>
+                    
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Elective/Specialization II</td>
+                    <td>AMG-XXX</td>
+                    <td>3 (3-0)</td>
+                    
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (12)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 2</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>Advanced Research Methodology</td>
+                    <td>AMG805</td>
+                    <td>3 (3-0)</td>
+                    
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Strategic Finance</td>
+                    <td>AMG806</td>
+                    <td>3 (3-0)</td>
+                    
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Elective/Specialization III</td>
+                    <td>AMG-XXX</td>
+                    <td>3 (3-0)</td>
+                    
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Elective/Specialization IV</td>
+                    <td>AMG-XXX</td>
+                    <td>3 (3-0)</td>
+                    
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (12)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+
+                        <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 2</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 3 & 4</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>Thesis/Two Specialized Course</td>
+                    <td>AMG899</td>
+                    <td>6 (0-18)</td>
+                    
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (6)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+
+    
+    <!-- <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 2</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 4</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>Thesis/Specialized Course</td>
+                    <td>AMG899</td>
+                    <td>6 (0-18)</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (6)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div> -->
+
+    <!-- Adding Elective/Specialization Courses Section -->
+    <h2 class="title blue mt-5">Elective/Specialization Courses </h2>
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Specialization</td>
+                <td>Course Code</td>
+                <td>Course Title</td>
+                <td>Credits</td>
+            </tr>
+            
+            <!-- Marketing Specialization -->
+            <tr>
+                <td colspan="7" class="specialization-heading">Marketing</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Marketing</td>
+                <td>AMG709</td>
+                <td>Brand Management</td>
+                <td>3 (3-0)</td>
+                
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Marketing</td>
+                <td>AMG720</td>
+                <td>Social, Nonprofit and Public Sector Marketing</td>
+                <td>3 (3-0)</td>
+                
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Marketing</td>
+                <td>AMG727</td>
+                <td>Negotiation & Persuasion</td>
+                <td>3 (3-0)</td>
+               
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Marketing</td>
+                <td>AMG729</td>
+                <td>Marketing in Service Sector</td>
+                <td>3 (3-0)</td>
+                
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Marketing</td>
+                <td>AMG733</td>
+                <td>Practices in Marketing Research</td>
+                <td>3 (3-0)</td>
+               
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Marketing</td>
+                <td>AMG802</td>
+                <td>Advances in Integrated Marketing Communication</td>
+                <td>3 (3-0)</td>
+               
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>Marketing</td>
+                <td>AMG734</td>
+                <td>Strategic Marketing</td>
+                <td>3 (3-0)</td>
+              
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>Marketing</td>
+                <td>AMG735</td>
+                <td>Marketing & Event Management</td>
+                <td>3 (3-0)</td>
+              
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>Marketing</td>
+                <td>AMG736</td>
+                <td>Retail Management</td>
+                <td>3 (3-0)</td>
+             
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>Marketing</td>
+                <td>AMG737</td>
+                <td>Marketing of IT & Telecom Products</td>
+                <td>3 (3-0)</td>
+              
+            </tr>
+            <tr>
+                <td>11</td>
+                <td>Marketing</td>
+                <td>AMG738</td>
+                <td>Marketing Services</td>
+                <td>3 (3-0)</td>
+               
+            </tr>
+            <tr>
+                <td>12</td>
+                <td>Marketing</td>
+                <td>AMG740</td>
+                <td>Agricultural Marketing</td>
+                <td>3 (3-0)</td>
+               
+            </tr>
+            <tr>
+                <td>13</td>
+                <td>Marketing</td>
+                <td>AMG741</td>
+                <td>Advertising & Promotion Management</td>
+                <td>3 (3-0)</td>
+               
+            </tr>
+            <tr>
+                <td>14</td>
+                <td>Marketing</td>
+                <td>AMG742</td>
+                <td>Consumer Behavior & Marketing</td>
+                <td>3 (3-0)</td>
+                
+            </tr>
+            <tr>
+                <td>15</td>
+                <td>Marketing</td>
+                <td>AMG743</td>
+                <td>Sales Force Management</td>
+                <td>3 (3-0)</td>
+               
+            </tr>
+            <tr>
+                <td>16</td>
+                <td>Marketing</td>
+                <td>AMG744</td>
+                <td>Industrial marketing</td>
+                <td>3 (3-0)</td>
+              
+            </tr>
+            <tr>
+                <td>17</td>
+                <td>Marketing</td>
+                <td>AMG745</td>
+                <td>Export Marketing</td>
+                <td>3 (3-0)</td>
+                
+            </tr>
+            <tr>
+                <td>18</td>
+                <td>Marketing</td>
+                <td>AMG746</td>
+                <td>International Marketing</td>
+                <td>3 (3-0)</td>
+               
+            </tr>
+            <tr>
+                <td>19</td>
+                <td>Marketing</td>
+                <td>AMG748</td>
+                <td>Seminars in Marketing</td>
+                <td>3 (3-0)</td>
+                
+            </tr>
+            <tr>
+                <td>20</td>
+                <td>Marketing</td>
+                <td>AMG749</td>
+                <td>New Product Development</td>
+                <td>3 (3-0)</td>
+                
+            </tr>
+            <tr>
+                <td>21</td>
+                <td>Marketing</td>
+                <td>AMG750</td>
+                <td>Media & Communication</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>22</td>
+                <td>Marketing</td>
+                <td>AMG760</td>
+                <td>International Trade</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>23</td>
+                <td>Marketing</td>
+                <td>AMG795</td>
+                <td>Supply Chain Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            
+            <!-- Banking & Finance Specialization -->
+            <tr>
+                <td colspan="7" class="specialization-heading">Banking & Finance</td>
+            </tr>
+            <tr>
+                <td>24</td>
+                <td>Banking & Finance</td>
+                <td>AMG706</td>
+                <td>Laws and Income Tax Applications</td>
+                <td>3 (3-0)</td>
+                
+            </tr>
+            <tr>
+                <td>25</td>
+                <td>Banking & Finance</td>
+                <td>AMG707</td>
+                <td>Corporate Governance</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>26</td>
+                <td>Banking & Finance</td>
+                <td>AMG708</td>
+                <td>Financial Risk Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>27</td>
+                <td>Banking & Finance</td>
+                <td>AMG714</td>
+                <td>Credit Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>28</td>
+                <td>Banking & Finance</td>
+                <td>AEC725</td>
+                <td>Public Finance</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>29</td>
+                <td>Banking & Finance</td>
+                <td>AMG726</td>
+                <td>Merger Acquisition & Bankruptcy</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>30</td>
+                <td>Banking & Finance</td>
+                <td>AMG751</td>
+                <td>Analysis & Valuation using Fin Statement</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>31</td>
+                <td>Banking & Finance</td>
+                <td>AMG752</td>
+                <td>Investment Banking</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>32</td>
+                <td>Banking & Finance</td>
+                <td>AMG753</td>
+                <td>Banking Operation & Procedures</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>33</td>
+                <td>Banking & Finance</td>
+                <td>AMG754</td>
+                <td>Advance Accounts</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>34</td>
+                <td>Banking & Finance</td>
+                <td>AMG755</td>
+                <td>Management of Financial Institutes</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>35</td>
+                <td>Banking & Finance</td>
+                <td>AMG756</td>
+                <td>Taxation & Auditing</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>36</td>
+                <td>Banking & Finance</td>
+                <td>AMG757</td>
+                <td>Banking & Money Control</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>37</td>
+                <td>Banking & Finance</td>
+                <td>AMG758</td>
+                <td>Seminars in Finance</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>38</td>
+                <td>Banking & Finance</td>
+                <td>AMG759</td>
+                <td>Corporate Finance</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>39</td>
+                <td>Banking & Finance</td>
+                <td>AMG775</td>
+                <td>Islamic Banking</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>40</td>
+                <td>Banking & Finance</td>
+                <td>AMG776</td>
+                <td>Portfolio Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>41</td>
+                <td>Banking & Finance</td>
+                <td>AMG777</td>
+                <td>Project Appraisal</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>42</td>
+                <td>Banking & Finance</td>
+                <td>AMG778</td>
+                <td>International Finance</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>43</td>
+                <td>Banking & Finance</td>
+                <td>AMG779</td>
+                <td>Security Stock Analysis</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>44</td>
+                <td>Banking & Finance</td>
+                <td>AMG801</td>
+                <td>Economics Analysis of Financial Performance</td>
+                <td>3 (3-0)</td>
+            </tr>
+            
+            <!-- Management Specialization -->
+            <tr>
+                <td colspan="7" class="specialization-heading">Management</td>
+            </tr>
+            <tr>
+                <td>45</td>
+                <td>Management</td>
+                <td>AMG705</td>
+                <td>Management Science</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>46</td>
+                <td>Management</td>
+                <td>AMG729</td>
+                <td>Quantitative Techniques for Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>47</td>
+                <td>Management</td>
+                <td>AMG762</td>
+                <td>Quality Control</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>48</td>
+                <td>Management</td>
+                <td>AMG763</td>
+                <td>Production Operation Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>49</td>
+                <td>Management</td>
+                <td>AMG764</td>
+                <td>Organizational Theory & Design</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>50</td>
+                <td>Management</td>
+                <td>AMG768</td>
+                <td>Company Law</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>51</td>
+                <td>Management</td>
+                <td>AMG781</td>
+                <td>Comparative Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>52</td>
+                <td>Management</td>
+                <td>AMG782</td>
+                <td>Textile Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>53</td>
+                <td>Management</td>
+                <td>AMG783</td>
+                <td>Managing Organizational change</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>54</td>
+                <td>Management</td>
+                <td>AMG784</td>
+                <td>Industrial Relations</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>55</td>
+                <td>Management</td>
+                <td>AMG785</td>
+                <td>Managerial Policy</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>56</td>
+                <td>Management</td>
+                <td>AMG792</td>
+                <td>Quality Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>57</td>
+                <td>Management</td>
+                <td>AMG794</td>
+                <td>Seminars in Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            
+            <!-- HRM Specialization -->
+            <tr>
+                <td colspan="7" class="specialization-heading">Human Resource Management (HRM)</td>
+            </tr>
+            <tr>
+                <td>58</td>
+                <td>HRM</td>
+                <td>AMG803</td>
+                <td>Human Resource Information Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>59</td>
+                <td>HRM</td>
+                <td>AMG710</td>
+                <td>Performance and Career Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>60</td>
+                <td>HRM</td>
+                <td>AMG715</td>
+                <td>Workforce Diversity Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            </tr>
+            <tr>
+                <td>61</td>
+                <td>HRM</td>
+                <td>AMG716</td>
+                <td>Personnel Resourcing</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>62</td>
+                <td>HRM</td>
+                <td>AMG717</td>
+                <td>Talent Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>63</td>
+                <td>HRM</td>
+                <td>AMG718</td>
+                <td>HRM in Public Sector of Pakistan</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>64</td>
+                <td>HRM</td>
+                <td>AMG719</td>
+                <td>Decision Making and Job Satisfaction</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>65</td>
+                <td>HRM</td>
+                <td>AMG724</td>
+                <td>Anger Management & Personality Development</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>66</td>
+                <td>HRM</td>
+                <td>AMG725</td>
+                <td>Conflict Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>67</td>
+                <td>HRM</td>
+                <td>AMG728</td>
+                <td>Organizational Crisis Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>68</td>
+                <td>HRM</td>
+                <td>AMG730</td>
+                <td>Time and Stress Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>69</td>
+                <td>HRM</td>
+                <td>AMG770</td>
+                <td>Motivation & Leadership</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>70</td>
+                <td>HRM</td>
+                <td>AMG771</td>
+                <td>International HRM</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>71</td>
+                <td>HRM</td>
+                <td>AMG772</td>
+                <td>Employee Relation Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>72</td>
+                <td>HRM</td>
+                <td>AMG773</td>
+                <td>Strategic HRM</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>73</td>
+                <td>HRM</td>
+                <td>AMG774</td>
+                <td>Organizational Development & Change Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>74</td>
+                <td>HRM</td>
+                <td>AMG780</td>
+                <td>Strategic Risk Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>75</td>
+                <td>HRM</td>
+                <td>AMG786</td>
+                <td>Training & Development</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>76</td>
+                <td>HRM</td>
+                <td>AMG787</td>
+                <td>Leadership & Team Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>77</td>
+                <td>HRM</td>
+                <td>AMG788</td>
+                <td>Compensation Management</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>78</td>
+                <td>HRM</td>
+                <td>AMG789</td>
+                <td>Labor Management Relation</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>79</td>
+                <td>HRM</td>
+                <td>AMG790</td>
+                <td>Performance Development & Appraisal</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>80</td>
+                <td>HRM</td>
+                <td>AMG791</td>
+                <td>Human Resource Development</td>
+                <td>3 (3-0)</td>
+            </tr>
+            <tr>
+                <td>81</td>
+                <td>HRM</td>
+                <td>AMG792</td>
+                <td>Cosmopolitan Workforce Diversity</td>
+                <td>3 (3-0)</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+       
+        <!-- <div id="advisors-career" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Academic Advising</h2><br/>
+
+    <p class="desc">Career Opportunities for MBA  Graduates include roles in:</p>
+
+    <div class="mb-5">
+      <div>
+        <div>
+          <p class="desc">• Corporate Management and Leadership</p>
+        </div>
+        <div>
+          <p class="desc">• Consulting Firms</p>
+        </div>
+         <div>
+          <p class="desc">• Financial Services and Banking</p>
+        </div>
+        <div>
+          <p class="desc">• Information Technology and Startups</p>
+        </div>
+        <div>
+          <p class="desc">• Public Sector and Non-Profit Organizations</p>
+        </div>
+        <div>
+          <p class="desc">• Marketing and Sales Departments</p>
+        </div>
+      </div>   
+    </div>
+
+    <div class="mb-5">
+      <div>
+        <div>
+            <p><strong class="strong">Some specific job roles include:</strong></p>
+        </div>
+        <div>
+          <p class="desc">• Project Manager</p>
+        </div>
+        <div>
+          <p class="desc">• Business Analyst</p>
+        </div>
+         <div>
+          <p class="desc">• Operations Manager</p>
+        </div>
+        <div>
+          <p class="desc">• Marketing Manager</p>
+        </div>
+        <div>
+          <p class="desc">• Human Resources Manager</p>
+        </div>
+        <div>
+          <p class="desc">• Management Consultant</p>
+        </div>
+        <div>
+          <p class="desc">• Entrepreneur / Startup Founder</p>
+        </div>
+      </div>   
+    </div>
+</div> -->
+
+<!-- <div id="facilities" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Facilities</h2>
+    <div class="list-unstyled">
+      <p class="mt-2">• Business and Research Labs</p>
+      <p class="mt-2">• Extensive Library and Online Resources</p>
+      <p class="mt-2">• Computer and IT Facilities</p>
+      <p class="mt-2">• Experienced Academic Advisors and Mentors</p>
+      <p class="mt-2">• Career Counseling and Placement Support</p>
+      <p class="mt-2">• Workshops and Seminars on Leadership and Management</p>
+      <p class="mt-2">• Access to Industry Networking Events</p>
+      <p class="mt-2">• Technical and Software Support</p>
+    </div>
+</div> -->
+
+<div id="advisors-career" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Guidance and Professional Development for MBA Students</h2><br/>
+
+    <p class="desc">At Northern University, Nowshera, we recognize that stepping into advanced leadership roles and navigating strategic business decision making requires robust academic and professional steering. Our specialized Advisors and Careers support program for MBA students is meticulously structured to provide corporate level mentorship, advanced strategic resources, and network channels vital for shaping elite business executives.</p>
+
+    <p class="desc">Our experienced career advisors, consisting of senior corporate professionals and academic mentors, are committed to driving your executive milestones. Right from the initial phase of your program, students are integrated into personal corporate readiness networks to align their academic timelines with executive career pursuits. 
+        These highly personalized counseling tracks assist candidates in identifying specialized leadership domains, validating entrepreneurial strategies, and sharpening executive management skills required in high-stakes corporate markets.</p>
+
+    <div class="mb-5">
+        <p class="desc">To ensure our management graduates bridge the gap between academic theory and real-world executive demand, the Advisors and Careers program delivers professional support across key target milestones:</p>
+        <div>
+            <div>
+                <p class="desc"><strong>Advanced Academic & Domain Selection:</strong> Candidates receive dedicated guidance on choosing specializations ranging from corporate finance and digital marketing to human resource frameworks and entrepreneurship initiatives tailored specifically to their long term career benchmarks.</p>
+            </div>
+            <div>
+                <p class="desc"><strong>Executive Career Coaching & Profiling:</strong> We provide executive-level resume auditing, corporate portfolio development, LinkedIn branding strategy, and comprehensive interview practice based on case studies and complex real-world situational leadership challenges.</p>
+            </div>
+            <div>
+                <p class="desc"><strong>Corporate Networking & Market Exposure:</strong> Through executive roundtable meetups, industrial corporate workshops, leadership guest lectures, and real-world business simulation projects, students directly engage with prominent industrial leaders and commerce stakeholders.</p>
+            </div>
+            <div>
+                <p class="desc"><strong>Strategic Placement & Internship Drives:</strong> Our placement advisors actively assist students in landing pivotal internships and corporate jobs across top tier multinational firms, corporate business groups, banking systems, and fast growing public sector entities.</p>
+            </div>
+        </div>   
+    </div>
+
+    <p class="desc">This tactical, industry backed counseling program enables Northern University's MBA students to convert academic knowledge into high impact management choices. By the conclusion of their graduate studies, our professionals stand perfectly equipped to drive innovation and manage large-scale corporate operations, stepping confidently into senior managerial roles, consultancy tracks, startup ventures, and executive leadership pipelines worldwide.</p>
+</div>
+
+<div id="facilities" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Facilities</h2>
+    <div class="d-flex flex-column">
+        <div class="d-flex align-items-start mb-2">
+            <span class="me-2">•</span>
+            <span>Business and Research Labs</span>
+        </div>
+        <div class="d-flex align-items-start mb-2">
+            <span class="me-2">•</span>
+            <span>Extensive Library and Online Resources</span>
+        </div>
+        <div class="d-flex align-items-start mb-2">
+            <span class="me-2">•</span>
+            <span>Computer and IT Facilities</span>
+        </div>
+        <div class="d-flex align-items-start mb-2">
+            <span class="me-2">•</span>
+            <span>Experienced Academic Advisors and Mentors</span>
+        </div>
+        <div class="d-flex align-items-start mb-2">
+            <span class="me-2">•</span>
+            <span>Career Counseling and Placement Support</span>
+        </div>
+        <div class="d-flex align-items-start mb-2">
+            <span class="me-2">•</span>
+            <span>Workshops and Seminars on Leadership and Management</span>
+        </div>
+        <div class="d-flex align-items-start mb-2">
+            <span class="me-2">•</span>
+            <span>Access to Industry Networking Events</span>
+        </div>
+        <div class="d-flex align-items-start mb-2">
+            <span class="me-2">•</span>
+            <span>Technical and Software Support</span>
+        </div>
+    </div>
+</div>
+            </div>
+               </div>
+
+<!-- ========== Custom NU Accordion for MBA FAQ ========== -->
+<style>
+  .nu-accordion{width:100%; border:1px solid #ddd; border-radius:8px; overflow:hidden}
+  .nu-acc-item + .nu-acc-item{border-top:1px solid #ddd}
+  .nu-acc-button{
+    width:100%; text-align:left; background:#fff; border:0;
+    padding:1rem 1.25rem; cursor:pointer; font-size:1rem; font-weight:600;
+    display:flex; justify-content:space-between; align-items:center;
+  }
+  .nu-acc-button:hover{background:#f7f7f7}
+  .nu-acc-icon{transition:transform .3s ease}
+  .nu-acc-item[aria-expanded="true"] .nu-acc-icon{transform:rotate(45deg)}
+  .nu-acc-panel{
+    max-height:0; overflow:hidden; opacity:0;
+    transition:max-height .3s ease, opacity .25s ease;
+    background:#fff;
+  }
+  .nu-acc-panel-inner{padding:0 1.25rem 1rem}
+  .nu-acc-item[aria-expanded="true"] .nu-acc-panel{opacity:1}
+  .nu-acc-panel p{margin:.25rem 0; font-size:14pt; line-height:1.5}
+</style>
+
+
+<!-- ========== /Custom Accordion ========== -->
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+<script>
+  (function(){
+    const acc = document.getElementById('mbaAccordion');
+    const singleOpen = acc.getAttribute('data-single-open') === 'true';
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other!==item){
+            other.setAttribute('aria-expanded','false');
+            other.querySelector('.nu-acc-panel').style.maxHeight=0;
+          }
+        });
+      }
+      item.setAttribute('aria-expanded', String(!isOpen));
+      const panel = item.querySelector('.nu-acc-panel');
+      panel.style.maxHeight = !isOpen ? panel.scrollHeight+'px' : 0;
+    }
+
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const btn=item.querySelector('.nu-acc-button');
+      btn.addEventListener('click',()=>toggleItem(item));
+    });
+  })();
+</script>
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#3e4095',
+                'color': 'white'
+            });
+    
+            // Delay before smooth scroll to the degree-desc content on page load
+            // setTimeout(function() {
+            //     $('html, body').animate({
+            //         scrollTop: $("#degree-desc").offset().top
+            //     }, {
+            //         duration: 300, // Adjusted duration
+            //         easing: 'swing'
+            //     });
+            // }, 500); // 500 milliseconds delay
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                    'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#3e4095',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+            
+            
+            let currentOpenItem = null;
+            document.querySelectorAll('#accordionMBA .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                            const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Reset all buttons and panels first
+                    document.querySelectorAll('#accordionMBA .accordion-button').forEach(btn => {
+                        btn.classList.add('collapsed');
+                        btn.setAttribute('aria-expanded', 'false');
+                    });
+                    document.querySelectorAll('#accordionMBA .accordion-collapse').forEach(item => {
+                        item.classList.remove('show');
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        });
+    </script>
+    
+    
+    
+
+    
+
+</html>

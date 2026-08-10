@@ -1,0 +1,1900 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        h4 {
+            text-align: center;
+        }
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2,
+        h3 {
+            text-align: center;
+            color: #333;
+        }
+
+        h4 {
+            margin-top: 20px;
+            color: #555;
+        }
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+        
+        
+        .hec-hat-icon {
+        width: 50px;
+        height: auto;
+      }
+      .hec-hat-image img {
+        max-width: 380px;
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;}
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+        }
+
+
+        @media (min-width: 768px) and (max-width: 991px){
+
+            #eng-container {
+                line-height: 1.6;
+                max-width: 700px;
+                margin: 0 auto;
+                padding: 30px;
+                background-color: white;
+            }
+            
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            .content {
+              margin-bottom: -130px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+
+            #main-head {
+                font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 14px !important;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-bottom: -130px;
+              /* margin-left: -46px;
+              width: 308px; */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .fixed-navbar {
+              border-bottom: 2px solid #3e4095;
+              position: fixed;
+              top: 0;
+              left: 0;
+              background-color: white;
+              padding: 10px 20px;
+              z-index: 1000;
+              margin-top: -30px;
+              margin-left: -30px;
+              width: 115% !important;
+            }
+            
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            #admin-sub-head {
+              font-size: 20px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+            }
+
+            .apply-para {
+              margin-left: -70px;
+            }
+
+            .apply-para-2 {
+              margin-top: 45px;
+            }
+
+            #admision-form {
+                margin-left: -70px;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            #text-center{
+                text-align: center;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width:  100%;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width:  100%;
+              margin-bottom: -130px;
+            }
+
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+        }   
+        
+        
+        @media (max-width: 400px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 335px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 330px;
+              margin-bottom: -130px;
+            }
+        }  
+
+        @media (max-width: 380px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 17px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 327px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 318px;
+              margin-bottom: -130px;
+            }
+        }  
+
+        @media (max-width:  100%) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 16px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 312px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -11px;
+              width: 310px;
+              margin-bottom: -130px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+        } 
+
+        @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width:  100%) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+</head>
+<body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <!--<h3>Software Engineering</h3>-->
+                <img src="assets1/images/MPhil_Education.webp" alt="MPhil Education program - Advanced research and academic training in education at Northern University">
+
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">2 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+      <div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Degree Description</h1>
+        <p class="desc">
+            This two-year degree program prepares students to carry out independent research in Education. The program builds on core areas of educational sciences, such as modern teaching methodology and techniques.
+            <br><br>
+            The curriculum is designed to train students in curriculum development, educational planning, philosophy, measurement, and psychology. Students gain hands-on experience in data gathering and analysis to form and justify research hypotheses.
+            <br><br>
+            Whether you aim for an academic career or a specialized role in educational management, this program provides the flexible option to choose between a research thesis or a coursework-only track.
+        </p>
+        <br/>
+
+        <div class="accordion" id="accordionMPhilEducation">
+            
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingEligibility">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseEligibility" aria-expanded="false" aria-controls="collapseEligibility">
+                        What are the eligibility criteria for the MPhil Education program?
+                    </button>
+                </h2>
+                <div id="collapseEligibility" class="accordion-collapse collapse" aria-labelledby="headingEligibility"
+                    >
+                    <div class="accordion-body">    
+                        <p class="desc">
+                            Applicants must have secured at least a second division or equivalent qualification in MEd or MSc/MA in Education. Candidates holding a second division or higher in MA/MSc or any other 16 years of schooling in a different subject are also eligible; however, they will be required to complete a deficiency course of 9 credit hours. In addition, all applicants must obtain passing marks in NTS, GAT, or entrance test conducted by the university.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingCareers">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseCareers" aria-expanded="false" aria-controls="collapseCareers">
+                        What career opportunities are available for MPhil education graduates?
+                    </button>
+                </h2>
+                <div id="collapseCareers" class="accordion-collapse collapse" aria-labelledby="headingCareers"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">
+                            <strong>Academic positions:</strong> Lecturer or assistant professor, educational researcher.<br>
+                            <strong>Administrative roles:</strong> Curriculum developer, education policy analyst, school principal, or academic coordinator.<br>
+                            <strong>Specialized fields:</strong> Educational consultant, instructional designer, assessment specialist, or program evaluator in NGOs, government agencies.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingStudyAreas">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseStudyAreas" aria-expanded="false" aria-controls="collapseStudyAreas">
+                        What areas of study are included in this program?
+                    </button>
+                </h2>
+                <div id="collapseStudyAreas" class="accordion-collapse collapse" aria-labelledby="headingStudyAreas"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">
+                            The program covers modern teaching methodologies, curriculum development, educational planning & Policies, Research Methodologies, educational measurement and evaluation & different perspectives of Teacher education.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingResearch">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseResearch" aria-expanded="false" aria-controls="collapseResearch">
+                        How are students trained in research during the program?
+                    </button>
+                </h2>
+                <div id="collapseResearch" class="accordion-collapse collapse" aria-labelledby="headingResearch"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">
+                            Students are trained in data collection and analysis techniques, enabling them to develop, test, and justify research hypotheses effectively.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThesis">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseThesis" aria-expanded="false" aria-controls="collapseThesis">
+                        Is there an option between thesis and coursework?
+                    </button>
+                </h2>
+                <div id="collapseThesis" class="accordion-collapse collapse" aria-labelledby="headingThesis"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">
+                            Students have the option to complete their degree either by undertaking research work/thesis or by opting for a coursework-only track. In both cases, the duration of the MPhil program remains two years.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+            <div class="container my-5">
+                <div id="hod-message" class="content" class="content mt-3 bottom">
+                    <div class="empty"></div>
+                    <h1 class="title" id="main-head">HoD Message</h1><br />
+
+                    <p class="desc">Welcome to the Department of Education</p>
+            
+                    <!-- <h3 style="font-size: 20px; text-align: left;color: #3e4095;" class="title">Demonstrate a robust command of diverse
+                        programming languages</h3> -->
+                    <div>
+                        <p class="desc">I am honored to lead this department, a vibrant community of educators and scholars dedicated to advancing the field of education. We cultivate an environment where students and faculty thrive, innovate, and make significant contributions.
+                        </p>
+                        <p class="desc">We firmly believe in the power of education to transform lives. Our mission is to equip our students with the knowledge, skills, and passion to excel as educators, leaders, and change-makers in a globalized world. Through rigorous coursework, engaging learning experiences, and a strong emphasis on research, we prepare our students for the evolving demands of education.
+                        </p>
+                        <p class="desc">Whether you are a prospective student eager to join our community or a valued member of our academic family, we encourage you to explore the diverse opportunities for growth and engagement within our department. Together, let us work to positively impact education locally and globally.
+                        </p>
+                        <p class="desc">I eagerly anticipate the remarkable contributions each of you will make to the future of education.</p>
+                    </div>
+                </div>
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h1 class="title" id="main-head">Admission Requirements</h1>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Eligibility criteria icon - Admission requirements at Northern University">
+                                <div>
+                                    <h5>Eligibility Criteria</h5>
+                                    <div class="custom-list">
+                                      <p class="desc  apply-para apply-para-2">Second division or higher in MEd or MSc/MA in Education
+                                        <p class="desc  apply-para">Second division or higher in MA/MSc/16 Years Schooling in any other Subject. However, these candidates will undertake a deficiency course of 09 credit hour</p></p>
+                                        <p class="desc  apply-para">Passing marks in NTS/GAT/University Exam.</p>
+                                    </div>    
+                                </div>
+                            </div>
+
+                             <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission procedure icon - Step-by-step admission process at Northern University">
+                                <div>
+                                    <h5 id="admin-sub-head">Procedure for Admission</h5>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue" id="apply-head">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc apply-para">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                        <p class="desc apply-para">•	Bachelors Result Card</p>
+                                                    </div>
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue" id="apply-head">2. Campus Visit</p>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Selection process icon - Final selection criteria for university admission">
+                                <div>
+                                    <h5>Selection</h5>
+                                  <p class="desc apply-para apply-para-2">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            
+                            <div>
+                  <div class="d-flex align-items-center mb-3">
+                    <img
+                      src="assets/img/icon/Hechat (2).webp"
+                      alt="HEC HAT notice icon"
+                      class="me-2 hec-hat-icon"
+                    />
+                    <h3 class="text-start fs-5 blue mb-0">
+                      HEC HAT admission notice
+                    </h3>
+                  </div>
+                  <div class="col-lg-8 mt-4 hec-hat-image">
+                    <img
+                      src="assets1/images/HEC HAT.webp"
+                      alt="Advanced research and literary studies - MPhil English program at Northern University"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+                        </div>
+                    </div>
+                </div>
+            
+         <!-- <div id="credit-hours" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title" id="main-head">Degree Requirements (Credit Hours)</h1>
+            <p class="desc">Students of MPhil Education are required to take the 8 Courses and Thesis to earn 30 credit hours. However, students also have an option to substitute the thesis with 2 additional taught courses</p>
+            <table class="table table-bordered main-table">
+                <thead>
+                    <tr class="table-colored-row">
+                        <th class="table-col">Areas</th>
+                        <th class="table-col">Credit Hours</th>
+                        <th class="table-col">Courses</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td class="table-col">Core Courses</td>
+                        <td class="table-col">21</td>
+                        <td class="table-col">07</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Elective Courses</td>
+                        <td class="table-col">03</td>
+                        <td class="table-col">01</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Thesis / Two Elective Courses</td>
+                        <td class="table-col">06</td>
+                        <td class="table-col">02</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Totals</strong></td>
+                        <td><strong>30</strong></td>
+                        <td><strong>10</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+         </div> -->
+
+
+            <div id="credit-hours" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title" id="main-head">Degree Requirements (Credit Hours)</h1>
+            <p class="desc">Students of MPhil Education are required to take the 10 Courses and Thesis to earn 32 credit hours.</p>
+            <table class="table table-bordered main-table">
+                <thead>
+                    <tr class="table-colored-row">
+                        <th class="table-col">Areas</th>
+                        <th class="table-col">Credit Hours</th>
+                        <th class="table-col">Courses</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td class="table-col">Major Courses</td>
+                        <td class="table-col">12</td>
+                        <td class="table-col">04</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Specialization / Elective Courses</td>
+                        <td class="table-col">12</td>
+                        <td class="table-col">04</td>
+                    </tr> 
+                    <tr class="table-row">
+                        <td class="table-col">General Education</td>
+                        <td class="table-col">02</td>
+                        <td class="table-col">02</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Thesis</td>
+                        <td class="table-col">06</td>
+                        <td class="table-col">-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total</strong></td>
+                        <td><strong>32</strong></td>
+                        <td><strong>10</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+         </div>
+
+
+        <div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <!-- <p class="desc" style="color: #3e4095;">MPhil Education Program</p> -->
+
+    <!-- Responsive Table Wrapper -->
+    <div class="table-responsive">
+        <table class="table table-bordered main-table">
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Semester</th>
+                    <th>Academic Term</th>
+                    <th>Tuition Fee</th>
+                    <th>Admission Fee</th>
+                    <th>Extracurricular Fees</th>
+                    <th>Total Payable</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                   <td rowspan="2" class="text-center align-middle">MPhil Education</td>
+                    <td>1st Semester</td>
+                    <td>Fall 2026</td>
+                    <td>71,500</td>
+                    <td>16,000</td>
+                    <td>1000</td>
+                    <td>88,500</td>
+                </tr>
+                <tr>
+                    <td>2nd-4th Semesters</td>
+                   <td style="white-space: normal; line-height: 1.4;">
+    
+    Spring 2026<br>
+    Fall 2025<br>                   
+  Spring 2025<br>
+  
+  </td>
+                    <td>71,500</td>
+                    <td>-</td>
+                    <td>1000</td>
+                    <td>72,500</td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+             
+                <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>
+                
+              
+            </ul>
+        </p>
+    </div>
+</div>
+
+         <div id="PLOs" class="content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title" id="main-head">Learning Outcomes</h1><br />
+           
+                    <!-- <h3 style="font-size: 20px; text-align: left;color: #3e4095;" class="title">Demonstrate a robust command of diverse
+                        programming languages</h3> -->
+                    <div>
+                        <p class="desc">•	Develop advanced knowledge of educational theories, policies, and practices.</p>
+                        <p class="desc">•	Cultivate critical thinking and analytical skills to evaluate educational challenges.</p>
+                        <p class="desc">•	Conduct independent research using qualitative and quantitative methodologies.</p>
+                        <p class="desc">•	Translate research findings into practical strategies for improving education.</p>
+                        <p class="desc">•	Demonstrate ethical responsibility in educational research and practice.</p>
+                        <p class="desc">•	Foster collaboration and teamwork in educational settings.</p>
+                        <p class="desc">•	Communicate ideas effectively through research presentations and written reports.</p>
+                        <p class="desc">•	Prepare for leadership roles in education, influencing policy and practice.</p>
+                        <p class="desc">•	Apply evidence-based recommendations to improve educational outcomes.</p>
+                    </div>
+         </div>
+
+
+
+<!-- <div id="4-year-timetable" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h1 class="title" id="main-head">2 Year Plan</h1><br/>
+    <p class="desc">
+        Students of MPhil Education are required to take the following 10 Courses and Thesis to earn 32 credit hours. 
+    </p>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr>
+                    <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 1</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.#</td>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Credit Hrs.</td>
+                </tr>
+            </thead>
+            <tbody class="table-body text-center">
+                <tr>
+                    <td>1</td>
+                    <td>HED-XXX</td>
+                    <td>Major Course-I</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>HED-XXX</td>
+                    <td>Major Course-II</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>HED-XXX</td>
+                    <td>Major Course-III</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>HED-XXX</td>
+                    <td>Major Course-IV</td>
+                    <td>3 (3-0)</td>
+                </tr> 
+                <tr>
+                    <td>5</td>
+                    <td>HED-712</td>
+                    <td>Fehm-e-Quran I</td>
+                    <td>1 (0-1)</td>
+                </tr> 
+                <tr>
+                    <td colspan="3"></td> 
+                    <td><strong>13</strong></td>
+                </tr> 
+            </tbody>
+        </table>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <thead>
+                <tr>
+                    <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 2</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.#</td>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Credit Hrs.</td>
+                </tr>
+            </thead>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>HED-XXX</td>
+                    <td>Elective-I</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>HED-XXX</td>
+                    <td>Elective-II</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>HED-XXX</td>
+                    <td>Elective-III</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>HED-XXX</td>
+                    <td>Elective-IV</td>
+                    <td>3 (3-0)</td>
+                </tr> 
+                <tr>
+                    <td>5</td>
+                    <td>HED-713</td>
+                    <td>Fehm-e-Quran II</td>
+                    <td>1 (0-1)</td>
+                </tr> 
+                <tr>
+                    <td colspan="3"></td> 
+                    <td><strong>13</strong></td>
+                </tr> 
+            </tbody>
+        </table>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <thead>
+                <tr>
+                    <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 3</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.#</td>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Credit Hrs.</td>
+                </tr>
+            </thead>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>HED-799</td>
+                    <td>Thesis</td>
+                    <td>3 (3-0)</td>
+                </tr> 
+                <tr>
+                    <td colspan="3"></td> 
+                    <td><strong>03</strong></td>
+                </tr> 
+            </tbody>
+        </table>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <thead>
+                <tr>
+                    <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 4</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.#</td>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Credit Hrs.</td>
+                </tr>
+            </thead>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>HED-799</td>
+                    <td>Thesis</td>
+                    <td>3 (3-0)</td>
+                </tr> 
+                <tr>
+                    <td colspan="3"></td> 
+                    <td><strong>03</strong></td>
+                </tr> 
+            </tbody>
+        </table>
+
+    </div>
+
+    <br/><br/>
+    
+  <h2 class="title mt-4" style="color: #3e4095; font-weight: bold;">Major (Compulsory) Courses</h2>
+
+<div class="table-responsive">
+    <table class="table table-striped table-bordered">
+        <thead>
+            <tr class="table-head">
+                <th>Sr.#</th>
+                <th>Course Code</th>
+                <th>Course Title</th>
+                <th>Cr. Hr.</th>
+            </tr>
+        </thead>
+            <tbody class="table-body">
+                <tr><td>1</td><td>HED-601</td><td>Advanced Research Methods</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-602</td><td>Quantitative Research Methods</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-603</td><td>Qualitative Research Methods</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-604</td><td>Instrument Development</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-605</td><td>Data Analytics</td><td>3 (3-0)</td></tr>
+                <tr><td>6</td><td>HED-606</td><td>IT-Integrated Approaches in Educational Research</td><td>3 (3-0)</td></tr>
+                <tr><td>7</td><td>HED-607</td><td>Research Grant Writing and Proposal Development</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+<h2 class="title mt-5" style="color: #3e4095; font-weight: bold;"> Electives Areas</h2>
+
+<h3 class="subtitle mt-3" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">1. Educational Assessment</h3>
+<div class="table-responsive">
+    <table class="table table-striped table-bordered">
+        <thead>
+            <tr class="table-head">
+                <th>Course Code</th>
+                <th>Course Title</th>
+                <th>Cr. Hr.</th>
+            </tr>
+        </thead>
+            <tbody>
+                <tr><td>HED-616</td><td>Educational Testing and Test Development</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-617</td><td>Classroom Assessment Strategies</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-618</td><td>Foundations of Educational Assessment</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-619</td><td>Educational Assessment in the Digital Age</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-620</td><td>Data-Driven Decision-Making in Assessment</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-621</td><td>Psychometrics and Standardized Testing</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">2. Educational Policy and Planning</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr id="colspan" class="table-head">
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Cr. Hr.</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>HED-626</td><td>Introduction to Educational Policy and Planning</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-627</td><td>Educational Policy and Planning in Pakistan</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-628</td><td>Policy and Planning: Models and Techniques</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-629</td><td>Challenges of Policy Development and Planning</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-630</td><td>Policy and Planning in Comparative Perspective</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-631</td><td>Education Policy and Reform</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">3. Educational Leadership and Management</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr id="colspan" class="table-head">
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Cr. Hr.</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>HED-636</td><td>Foundations of Educational Leadership</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-637</td><td>Leadership Theories and Practices in Education</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-638</td><td>Educational Laws and Policies</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-639</td><td>Human Resource Management in Education</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-640</td><td>Financial Management for School Leaders</td><td>3 (3-0)</td></tr>
+                <tr><td>HED-641</td><td>Educational Planning and Financing</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+    </div> -->
+
+
+    <div id="4-year-timetable" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h1 class="title" id="main-head">2 Year Plan</h1><br/>
+    <p class="desc">
+        Students of MPhil Education are required to take the following 10 Courses and Thesis to earn 32 credit hours. 
+    </p>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr>
+                    <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 1</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.#</td>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Credit Hrs.</td>
+                </tr>
+            </thead>
+            <tbody class="table-body text-center">
+                <tr>
+                    <td>1</td>
+                    <td>HED-XXX</td>
+                    <td>Major Course-I</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>HED-XXX</td>
+                    <td>Major Course-II</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>HED-XXX</td>
+                    <td>Major Course-III</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>HED-XXX</td>
+                    <td>Major Course-IV</td>
+                    <td>3 (3-0)</td>
+                </tr> 
+                <tr>
+                    <td>5</td>
+                    <td>HED-712</td>
+                    <td>Fehm-e-Quran I</td>
+                    <td>1 (0-1)</td>
+                </tr> 
+                <tr>
+                    <td colspan="3"></td> 
+                    <td><strong>13</strong></td>
+                </tr> 
+            </tbody>
+        </table>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <thead>
+                <tr>
+                    <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 2</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.#</td>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Credit Hrs.</td>
+                </tr>
+            </thead>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>HED-XXX</td>
+                    <td>Elective-I</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>HED-XXX</td>
+                    <td>Elective-II</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>HED-XXX</td>
+                    <td>Elective-III</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>HED-XXX</td>
+                    <td>Elective-IV</td>
+                    <td>3 (3-0)</td>
+                </tr> 
+                <tr>
+                    <td>5</td>
+                    <td>HED-713</td>
+                    <td>Fehm-e-Quran II</td>
+                    <td>1 (0-1)</td>
+                </tr> 
+                <tr>
+                    <td colspan="3"></td> 
+                    <td><strong>13</strong></td>
+                </tr> 
+            </tbody>
+        </table>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <thead>
+                <tr>
+                    <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 3</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.#</td>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Credit Hrs.</td>
+                </tr>
+            </thead>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>HED-799</td>
+                    <td>Thesis</td>
+                    <td>3 (3-0)</td>
+                </tr> 
+                <tr>
+                    <td colspan="3"></td> 
+                    <td><strong>03</strong></td>
+                </tr> 
+            </tbody>
+        </table>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <thead>
+                <tr>
+                    <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 4</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.#</td>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Credit Hrs.</td>
+                </tr>
+            </thead>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>HED-799</td>
+                    <td>Thesis</td>
+                    <td>3 (3-0)</td>
+                </tr> 
+                <tr>
+                    <td colspan="3"></td> 
+                    <td><strong>03</strong></td>
+                </tr> 
+            </tbody>
+        </table>
+    </div>
+
+    <br/><br/>
+    
+    <h2 class="title mt-4" style="color: #3e4095; font-weight: bold;">Major (Compulsory) Courses</h2>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <th>Course Code</th>
+                    <th>Course Title</th>
+                    <th>Cr. Hr.</th>
+                </tr>
+            </thead>
+            <tbody class="table-body">
+                <tr><td>1</td><td>HED-601</td><td>Advanced Research Methods</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-602</td><td>Quantitative Research Methods</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-603</td><td>Qualitative Research Methods</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-604</td><td>Instrument Development</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-605</td><td>Data Analytics</td><td>3 (3-0)</td></tr>
+                <tr><td>6</td><td>HED-606</td><td>IT-Integrated Approaches in Educational Research</td><td>3 (3-0)</td></tr>
+                <tr><td>7</td><td>HED-607</td><td>Research Grant Writing and Proposal Development</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="title mt-5" style="color: #3e4095; font-weight: bold;">Electives Areas</h2>
+
+    <!-- 1. Educational Assessment -->
+    <h3 class="subtitle mt-3" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">1. Educational Assessment</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <th>Course Code</th>
+                    <th>Course Title</th>
+                    <th>Cr. Hr.</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>HED-616</td><td>Educational Testing and Test Development</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-617</td><td>Classroom Assessment Strategies</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-618</td><td>Foundations of Educational Assessment</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-619</td><td>Educational Assessment in Digital Age</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-620</td><td>Data-Driven Decision Making in Assessment</td><td>3 (3-0)</td></tr>
+                <tr><td>6</td><td>HED-621</td><td>Psychometrics and Standardized Testing</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 2. Educational Policy and Planning -->
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">2. Educational Policy and Planning</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Cr. Hr.</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>HED-622</td><td>Introduction to Educational Policy and Planning</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-623</td><td>Educational Policy and Planning in Pakistan</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-624</td><td>Policy and Planning: Models and Techniques</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-625</td><td>Challenges of Policy Development and Planning</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-626</td><td>Policy and Planning in Comparative Perspective</td><td>3 (3-0)</td></tr>
+                <tr><td>6</td><td>HED-627</td><td>Education Policy and Reform</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 3. Educational Leadership and Management -->
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">3. Educational Leadership and Management</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Cr. Hr.</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>HED-628</td><td>Foundations of Educational Leadership</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-629</td><td>Leadership Theories and Practices in Education</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-630</td><td>Educational Laws and Policies</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-631</td><td>Human Resource Management in Education</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-632</td><td>Financial Management for School Leaders</td><td>3 (3-0)</td></tr>
+                <tr><td>6</td><td>HED-633</td><td>Educational Planning and Financing</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 4. Curriculum Studies -->
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">4. Curriculum Studies</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Cr. Hr.</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>HED-634</td><td>Curriculum Planning, Design and Implementation</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-635</td><td>Curriculum Evaluation and Assessment</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-636</td><td>Models of Curriculum Development and Evaluation</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-637</td><td>Contemporary Issues in Curriculum Studies</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-638</td><td>Curriculum Change and Innovation</td><td>3 (3-0)</td></tr>
+                <tr><td>6</td><td>HED-639</td><td>Comparative Curriculum Studies</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 5. Educational Technology -->
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">5. Educational Technology</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Cr. Hr.</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>HED-640</td><td>Design & Development of E-Learning</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-641</td><td>Applications of Technology in Education</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-642</td><td>Foundations of Instructional Technology</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-643</td><td>Assessment Techniques and E-Testing</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-644</td><td>Technology Integration in Curriculum</td><td>3 (3-0)</td></tr>
+                <tr><td>6</td><td>HED-645</td><td>Educational Technology: Theory and Practice</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 6. Online and Distance Learning -->
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">6. Online and Distance Learning</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <th>Course Code</th>
+                    <th>Course Title</th>
+                    <th>Cr. Hr.</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>HED-646</td><td>Advanced Distance Education</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-647</td><td>Open and Distance Learning</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-648</td><td>Educational Technology for Distance Education</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-649</td><td>Quality Assurance in Distance Education</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-650</td><td>Management of Distance Education Institutions</td><td>3 (3-0)</td></tr>
+                <tr><td>6</td><td>HED-651</td><td>Online Assessment and Evaluation</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 7. Teacher Professional Development -->
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">7. Teacher Professional Development</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Cr. Hr.</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>HED-652</td><td>Foundations of Teacher Professional Development</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-653</td><td>Reflective Practice and Professional Learning</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-654</td><td>Instructional Coaching and Mentoring</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-655</td><td>Continuing Professional Development Models</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-656</td><td>Teacher Leadership and Educational Change</td><td>3 (3-0)</td></tr>
+                <tr><td>6</td><td>HED-657</td><td>Technology-Enhanced Professional Development</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 8. Education for Sustainable Development -->
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">8. Education for Sustainable Development</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Cr. Hr.</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>HED-658</td><td>Principles and Practices of Education for Sustainable Development</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-659</td><td>Global Citizenship Education and Sustainability</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-660</td><td>Change Management for Sustainable Development</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-661</td><td>Global Challenges and Sustainable Futures</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-662</td><td>Community Engagement and Sustainable Development</td><td>3 (3-0)</td></tr>
+                <tr><td>6</td><td>HED-663</td><td>Sustainability and Development Education</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 9. STEM Education -->
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">9. STEM Education</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Cr. Hr.</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>HED-664</td><td>Foundations of STEM Education</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-665</td><td>Integrated STEM Curriculum Design</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-666</td><td>STEM Teaching Methods</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-667</td><td>Technology-Enhanced STEM Learning</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-668</td><td>Assessment in STEM Education</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 10. Health and Physical Education -->
+    <h3 class="subtitle mt-4" style="font-size: 1.25rem; color: #3e4095; font-weight: 600;">10. Health and Physical Education</h3>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr class="table-head">
+                    <th>Sr.#</th>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Cr. Hr.</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>HED-669</td><td>Advanced Sports Management and Administration</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HED-670</td><td>Sports Nutrition and Dietetics</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HED-671</td><td>Planning and Management of Sports Facilities</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HED-672</td><td>Pedagogical Approaches in Physical Education</td><td>3 (3-0)</td></tr>
+                <tr><td>5</td><td>HED-673</td><td>Advanced Test, Measurement, and Evaluation in Physical Education</td><td>3 (3-0)</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+
+       
+        <div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title" id="main-head">Career and Advisors</h1><br/>
+            <div class="mb-5">
+              <h5 class="mt-2 text-start">Career Opportunities:</h5>
+              <div>
+                <div>
+                  <p class="desc">Graduates of the MPhil in Education program can pursue a variety of careers in the education sector. These include roles in educational research, policy analysis, curriculum development, educational consultancy, and teaching at the higher education level. MPhil graduates may also work in governmental and non-governmental organizations focusing on educational planning, assessment, and implementation.</p>
+                </div>
+                <div>
+                  <p class="desc">Career opportunities are available in educational institutions, international organizations, think tanks, and research centers, where MPhil graduates can contribute to shaping educational policies and practices.</p>
+                </div>
+            </div>   
+            </div>
+
+            <div class="mb-5">
+                <h5 class="mt-2 text-start">Advisors:</h5>
+                <div>
+                    <p class="desc">MPhil students are guided by expert faculty members who provide mentorship and guidance throughout the research process. Faculty advisors assist in developing research questions, selecting appropriate methodologies, and interpreting findings.</p>
+                    <p class="desc">Advisors also support students in formulating their research hypotheses, offering feedback on their work, and helping to refine research proposals.</p>
+                    <p class="desc">Students have the opportunity to engage with a network of academic and professional experts who can advise on various aspects of their research journey, including publication opportunities and conference presentations.</p>
+                </div>
+            </div>
+
+             <div class="mb-5">
+                <h5 class="mt-2 text-start">Thesis or Research:</h5>
+                <div>
+                    <p class="desc">MPhil students are required to complete either a research thesis or, alternatively, can choose to complete their degree with additional coursework in place of a thesis.</p>
+                    <p class="desc">For those opting for the thesis, the research must focus on one of the key areas of education, such as curriculum development, educational psychology, educational planning, or policy analysis. The thesis allows students to conduct in-depth research and contribute new knowledge to the field of education.</p>
+                    <p class="desc">Students are expected to design a study, gather and analyze data using both qualitative and quantitative research methodologies, and present their findings with practical recommendations for the improvement of education systems and practices.</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h1 class="title" id="main-head">Facilities</h1>
+                <div class="list-unstyled">
+                  <p class="mt-2 desc">•	Research Labs</p>
+                  <p class="mt-2 desc">•	Library Resources</p>
+                  <p class="mt-2 desc">•	Computing Facilities</p>
+                  <p class="mt-2 desc">•	Expert Advisors Guidance</p>
+                  <p class="mt-2 desc">•	Publication Assistance</p>
+                  <p class="mt-2 desc">•	Access to equipment</p>
+                  <p class="mt-2 desc">•	Technical Support</p>
+                </div>
+        </div>
+
+        <div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title" id="main-head">Thesis or Research</h1>
+<!-- 
+            <ol>
+                <li style="color: #3e4095; font-weight:700; position: relative; padding-left: 15px;">
+                    <span style="position: absolute; left: 0; color: #3e4095; font-size: 16px;">•</span>
+                        Research-Based Projects
+                </li>
+                <li style="color: #3e4095; font-weight:700; position: relative; padding-left: 15px;">
+                    <span style="position: absolute; left: 0; color: #3e4095; font-size: 16px;">•</span>
+                        App-Based Projects
+                </li>
+            </ol> -->
+
+            <!-- <h3 style="color: #3e4095;">Topic Selection</h3> -->
+            <p class="desc">MPhil students are required to complete either a research thesis or, alternatively, can choose to complete their degree with additional coursework in place of a thesis</p>
+
+            <!-- <h3 style="color: #3e4095;">Proposal Writing</h3> -->
+            <p  class="desc">For those opting for the thesis, the research must focus on one of the key areas of education, such as curriculum development, educational psychology, educational planning, or policy analysis. The thesis allows students to conduct in-depth research and contribute new knowledge to the field of education.</p>
+
+            <p class="desc">Students are expected to design a study, gather and analyze data using both qualitative and quantitative research methodologies, and present their findings with practical recommendations for the improvement of education systems and practices.</p>
+
+            <!-- <ul>
+                <li>
+                    <span>•</span>                 
+                    <p class="desc"><strong>Research and Analysis:</strong>The core part of the project involves conducting research using qualitative, quantitative, or mixed methods depending on the focus (literature, linguistics, or applied linguistics).</p>
+                </li>
+                <li>
+                    <span>•</span>
+                    <p class="desc"><strong>Project Writing:</strong>The final project is compiled in a thesis format, adhering to academic standards, including an introduction, literature review, methodology, analysis, conclusion, and references.</p>
+                </li>
+                <li>
+                    <span>•</span>
+                    <p class="desc"><strong>Presentation/Viva:</strong>After submission, students defend their thesis through a presentation in front of a panel.</p>
+                </li>
+            </ul>
+            <br/> -->
+        </div>
+</div>
+</div>
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+   <script>
+  (function(){
+    const acc = document.getElementById('nuAccordion');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+      if(expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    }
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      const btn = item.querySelector('.nu-acc-button');
+      const panel = item.querySelector('.nu-acc-panel');
+
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other !== item){
+            other.setAttribute('aria-expanded','false');
+            const b = other.querySelector('.nu-acc-button');
+            const p = other.querySelector('.nu-acc-panel');
+            b.setAttribute('aria-expanded','false');
+            setMaxHeight(p,false);
+          }
+        });
+      }
+
+      item.setAttribute('aria-expanded', String(!isOpen));
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      setMaxHeight(panel, !isOpen);
+    }
+
+    // Init
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const panel = item.querySelector('.nu-acc-panel');
+      setMaxHeight(panel, false);
+      // Enable keyboard: Enter/Space
+      const btn = item.querySelector('.nu-acc-button');
+      btn.addEventListener('click', ()=>toggleItem(item));
+      btn.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          toggleItem(item);
+        }
+      });
+    });
+
+    // Optional: open from hash (#nu-panel-3)
+    const hash = location.hash && document.querySelector(location.hash);
+    if(hash && hash.classList.contains('nu-acc-panel')){
+      const item = hash.closest('.nu-acc-item');
+      toggleItem(item);
+      setTimeout(()=>hash.scrollIntoView({behavior:'smooth', block:'start'}), 100);
+    }
+
+    // Recalculate height if content size changes (e.g., fonts/images)
+    window.addEventListener('resize', ()=>{
+      acc.querySelectorAll('.nu-acc-item[aria-expanded="true"] .nu-acc-panel').forEach(p=>{
+        setMaxHeight(p,true);
+      });
+    });
+  })();
+</script>
+ <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#3e4095',
+                'color': 'white'
+            });
+    
+            // Delay before smooth scroll to the degree-desc content on page load
+            // setTimeout(function() {
+            //     $('html, body').animate({
+            //         scrollTop: $("#degree-desc").offset().top
+            //     }, {
+            //         duration: 300, // Adjusted duration
+            //         easing: 'swing'
+            //     });
+            // }, 500); // 500 milliseconds delay
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                    'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#3e4095',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+            
+         let currentOpenItem = null;
+            document.querySelectorAll('#accordionMPhilEducation .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Reset all buttons and panels first
+                    document.querySelectorAll('#accordionMPhilEducation .accordion-button').forEach(btn => {
+                        btn.classList.add('collapsed');
+                        btn.setAttribute('aria-expanded', 'false');
+                    });
+                    document.querySelectorAll('#accordionMPhilEducation .accordion-collapse').forEach(item => {
+                        item.classList.remove('show');
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        });
+    </script>
+    
+    
+    
+
+    
+
+</html>

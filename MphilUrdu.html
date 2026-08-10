@@ -1,0 +1,1554 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Programs - MPhil Urdu</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css" />
+    <link rel="stylesheet" href="assets1/css/academic_program.css" />
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/animate.min.css" />
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="assets/css/nice-select.min.css" />
+    <link rel="stylesheet" href="assets/css/magnific.min.css" />
+    <link rel="stylesheet" href="assets/css/slick.min.css" />
+    <link rel="stylesheet" href="assets/css/inpage-style.css?v=1.0.1" />
+    <link rel="stylesheet" href="assets/css/owl.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <style>
+      .list-group-item.active {
+        border-color: transparent;
+      }
+
+      .main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+      }
+      .table-bordered td,
+      .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap;
+      }
+      @media (max-width: 600px) {
+        .table-bordered td,
+        .table-bordered th {
+          white-space: normal;
+        }
+      }
+
+      .content {
+        text-align: justify;
+        font-weight: 500;
+        color: black;
+      }
+
+      h2 {
+        text-align: center;
+      }
+
+      p {
+        margin-top: 1em;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        color: #333;
+      }
+
+      .content {
+        margin: 20px auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      h2,
+      h3 {
+        text-align: center;
+        color: #333;
+      }
+
+      p,
+      ul {
+        text-align: justify;
+        margin: 10px 0;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 10px;
+      }
+
+      .white-icon {
+        color: white;
+      }
+
+      .enhanced-logo img {
+        width: 150px;
+        height: auto;
+      }
+
+      .apply-now-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 20px;
+        font-size: 16px;
+        white-space: nowrap;
+        min-width: 120px;
+        height: 40px;
+        line-height: 1;
+      }
+
+      /* FIXED: Menu items styling */
+      ul.info-table-list li {
+        color: #3e4095 !important;
+        background-color: transparent !important;
+        cursor: pointer;
+        text-align: right !important;
+      }
+
+      ul.info-table-list li.active {
+        color: white !important;
+        background-color: #3e4095 !important;
+      }
+
+      /* FIXED: Urdu text color */
+      #urdu,
+      .desc,
+      p,
+      .content,
+      .fs-5,
+      .me-5,
+      .desc-list li,
+      .custom-list li,
+      .order-list li,
+      .unordered-list li {
+        color: #000000 !important;
+      }
+
+      /* FIXED: Blue class only for headings */
+      .blue,
+      h2.blue,
+      h3.blue,
+      .title.blue,
+      strong.blue {
+        text-align: right;
+        color: #3e4095 !important;
+      }
+
+      /* FIXED: Note section */
+      #note {
+        color: #000 !important;
+      }
+
+      /* Table text */
+      .table,
+      .table td,
+      /* .table th, */
+      .table-col {
+        color: #000000 !important;
+      }
+
+      .preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      }
+
+      .preloader .loader {
+        border: 6px solid #f3f3f3;
+        border-top: 6px solid #3e4095;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* Responsive styles */
+      @media (min-width: 768px) and (max-width: 991px) {
+        #eng-container {
+          line-height: 1.6;
+          max-width: 700px;
+          margin: 0 auto;
+          padding: 30px;
+          background-color: white;
+        }
+        #margin-bottom {
+          margin-bottom: 30px;
+        }
+        #margin-top {
+          margin-top: 30px;
+        }
+        .admission-head {
+          margin-bottom: -40px;
+        }
+        .content {
+          margin-bottom: -130px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .footer-area {
+          padding-left: 10px !important;
+          padding-right: 10px !important;
+        }
+        .custom-container-footer {
+          padding-left: 10px !important;
+          padding-right: 10px !important;
+        }
+        .widget_about .details {
+          text-align: center !important;
+        }
+        .widget_nav_menu {
+          text-align: center !important;
+        }
+        .widget_contact {
+          text-align: center !important;
+        }
+        .navbar-collapse {
+          display: none;
+        }
+        .navbar-collapse.show {
+          display: block;
+        }
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 105px !important;
+          margin-top: 50px !important;
+        }
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 14px !important;
+        }
+        .fee {
+          margin-top: 30px !important;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-bottom: -130px;
+          /* margin-left: -46px;
+          width: 308px; */
+        }
+      }
+
+      @media (max-width: 480px) {
+        .fixed-navbar {
+          border-bottom: 2px solid #3e4095;
+          position: fixed;
+          top: 0;
+          left: 0;
+          background-color: white;
+          padding: 10px 20px;
+          z-index: 1000;
+          margin-top: -30px;
+          margin-left: -30px;
+          width: 115% !important;
+        }
+        #main-head {
+          font-size: 22px !important;
+        }
+        .admission-head {
+          margin-bottom: -40px;
+        }
+        #admin-sub-head {
+          font-size: 20px !important;
+        }
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+        }
+        .apply-para {
+          margin-left: -70px;
+        }
+        .apply-para-2 {
+          margin-top: 45px;
+        }
+        #admision-form {
+          margin-left: -70px;
+        }
+        .fee {
+          margin-top: 30px !important;
+        }
+        #text-center {
+          text-align: center;
+        }
+        .table-colored-row {
+          background-color: #3e4095;
+          color: #fff;
+          font-weight: bold;
+          font-size: 14px;
+        }
+        .table-col {
+          font-size: 14px;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 100%;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 100%;
+          margin-bottom: -130px;
+        }
+        #margin-bottom {
+          margin-bottom: 30px;
+        }
+        #margin-top {
+          margin-top: 30px;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="container-fluid">
+    <div class="preloader">
+      <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+      <div class="row" id="bs-eng-row">
+        <div class="col-lg-8 mt-4">
+          <!-- FIXED: Image container -->
+          <div
+            style="
+              width: 100%;
+              /* height: 450px; */
+              overflow: hidden;
+              background-color: #f8f9fa;
+              border-radius: 8px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+          >
+            <img
+              src="assets1/images/MPhill_Urdu.webp"
+              alt="MPhil Urdu program - Advanced studies in Urdu literature and linguistics at Northern University"
+            />
+          </div>
+        </div>
+        <div class="col-lg-4 mt-4">
+          <div class="info-table programs-info-table">
+            <ul class="info-table-list">
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="degree-desc"
+              >
+                تفصیلِ ڈگری
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="hod-message"
+              >
+                سربراہ کا پیغام
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="procedure"
+              >
+                داخلہ کی شرائط
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="credit-hours"
+              >
+                ڈگری کے لیے مطلوبہ تدریسی گھنٹے
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="fee-structure-content"
+              >
+                فیس کی تفصیلات
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="PLOs"
+              >
+                ایم فل اردو کے حاصلات
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="4-year-timetable"
+              >
+                دو سالہ تعلیمی منصوبہ
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="career"
+              >
+                اکیڈمک ایڈوائزنگ برائے ایم فل اردو پروگرام
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="facilities"
+              >
+                سہولیات
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="fyp-research"
+              >
+                مقالہ نویسی اور تحقیق
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+<style>
+    /* مین کنٹینر کا ڈیزائن */
+    #mphil-section-wrapper {
+        direction: rtl;
+        text-align: right;
+        /* اردو کے لیے ایک ہی فونٹ فیملی یہاں سیٹ کر دی گئی ہے */
+        /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, "Noto Naskh Arabic"; */
+    }
+
+    /* ہیڈنگ اور پیراگراف کا فونٹ اور اسٹائل */
+    #mphil-section-wrapper #main-head {
+        /* font-weight: bold; */
+        font-size: 22px !important;
+        color: #0056b3;
+        margin-bottom: 20px;
+    }
+
+    #mphil-section-wrapper .desc {
+        line-height: 1.8;
+        color: #444;
+        margin-bottom: 30px;
+        
+    }
+
+    /* ایکارڈین بٹن (سوالات) کا ڈیزائن */
+    #mphilUrduAccordion .accordion-button {
+        text-align: right !important;
+        direction: rtl !important;
+        background-color: white;
+        color: #333;
+        font-size: 1.1rem; /* فونٹ سائز تھوڑا واضح کیا گیا ہے */
+        border: 1px solid #f0f0f0;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 15px;
+        box-shadow: none;
+        font-family: inherit; /* مین کنٹینر والا فونٹ استعمال ہوگا */
+    }
+
+    /* تیر (Arrow) کو بائیں طرف سیٹ کرنے کے لیے */
+    #mphilUrduAccordion .accordion-button::after {
+        margin-right: auto !important;
+        margin-left: 0 !important;
+    }
+
+    /* ایکارڈین کے اندرونی جوابات کا ڈیزائن */
+    .accordion-body {
+        text-align: right;
+        background-color: #fafafa;
+        border: 1px solid #f0f0f0;
+        border-top: 0;
+        line-height: 1.8;
+        font-family: inherit; /* مین کنٹینر والا فونٹ استعمال ہوگا */
+        font-size: 1rem;
+    }
+
+    /* داخلہ کی شرائط والی پٹی */
+    .section-separator {
+        background-color: #e9ecef;
+        border-right: 8px solid #0056b3;
+        padding: 12px 20px;
+        margin: 25px 0 15px 0;
+        font-weight: bold;
+        font-size: 1.2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: #333;
+    }
+</style>
+
+<div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content" dir="rtl">
+        <h1 class="title" id="main-head">تعارف</h1>
+        <p class="desc fs-5" id="urdu">
+            ناردرن یونیورسٹی نوشہرہ میں ایم فل اُردو پروگرام طلبہ کو اُردو زبان و ادب اور لسانیات کا جامع فہم فراہم کرتا ہے۔
+            <br/>
+            ہمارا نصاب کلاسیکی اور جدید اُردو ادب کا احاطہ کرتا ہے، جو طلبہ میں تنقیدی سوچ اور مؤثر ابلاغ کی صلاحیت کو فروغ دیتا ہے۔
+            <br/>
+            تجربہ کار اساتذہ کی رہنمائی میں، طلبہ کو تدریس، میڈیا اور دیگر شعبوں میں کامیاب کیریئر کے لیے تیار کیا جاتا ہے۔
+            <br/>
+            ہمارے ایم فل اُردو پروگرام میں شامل ہوکر اُردو زبان و ادب سے آگاہی حاصل کرتے ہوئے متعلقہ شعبوں میں اپنے کامیاب مستقبل کو یقینی بنائیں۔
+        </p>
+
+        <div class="accordion" id="mphilUrduAccordion">
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed text-end" type="button" data-bs-target="#m1">
+                        1. ایم فل اردو کیا ہے؟
+                    </button>
+                </h2>
+                <div id="m1" class="accordion-collapse collapse" data-bs-parent="#mphilUrduAccordion">
+                    <div class="accordion-body bg-light text-end">
+                        ایم فل اردو ایک اعلیٰ سطح کی تحقیقی پوسٹ گریجویٹ ڈگری (18 سالہ تعلیم) ہے، جس میں اردو ادب، لسانیات، تنقید اور تحقیقاتی طریقہ کار پر توجہ دی جاتی ہے۔
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed text-end" type="button" data-bs-target="#m2">
+                        2. ایم فل اردو کا دورانیہ کیا ہے؟
+                    </button>
+                </h2>
+                <div id="m2" class="accordion-collapse collapse" data-bs-parent="#mphilUrduAccordion">
+                    <div class="accordion-body bg-light text-end">عموماً 2 سال (4 سمسٹرز)۔</div>
+                </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed text-end" type="button" data-bs-target="#m3">
+                        3. ایم فل اردو اور ایم ایس اردو میں کیا فرق ہے؟
+                    </button>
+                </h2>
+                <div id="m3" class="accordion-collapse collapse" data-bs-parent="#mphilUrduAccordion">
+                    <div class="accordion-body bg-light text-end">دونوں ڈگریاں مساوی حیثیت رکھتی ہیں۔ ایم فل زیادہ تحقیقی ہوتا ہے جبکہ ایم ایس میں کورس ورک ہو سکتا ہے۔</div>
+                </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed text-end" type="button" data-bs-target="#m4">
+                        4. اہلیت کا معیار کیا ہے؟
+                    </button>
+                </h2>
+                <div id="m4" class="accordion-collapse collapse" data-bs-parent="#mphilUrduAccordion">
+                    <div class="accordion-body bg-light text-end">16 سالہ تعلیم (ایم اے/بی ایس اردو) اور کم از کم 2.5/4.0 CGPA ضروری ہے۔</div>
+                </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed text-end" type="button" data-bs-target="#m5">
+                        5. کیا داخلہ ٹیسٹ ضروری ہے؟
+                    </button>
+                </h2>
+                <div id="m5" class="accordion-collapse collapse" data-bs-parent="#mphilUrduAccordion">
+                    <div class="accordion-body bg-light text-end">جی ہاں، یونیورسٹی ٹیسٹ یا NTS پاس کرنا لازمی ہے۔</div>
+                </div>
+            </div>
+        </div> <!-- Accordion End -->
+    </div> <!-- degree-desc -->
+
+    <!-- hod message -->
+    <div id="hod-message" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">شعبہ سربراہ کا پیغام</h2>
+        <br />
+        <p class="desc fs-5" id="urdu">شعبہ اردو میں خوش آمدید</p>
+        <div>
+            <p class="desc fs-5" id="urdu">
+                ہم شعبہ اردو نادرن یونیورسٹی کی جانب سے نئے انے والے طلبہ و
+                طالبات کو خوش امدید کہتے ہیں جیسا کہ آپ جانتے ہیں کہ کسی بھی قوم
+                کی اصل پہچان اس کی قومی زبان ہوتی ہے اور زبان ہی قوم کو بین
+                الاقوامی سطح پر اصل شناخت دلاتی ہیں۔ زبان ابلاغ اور اظہار کا
+                واحد ذریعہ ہے جو تخلیق، تحقیق اور تنقید میں کلیدی کردار ادا کرتی
+                ہیں ہم شعبہ اردو کی جانب سے نئے تعلیمی سال میں آپ کا خیر مقدم
+                کرتے ہیں۔ ہم اس سفر میں آپ کے ساتھ رہیں گے۔
+            </p>
+            <p class="desc fs-5" id="urdu">
+                نادرن یونیورسٹی میں شعبہ اردو زبان و ادب کی ترقی کے لیے خلوص دل
+                سے کام کر رہا ہے ہماری پوری کوشش ہے کہ اردو زبان و ادب کے حوالے
+                سے ایسا ماحول پیدا کیا جائے جو طلبہ و طالبات میں تخلیقی
+                مزاج،تنقیدی شعور پیدا کرنے کے ساتھ ساتھ ان کی ذہنی صلاحیتوں کو
+                جلا بخشے۔ ہمیں یقین ہے کہ ادبیات اردو کی اس دنیا میں آپ نئے
+                خیالات، امکانات اور تخلیقی محرکات دریافت کرنے کے ساتھ ساتھ نئے
+                افق بھی تلاش کریں گے۔ہمارے اساتذہ کرام اس سفر میں آپ کی رہنمائی
+                کے لیے معاون اور مددگار رہیں گے۔
+            </p>
+            <p class="desc fs-5" id="urdu">
+                ہم آپ کو کامیاب و کامران اسکالر کی صورت میں دیکھنے کی تمنا رکھتے
+                ہیں تاکہ اردو کے علمی اور ادبی ورثے میں مزید اضافہ ہو۔
+            </p>
+            <p class="desc fs-5" id="urdu">
+                اللہ تعالیٰ ہم سب کا حامی و ناصر ہو۔
+            </p>
+        </div>
+    </div>
+
+    <!-- procedure -->
+   <div id="procedure" class="content mt-3 bottom">
+          <div class="empty"></div>
+          <div class="row">
+            <div class="col-sm-12 text-left">
+              <h2 class="title blue" id="main-head">داخلہ کی شرائط</h2>
+              <div class="mt-5">
+                <div>
+                  <ul >
+                    <li>
+                      <p class="desc fs-5" id="urdu">
+                        ایچ ای سی کےتسلیم شدہ تعلیمی ادارے سے ایم فل اردو ڈگری
+                        کا ہونا ضروری ہے
+                      </p>
+                    </li>
+                    <li>
+                      <p class="desc fs-5" id="urdu">کم از کم 3 سی جی پی اے</p>
+                    </li>
+                    <li>
+                      <p class="desc fs-5" id="urdu">
+                        NTS، GAT اور یونیورسٹی کے امتحانات میں پاس ہونے کے لیے
+                        درکار نمبرات
+                      </p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-5">
+                <div>
+                  <h4 id="urdu" class="fs-3">داخلے کا طریقہ کار</h4>
+                  <ol >
+                    <li>
+                      <p class="desc fw-bold fs-4 blue" id="urdu">آن لائن</p>
+                      <ul>
+                        <li>
+                          <p class="desc fs-5" id="urdu">
+                            جو افراد ناردرن یونیورسٹی میں داخلہ لینا چاہتے ہیں،
+                            وہ نیچے دیے گئے لنک پر کلک کر کے آن لائن درخواست دے
+                            سکتے ہیں
+                          </p>
+                        </li>
+                        <p id="urdu">
+                          <a
+                            id="admision-form"
+                            href="https://forms.gle/dFNEHSPhTbrQgkEY8"
+                            >داخلہ پورٹل</a
+                          >
+                        </p>
+                        <li>
+                          <p id="urdu" class="desc fs-5">
+                            آن لائن درخواست کے لیے درج ذیل دستاویزات کی اسکین
+                            کاپی درکار ہوگی
+                          </p>
+                          <ul >
+                            <li><p id="urdu" class="me-5 fs-5">تصویر</p></li>
+                            <li>
+                              <p id="urdu" class="me-5 fs-5">شناختی کارڈ</p>
+                            </li>
+                            <li>
+                              <p id="urdu" class="me-5 fs-5">
+                                میٹرک کی ڈی۔ایم ۔سی
+                              </p>
+                            </li>
+                            <li>
+                              <p id="urdu" class="me-5 fs-5">
+                                انٹرمیڈیٹ کی ڈی ایم سی
+                              </p>
+                            </li>
+                            <li>
+                              <p id="urdu" class="me-5 mb-5 fs-5">
+                                بی اے/بی ایس سی /ایم اے اُردوکی ڈگری مع
+                                ٹرانسکرپٹ
+                              </p>
+                            </li>
+                            <li>
+                              <p id="urdu" class="me-5 fs-5">
+                                ایم فل ڈگری معہ ٹرانسکرپٹ
+                              </p>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <p class="desc fw-bold fs-4 blue" id="urdu">
+                        کیمپس کا دورہ
+                      </p>
+                      <ul >
+                        <li>
+                          <p id="urdu" class="me-5 fs-5">
+                            جو افراد ناردرن یونیورسٹی میں داخلہ لینا چاہتے ہیں،
+                            وہ ہمارے دفتر کا دورہ کر کے درخواست فارم حاصل کر
+                            سکتے ہیں۔ فارم مکمل کرنے کے بعد، اسے مطلوبہ
+                            دستاویزات کے ساتھ بذات خود یا ڈاک کے ذریعے جمع
+                            کروائیں۔
+                          </p>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <h4 id="urdu" class="fs-3 blue">
+                        درخواست جمع کروانے کے بعد
+                      </h4>
+                      <ul >
+                        <li>
+                          <p id="urdu" class="me-5 fs-5">
+                            داخلہ ٹیم کی طرف سے داخلہ ٹسیٹ کی کال کا انتظار
+                            کریں۔
+                          </p>
+                        </li>
+                        <li>
+                          <p id="urdu" class="me-5 fs-5">
+                            میرٹ لسٹ میں شمولیت کی اطلاع حاصل کریں۔
+                          </p>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <h4 id="urdu" class="fs-3">نوٹ</h4>
+                      <ul >
+                        <li>
+                          <p id="urdu" class="me-5 fs-5">
+                            فیس کی ادائیگی مقررہ مدت تک لازم ہے۔ مقررہ مدت کے
+                            اندر فیس کی عدم ادائیگی کی صورت میں داخلہ منسوخ کیا
+                            جا سکتا ہے اور سیٹ اگلے امیدوار کو فراہم کی جاسکتی
+                            ہے۔
+                          </p>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <h4 id="urdu" class="fs-3">انتخاب</h4>
+                      <ul >
+                        <li>
+                          <p id="urdu" class="me-5 fs-5">
+                            تمام پی ایچ ڈی طلبہ کے داخلے داخلہ کمیٹی کے زیر
+                            نگرانی عمل میں آئیں گے اور تحریری داخلہ امتحان میں
+                            حاصل کردہ نمبر ، سابقہ تعلیمی کارکردگی اور انٹرویو
+                            کی بنیاد پر میرٹ لسٹ تیار کی جائے گی۔
+                          </p>
+                        </li>
+                      </ul>
+                    </li>
+                    
+                    <div class="text-end">
+                        <div class="d-flex justify-content-end align-items-center mb-3">
+                          <!-- <img
+                            src="assets/img/icon/Hechat (2).webp"
+                            alt="HEC HAT notice icon"
+                            class="me-2 hec-hat-icon"
+                          /> -->
+                          <h3 class="text-end fs-5 blue mb-0">
+                            HEC HAT داخلہ کا نوٹس
+                          </h3>
+                        </div>
+                        <div class="col-lg-8 mt-4 hec-hat-image ms-auto">
+                          <img
+                            src="assets1/images/HEC HAT.webp"
+                            alt="Advanced research and literary studies - MPhil English program at Northern University"
+                            class="img-fluid"
+                            style="align-items: center; display: block; margin-left: auto; margin-right: auto;"
+                          />
+                       </div>
+                    </div>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+    <!-- credit hours -->
+    <div id="credit-hours" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">ڈگری کے لیے مطلوبہ تدریسی گھنٹے</h2>
+        <p class="desc fs-5" id="urdu">
+            ایم فل اُردو کا پروگرام 30 تدریسی گھنٹوں پر محیط ہے۔طلباء کو کورس
+            ورک کے دوران میں 24 تدریسی گھنٹوں پر مشتمل 8 کورسز مکمل کرنے ہوں
+            گے۔ 6 تدریسی گھنٹے تحقیقی مقالے کے لیے مختص ہوں گے۔
+        </p>
+        <table class="table table-bordered main-table">
+            <thead>
+                <tr class="table-colored-row fw-bold fs-5">
+                    <th class="table-col text-center">تدریسی گھنٹے</th>
+                    <th class="table-col text-center">تفصیلات</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="table-row fs-5">
+                    <td class="table-col text-center">24</td>
+                    <td class="table-col text-center">کورس ورک</td>
+                </tr>
+                <tr class="table-row fs-5">
+                    <td class="table-col text-center">6</td>
+                    <td class="table-col text-center">تحقیقی مقالہ</td>
+                </tr>
+                <tr class="table-row fs-5">
+                    <td class="table-col text-center">30</td>
+                    <td class="table-col text-center">کل تدریسی گھنٹے</td>
+                </tr>
+                <tr class="table-row fs-5">
+                    <td colspan="2" class="table-col text-center colspan">
+                        تحقیقی مقالہ نہ لکھنےوالے طلباء کو6 تدریسی گھنٹوں پر مشتمل
+                        دو مزید کورسز مکمل کرنے ہوں گے۔
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- fee structure -->
+    <div id="fee-structure-content" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head" style="text-align:right;"><strong>فیس کی تفصیلات</strong></h2>
+        <div class="table-responsive">
+            <table class="table table-bordered main-table">
+                <thead>
+                    <tr>
+                        <th style="text-align:right"><strong>پروگرام</strong></th>
+                        <th style="text-align:right"><strong>سمسٹر</strong></th>
+                        <th style="text-align:right"><strong>تعلیمی مدت</strong></th>
+                        <th style="text-align:right"><strong>ٹیوشن فیس</strong></th>
+                        <th style="text-align:right"><strong>داخلہ فیس</strong></th>
+                        <th style="text-align:right"><strong>دیگر چارجز</strong></th>
+                        <th style="text-align:right"><strong>کل قابل ادائیگی</strong></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2" class="text-center align-middle"><strong>ایم فل اردو</strong></td>
+                        <td style="text-align:right"><strong>پہلا سمسٹر</strong></td>
+                        <td style="text-align:right"><strong>خزاں 2026</strong></td>
+                        <td style="text-align:right"><strong>55,000</strong></td>
+                        <td style="text-align:right"><strong>16,000</strong></td>
+                        <td style="text-align:right"><strong>1000</strong></td>
+                        <td style="text-align:right"><strong>72,000</strong></td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:right"><strong>دوسرا تا چوتھا سمسٹر</strong></td>
+                        <td style="text-align:right; direction:rtl; line-height:1.8; padding:8px;">
+                            <strong>بہار 2026</strong><br />
+                            <strong>خزاں 2025</strong><br />
+                            <strong>بہار 2025</strong>
+                        </td>
+                        <td style="text-align:right"><strong>55,000</strong></td>
+                        <td style="text-align:right"><strong>-</strong></td>
+                        <td style="text-align:right"><strong>1000</strong></td>
+                        <td style="text-align:right"><strong>56,000</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="desc" style="text-align:right"><strong class="blue">:نوٹ</strong></p>
+        <ul style="margin-bottom:0; text-align:right; direction:rtl;">
+            <li id="note">ہر تعلیمی سال کے آغاز پر فیس میں 10-15% تک اضافہ کیا جا سکتا ہے</li>
+        </ul>
+    </div>
+
+    <!-- PLOs -->
+    <div id="PLOs" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">ایم فل اردو کے حاصلات</h2>
+        <br />
+        <ul>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">لسانی مہارت: </strong> طلبہ
+                    اردو زبان کی لسانیاتی گہرائیوں کو سمجھنے اور اس کا تجزیہ کرنے
+                    کی مہارت حاصل کریں گے۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">ادبی شعور: </strong> اردو ادب
+                    کے کلاسیکی اور جدید رجحانات کا جامع ادراک حاصل کریں گے۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">تحقیقی صلاحیت: </strong> تحقیق
+                    کے جدید اصولوں پر عبور اور تحقیقی مقالے لکھنے کی مہارت پیدا
+                    ہوگی۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">تنقیدی تجزیہ: </strong> اردو
+                    ادب اور زبان کی مختلف جہات پر تنقیدی و تحقیقی تجزیہ کرنے کی
+                    صلاحیت پیدا ہوگی۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">تاریخی شعور: </strong> اردو
+                    زبان و ادب کی تاریخ، ارتقاء اور ادبی تحریکوں کو سمجھنے کی
+                    صلاحیت پیدا ہوگی۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">ادبی تنقید: </strong> اردو ادب
+                    میں تنقید کے اصول و مبادی کو سمجھنے اور تنقیدی جائزے پیش کرنے
+                    کی مہارت حاصل ہوگی۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">ادبی اصناف: </strong> شاعری،
+                    نثر، افسانہ، ناول، ڈراما اور دیگر ادبی اصناف کی گہری تفہیم
+                    حاصل کریں گے۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">زبان کا استعمال: </strong>
+                    اُردو زبان کا جدید استعمال جیسے میڈیا ،تدریس اور دفتری اُمور
+                    میں مہارت حاصل ہو گی
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">تخلیقی تحریر: </strong> تخلیقی
+                    صلاحیتوں کو بروئے کار لاتے ہوئے مختلف موضوعات پر ادب تخلیق
+                    کرنے کی قابلیت پیدا ہوگی۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">ادبی تحقیق کے ذرائع: </strong>
+                    اردو ادب میں دستیاب تحقیقی مواد، ڈیجیٹل لائبریریز اور دیگر
+                    وسائل کو استعمال کرنا سیکھیں گے۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">تدریسی صلاحیت: </strong> اردو
+                    زبان و ادب کے تدریسی اصولوں پر عبور حاصل کریں گے تاکہ تدریس کے
+                    میدان میں کامیابی حاصل کر سکیں۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">معاشرتی اثرات: </strong> اردو
+                    ادب کے سماجی، ثقافتی اور اخلاقی پہلوؤں کو سمجھنے اور ان کے
+                    اثرات کا جائزہ لینے کی مہارت پیدا ہوگی۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">مسائل کا حل: </strong> اردو
+                    زبان و ادب کے تحقیقی مسائل کو سمجھنے اور ان کا حل نکالنے کی
+                    صلاحیت پیدا ہوگی۔
+                </p>
+            </li>
+            <li>
+                <p id="urdu" class="fs-5">
+                    <strong class="blue fw-bolder">پیشہ ورانہ مواقع: </strong> ایم
+                    فل کے بعد تدریس، صحافت، تحقیق، میڈیا اور دیگر پیشہ ورانہ شعبوں
+                    میں مواقع حاصل کرنے کے لیے تیار ہوں گے۔
+                </p>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 4-year-timetable -->
+    <div id="4-year-timetable" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">ماسٹر آف فلاسفی اردو کے لیے نصاب</h2>
+        <br />
+        <p class="desc fs-5" id="urdu">
+            طلبہ کو 30 کریڈٹ گھنٹے مکمل کرنے کے لیے درج ذیل 8 کورسز اور تھیسس
+            مکمل کرنا لازمی ہے۔ تاہم، طلبہ کے پاس یہ اختیار بھی موجود ہے کہ وہ
+            تھیسس کے بجائے 2 اضافی پڑھائے جانے والے کورسز کا انتخاب کریں۔
+            (نظرثانی شدہ 2020)
+        </p>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered">
+                <tr class="table-head fs-5 fw-bold text-center">
+                    <td><strong>24 کریڈیٹ آورز</strong></td>
+                    <td><strong>8 کورس</strong></td>
+                    <td><strong>فاؤنڈیشن اینڈ کور کورس</strong></td>
+                </tr>
+                <tbody class="table-body text-center">
+                    <tr class="fs-5">
+                        <td>06 کریڈیٹ آورز</td>
+                        <td colspan="2">ایم فل مقالہ</td>
+                    </tr>
+                    <tr class="fs-5">
+                        <td>30 کریڈیٹ آورز</td>
+                        <td colspan="2">ایم فل اُردو</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <br />
+
+        <h3 class="text-center blue">ایم فل اُردو</h3>
+
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered">
+                <tr class="table-head fs-5 fw-bold text-center">
+                    <td colspan="3"><strong>دوسرا سمسٹر</strong></td>
+                    <td colspan="3"><strong>پہلا سمسٹر</strong></td>
+                </tr>
+                <tbody class="table-body text-center">
+                    <tr>
+                        <td>3(3-0)</td>
+                        <td class="fs-5">اصناف شاعری کا مطالعہ</td>
+                        <td>HUD - 754</td>
+                        <td>3(3-0)</td>
+                        <td class="fs-5">تحقیقی طریقہ ہائے کار</td>
+                        <td>HUD - 750</td>
+                    </tr>
+                    <tr>
+                        <td>3(3-0)</td>
+                        <td class="fs-5">اصناف نثر کا مطالعہ</td>
+                        <td>HUD - 755</td>
+                        <td>3(3-0)</td>
+                        <td class="fs-5">تنقید اور اصول تنقید</td>
+                        <td>HUD - 751</td>
+                    </tr>
+                    <tr>
+                        <td>3(3-0)</td>
+                        <td class="fs-5">ُردو ادب میں طنز ومزاح</td>
+                        <td>HUD - 756</td>
+                        <td>3(3-0)</td>
+                        <td class="fs-5">تاریخ ادب اُردو</td>
+                        <td>HUD - 752</td>
+                    </tr>
+                    <tr>
+                        <td>3(3-0)</td>
+                        <td class="fs-5">اُردو ادب میں اُسلوبیات</td>
+                        <td>HUD - 757</td>
+                        <td>3(3-0)</td>
+                        <td class="fs-5">اُردو لسانیات</td>
+                        <td>HUD - 753</td>
+                    </tr>
+                    <tr>
+                        <td><strong>12</strong></td>
+                        <td></td>
+                        <td class="fs-5"><strong class="fw-bolder">ٹوٹل کریڈیٹ آورز</strong></td>
+                        <td><strong class="fw-bolder">12</strong></td>
+                        <td colspan="2" class="fs-5"><strong class="fw-bolder">ٹوٹل کریڈیٹ آورز</strong></td>
+                    </tr>
+                </tbody>
+                <tr class="table-head fs-5 fw-bold text-center">
+                    <td colspan="6"><strong>تیسرا سمسٹر،چوتھا سمسٹر</strong></td>
+                </tr>
+                <tbody class="table-body text-center">
+                    <tr class="fs-5">
+                        <td>6(0-18)</td>
+                        <td>ایم فل مقالہ</td>
+                        <td>HUD - 79</td>
+                        <td>36(0-18)</td>
+                        <td>ایم فل مقالہ</td>
+                        <td>HUD - 799</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- career -->
+    <div id="career" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">اکیڈمک ایڈوائزنگ برائے ایم فل اردو پروگرام</h2>
+        <br />
+
+        <div class="mb-5">
+            <p id="urdu" class="fs-5">
+                ناردرن یونیورسٹی نوشہرہ ایم فل اردو پروگرام کے طلباء کو جامع
+                تعلیمی رہنمائی فراہم کرنے پر خصوصی توجہ دیتی ہے۔ یہ پروگرام ادب
+                اور لسانیات میں مہارت فراہم کرتا ہے، اور ہمارا مشاورتی نظام
+                طلباء کو ان کے تعلیمی سفر اور مستقبل کے کیریئر کے لیے بہتر فیصلے
+                کرنے میں مدد دیتا ہے۔
+            </p>
+        </div>
+
+        <div class="mb-5">
+            <h3 class="mt-2 blue" id="main-head">اکیڈمک ایڈوائزرز کا کردار</h3>
+            <ul>
+                <li>
+                    <p id="urdu" class="fs-5">
+                        <strong class="fs-5 fw-bolder blue">تعلیمی منصوبہ بندی:</strong>
+                        اکیڈمک ایڈوائزرز طلباء کی مدد کرتے ہیں تاکہ وہ ایسے کورسز کا
+                        انتخاب کریں جو ان کے تعلیمی مقاصد اور پروگرام کی ضروریات سے
+                        ہم آہنگ ہوں۔
+                    </p>
+                </li>
+                <li>
+                    <p id="urdu" class="fs-5">
+                        <strong class="fs-5 fw-bolder blue">اہداف کا تعین:</strong>
+                        طلباء کے تعلیمی اور پیشہ ورانہ اہداف کے تعین میں ایڈوائزرز
+                        اہم کردار ادا کرتے ہیں، اور ان کی رہنمائی سے طلباء اردو ادب
+                        اور لسانیات کے میدان میں اپنے مقاصد حاصل کر سکتے ہیں۔
+                    </p>
+                </li>
+                <li>
+                    <p id="urdu" class="fs-5">
+                        <strong class="fw-bolder blue">وضاحت فراہم کرنا:</strong>
+                        طلباء کے سوالات کے جوابات فراہم کر کے ایڈوائزرز کورسز اور
+                        پروگرام کی شرائط کو واضح کرتے ہیں۔
+                    </p>
+                </li>
+                <li>
+                    <p id="urdu" class="fs-5">
+                        <strong class="fw-bolder blue">پیش رفت کی نگرانی:</strong>
+                        ایڈوائزرز طلباء کی تعلیمی کارکردگی پر نظر رکھتے ہیں اور
+                        مسائل یا چیلنجز کی صورت میں فوری مداخلت کرتے ہیں تاکہ طلباء
+                        کو کامیاب کیریئر کے لیے تیار کیا جا سکے۔
+                    </p>
+                </li>
+                <li>
+                    <p id="urdu" class="fs-5">
+                        <strong class="fw-bolder blue">وسائل کی فراہمی:</strong>
+                        طلباء کی تعلیمی قابلیت کو بڑھانے کے لیے ورکشاپس، سیمینارز،
+                        اور مطالعہ گروپس کا اہتمام کیا جاتا ہے۔
+                    </p>
+                </li>
+                <li>
+                    <p id="urdu" class="fs-5">
+                        <strong class="fw-bolder blue">کیریئر رہنمائی:</strong>
+                        ایڈوائزرز طلباء کو ممکنہ کیریئر کے راستے، انٹرن شپ کے مواقع،
+                        اور فارغ التحصیل ہونے کے بعدمستقبل کے امکانات کے بارے میں
+                        رہنمائی فراہم کرتے ہیں۔
+                    </p>
+                </li>
+            </ul>
+        </div>
+
+        <div class="mb-5">
+            <h3 class="mt-2 blue" id="main-head">کیریئر کے مواقع اور رہنمائی</h3>
+
+            <p class="fs-5 fw-bolder blue" id="blue">تحریر اور مواد کی تیاری</p>
+            <ul>
+                <li class="me-5 fs-5" id="urdu">کانٹینٹ رائٹر</li>
+                <li class="me-5 fs-5" id="urdu">کاپی رائٹر</li>
+                <li class="me-5 fs-5" id="urdu">ایڈیٹر</li>
+                <li class="me-5 fs-5" id="urdu">پروف ریڈر</li>
+                <li class="me-5 fs-5" id="urdu">ناول نگار / مصنف</li>
+                <li class="me-5 fs-5" id="urdu">شاعر / ڈرامہ نگار</li>
+                <li class="me-5 fs-5" id="urdu">اسکرین رائٹر</li>
+                <li class="me-5 fs-5" id="urdu">بلاگر</li>
+                <li class="me-5 fs-5" id="urdu">سوشل میڈیا مینیجر</li>
+            </ul>
+
+            <p class="fs-5 fw-bolder blue" id="blue">تعلیم اور تدریس</p>
+            <ul>
+                <li class="me-5 fs-5" id="urdu">اسکول / کالج کے استاد</li>
+                <li class="me-5 fs-5" id="urdu">لیکچرار</li>
+                <li class="me-5 fs-5" id="urdu">پروفیسر</li>
+                <li class="me-5 fs-5" id="urdu">نصاب تیار کرنے والا</li>
+                <li class="me-5 fs-5" id="urdu">تعلیمی مشیر</li>
+            </ul>
+
+            <p class="fs-5 fw-bolder blue" id="blue">اشاعت اور میڈیا</p>
+            <ul>
+                <li class="me-5 fs-5" id="urdu">اشاعتی معاون</li>
+                <li class="me-5 fs-5" id="urdu">لٹریری ایجنٹ</li>
+                <li class="me-5 fs-5" id="urdu">کتابی نقاد</li>
+                <li class="me-5 fs-5" id="urdu">صحافی</li>
+                <li class="me-5 fs-5" id="urdu">میگزین ایڈیٹر</li>
+                <li class="me-5 fs-5" id="urdu">ڈیجیٹل مواد مینیجر</li>
+            </ul>
+
+            <p class="fs-5 fw-bolder blue" id="blue">دیگر مواقع</p>
+            <ul>
+                <li class="me-5 fs-5" id="urdu">محقق</li>
+                <li class="me-5 fs-5" id="urdu">تکنیکی تحریر کرنے والا</li>
+                <li class="me-5 fs-5" id="urdu">غیر منافع بخش تنظیم میں خدمات</li>
+                <li class="me-5 fs-5" id="urdu">حکومتی منتظم</li>
+            </ul>
+
+            <p class="fs-5 fw-bolder blue" id="blue">قابل منتقلی مہارتیں</p>
+            <ul>
+                <li class="me-5 fs-5" id="urdu">تنقیدی سوچ اور تجزیہ</li>
+                <li class="me-5 fs-5" id="urdu">مؤثر مواصلات</li>
+                <li class="me-5 fs-5" id="urdu">تحقیق اور معلومات کی مہارت</li>
+                <li class="me-5 fs-5" id="urdu">تخلیقی صلاحیت اور مسئلہ حل کرنے کی صلاحیت</li>
+                <li class="me-5 fs-5" id="urdu">تفصیل پر توجہ</li>
+            </ul>
+
+            <p class="fs-5 fw-bolder blue" id="blue">ایم فل اردو جاب فیئر کی خصوصیات</p>
+            <p class="fs-5 fw-bolder blue" id="blue">مقصد</p>
+            <ul>
+                <li class="me-5 fs-5" id="urdu">اردو زبان و ادب کے فارغ التحصیل طلباء کو ممکنہ ملازمت فراہم کرنے والے اداروں سے جوڑنا</li>
+                <li class="me-5 fs-5" id="urdu">کیریئر کے مواقع اور نیٹ ورکنگ تجربات کی فراہمی</li>
+            </ul>
+
+            <p class="fs-5 fw-bolder blue" id="blue">شرکت کرنے والی صنعتیں</p>
+            <ul>
+                <li class="me-5 fs-5" id="urdu">اشاعت اور میڈیا</li>
+                <li class="me-5 fs-5" id="urdu">تعلیم اور تدریس</li>
+                <li class="me-5 fs-5" id="urdu">تحریر اور مواد کی تیاری</li>
+                <li class="me-5 fs-5" id="urdu">مارکیٹنگ اور مواصلات</li>
+                <li class="me-5 fs-5" id="urdu">ایڈیٹنگ اور پروف ریڈنگ</li>
+            </ul>
+
+            <p class="fs-5 fw-bolder blue" id="blue">جاب فیئر کی خصوصیات</p>
+            <ul>
+                <li class="me-5 fs-5" id="urdu">کمپنیوں کے اسٹالز اور نمائش</li>
+                <li class="me-5 fs-5" id="urdu">جاب انٹرویوز اور موقع پر بھرتی</li>
+                <li class="me-5 fs-5" id="urdu">کیریئر کونسلنگ اور مشورہ</li>
+                <li class="me-5 fs-5" id="urdu">سی وی بنانے اور انٹرویو ورکشاپس</li>
+                <li class="me-5 fs-5" id="urdu">صنعت کے ماہرین اور سابق طلباء سے ملاقات کے مواقع</li>
+            </ul>
+
+            <p class="fs-5 fw-bolder blue" id="blue">فوائد</p>
+            <ul>
+                <li class="me-5 fs-5" id="urdu">کیریئر کے اختیارات اور ملازمت کے مواقع تلاش کرنا</li>
+                <li class="me-5 fs-5" id="urdu">جاب انٹرویوز اور موقع پر بھرتی</li>
+                <li class="me-5 fs-5" id="urdu">کیریئر کونسلنگ اور مشورہ</li>
+                <li class="me-5 fs-5" id="urdu">سی وی بنانے اور انٹرویو ورکشاپس</li>
+                <li class="me-5 fs-5" id="urdu">صنعت کے ماہرین اور سابق طلباء سے ملاقات کے مواقع</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- facilities -->
+    <div id="facilities" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">سہولیات</h2>
+        <p class="mt-2 fs-5" id="urdu">
+            نوشہرہ میں ناردرن یونیورسٹی اپنے ایم فل اردو طلباء کو معیاری تعلیم
+            اور مختلف سہولیات فراہم کرتی ہے تاکہ ان کی تعلیمی اور پیشہ ورانہ
+            ترقی میں مدد ملے۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">اکیڈمک سہولیات</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            تجربہ کار اور ماہر پی ایچ ڈی اساتذہ کی ٹیم جو ہمہ وقت تدریسی خدمات
+            فراہم کرتی ہے۔
+        </p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            ایک وسیع اور تحقیقی وسائل سے بھرپور لائبریری جو اردو ادب اور
+            لسانیات کے مطالعے کے لیے بہترین معاونت فراہم کرتی ہے۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">مالی معاونت</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            دیگر یونیورسٹیوں کے مقابلے میں کم فیس کا ڈھانچہ، جو مالی طور پر
+            آسان ہے۔
+        </p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            طلباء کے لیے اسکالرشپس اور مالی معاونت کے مواقع۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">کیمپس لائف کی سہولیات</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            کھیلوں اور دیگر تفریحی سرگرمیوں کے لیے کھیل کے میدان۔
+        </p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            طلباء کے لیے آرام دہ اور محفوظ ہاسٹل کی سہولت۔
+        </p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            یونیورسٹی کے مختلف علاقوں سے کیمپس تک آسان رسائی کے لیے ٹرانسپورٹ
+            کی سہولت۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">کیرئیر ڈیولپمنٹ کے مواقع</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            طلباء کی رہنمائی کے لیے کیریئر کونسلنگ سیل جو روزگار کے مواقع
+            فراہم کرتا ہے۔
+        </p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            صنعتی روابط کے ذریعے انٹرن شپ اور ملازمت کے مواقع۔
+        </p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            تعلیمی دورے اور ورکشاپس جو طلباء کی عملی اور تحقیقی صلاحیتوں کو
+            مزید نکھارتے ہیں۔
+        </p>
+    </div>
+
+    <!-- fyp-research -->
+    <div id="fyp-research" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">مقالہ نویسی اور تحقیق</h2>
+        <p class="mb-5 desc fs-5" id="urdu">
+            ایم فل اردو پروگرام میں مقالہ نویسی اور تحقیق کو بنیادی اہمیت حاصل
+            ہے۔ ناردرن یونیورسٹی نوشہرہ میں طلباء کو اردو زبان و ادب کے مختلف
+            پہلوؤں پر تحقیقی کام کرنے کے مواقع فراہم کیے جاتے ہیں۔ یہ پروگرام
+            طلباء کو تنقیدی، تخلیقی اور تحقیقی مہارتیں فراہم کرنے کے لیے ترتیب
+            دیا گیا ہے، تاکہ وہ ادب اور لسانیات میں جدید رجحانات کو سمجھ سکیں
+            اور ان پر تحقیق کر سکیں۔
+        </p>
+
+        <h3 class="text-center blue" id="main-head">مقالہ نویسی کے اہم پہلو</h3>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">تحقیقی موضوع کا انتخاب</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            طلباء کو ان کی دلچسپی اور جدید علمی رجحانات کے مطابق تحقیقی
+            موضوعات منتخب کرنے کی رہنمائی فراہم کی جاتی ہے۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">تحقیقی طریقہ کار</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            طلباء کو تحقیقی طریقہ کار، مواد کے انتخاب، ڈیٹا کے تجزیے اور نتائج
+            کے اخذ کرنے میں مہارت فراہم کی جاتی ہے۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">تجزیاتی اور تنقیدی مہارتیں</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            مقالہ نویسی کے دوران طلباء کو تنقیدی اور تجزیاتی سوچ کی ترقی پر
+            توجہ دی جاتی ہے تاکہ وہ مواد کا گہرائی سے مطالعہ کر سکیں۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">علمی معیارات کی پاسداری</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            مقالہ نویسی کے دوران اعلیٰ علمی معیار کو یقینی بنایا جاتا ہے، اور
+            طلباء کو حوالہ جات اور کتابیات مرتب کرنے کے اصولوں سے آگاہ کیا
+            جاتا ہے۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">تحقیقی رہنمائی</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            تجربہ کار اساتذہ طلباء کو تحقیقی عمل کے ہر مرحلے پر رہنمائی فراہم
+            کرتے ہیں، تاکہ وہ اپنی تحقیق کو مؤثر اور جامع انداز میں مکمل کر
+            سکیں۔
+        </p>
+
+        <h3 class="text-center mt-5 blue" id="main-head">تحقیق کے اہم پہلو</h3>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">ادب کے مختلف پہلوؤں پر تحقیق</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            اردو ادب کے کلاسیکی اور جدید موضوعات پر تحقیق کے مواقع فراہم کیے
+            جاتے ہیں، مثلاً شاعری، افسانوی نثر، غیر افسانوی نثروغیرہ۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">لسانیات کی تحقیق</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            اردو زبان کے صوتی، صرفیاتی، نحوی، اور معنوی پہلوؤں پر تحقیق کی
+            جاتی ہے، جو زبان کی ساخت اور تخلیق کاروں کے اسلوب کو سمجھنے میں
+            مددگار ثابت ہوتے ہیں۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">بین العلومی تحقیق</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            اردو ادب اور دیگر علوم جیسے تاریخ، ثقافت، فلسفہ، سماجیات اور
+            نفسیات کے درمیان تعلق کو سمجھنے کے لیے بین العلومی تحقیق کو فروغ
+            دیا جاتا ہے۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">تحقیقی جرائد میں اشاعت</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            طلباء کو ان کے مقالے تحقیقی جرائد میں شائع کرنے کے مواقع فراہم کیے
+            جاتے ہیں تاکہ ان کے کام کو قومی اور بین الاقوامی سطح پر تسلیم کیا
+            جا سکے۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">سماجی جائزہ تحقیق</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            طلباء کو فیلڈ ریسرچ کے مواقع فراہم کیے جاتے ہیں تاکہ وہ حقیقی دنیا
+            کے مسائل پر تحقیق کر سکیں اور زبان و ادب کے عملی پہلوؤں کو سمجھ
+            سکیں۔
+        </p>
+
+        <p class="mt-2 fs-5 fw-bolder blue" id="urdu">ڈیجیٹل تحقیق</p>
+        <p class="mt-2 me-5 fs-5" id="urdu">
+            جدید دور کے تقاضوں کو مدنظر رکھتے ہوئے طلباء کو ڈیجیٹل تحقیقی ٹولز
+            اور وسائل استعمال کرنے کی تربیت دی جاتی ہے۔
+        </p>
+
+        <h3 class="text-end mt-5 blue">نتائج</h3>
+        <p class="mt-2 fs-5" id="urdu">
+            طلباء اردو ادب اور لسانیات کے میدان میں نئے رجحانات متعارف کرانے
+            کے قابل ہو جائیں گے۔
+        </p>
+        <p class="mt-2 fs-5" id="urdu">
+            تحقیق کے ذریعے اردو زبان کی علمی ترقی میں حصہ ڈال سکیں گے۔
+        </p>
+        <p class="mt-2 fs-5" id="urdu">
+            تنقیدی اور تخلیقی صلاحیتوں کے ذریعے ادب و لسانیات کے مسائل کے حل
+            کے لیے قابل قدر خدمات فراہم کر سکیں گے۔
+        </p>
+    </div>
+</div>
+
+<style>
+    /* بٹن کے اندر تیر کا نشان بائیں طرف کرنے کے لیے (چونکہ تحریر دائیں طرف ہے) */
+    .accordion-button::after {
+        margin-left: 0 !important;
+        margin-right: auto !important;
+    }
+    /* اگر آپ کا بوٹسٹریپ RTL ورژن نہیں ہے تو اس سے زبردستی ٹیکسٹ دائیں ہوگا */
+    .text-end {
+        text-align: right !important;
+    }
+</style>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        // Hide all content initially
+        $(".content").hide();
+
+        // Show initial description
+        $("#degree-desc").show();
+
+        // Activate first menu item by default
+        $("ul.info-table-list li[data-target='degree-desc']")
+          .addClass("active")
+          .attr("aria-current", "true")
+          .css({
+            "background-color": "#3e4095",
+            color: "white",
+          });
+
+        // Click handler for menu items
+        $("ul.info-table-list li").click(function () {
+          var targetId = $(this).data("target");
+
+          // FIXED: Reset ALL menu items to blue color (text visible)
+          $("ul.info-table-list li")
+            .removeClass("active")
+            .attr("aria-current", "false")
+            .css({
+              "background-color": "transparent",
+              color: "#3e4095", // YEH LINE ZAROORI HAI - text blue dikhe ga
+            });
+
+          // Highlight clicked item
+          $(this).addClass("active").attr("aria-current", "true").css({
+            "background-color": "#3e4095",
+            color: "white",
+          });
+
+          // Show selected content
+          $(".content").hide();
+          $("#" + targetId).show();
+
+          // Scroll to content
+          setTimeout(function () {
+            $("html, body").animate(
+              {
+                scrollTop: $("#" + targetId).offset().top - 150,
+              },
+              100,
+            );
+          }, 500);
+
+          return false;
+        });
+
+               let currentOpenItem = null;
+            document.querySelectorAll('#mphilUrduAccordion .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Close all other items and reset other buttons
+                    document.querySelectorAll('#mphilUrduAccordion .accordion-button').forEach(btn => {
+                        if (btn !== this) {
+                            btn.classList.add('collapsed');
+                            btn.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                    document.querySelectorAll('#mphilUrduAccordion .accordion-collapse').forEach(item => {
+                        if (item !== collapseElement) {
+                            item.classList.remove('show');
+                        }
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+
+      });
+
+      // Preloader
+      // function showLoader() {
+      //   $(".preloader").fadeIn(100);
+      // }
+
+      // function hideLoader() {
+      //   $(".preloader").fadeOut(100);
+      // }
+    </script>
+  </body>
+</html>

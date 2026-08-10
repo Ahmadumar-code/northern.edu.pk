@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            text-align: center;
+        } */
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            margin-top: 20px;
+            color: #555;
+        } */
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+        }
+
+        @media (max-width: 448px) {
+        .fixed-navbar-new {
+          border-bottom: 2px solid #3e4095;
+          position: fixed;
+          top: 0;
+          left: 0;
+          background-color: white;
+          padding: 10px 20px;
+          z-index: 1000;
+          margin-top: -30px;
+          margin-left: -30px;
+          width: 115% !important;
+        }
+    }
+
+
+    @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width:  100%) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+</head>
+<body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <!--<h3>Software Engineering</h3>-->
+                <img src="assets1/images/BSCSAI.webp" alt="BS Computer Science (BSCS) program - Learn programming, AI, and software development at Northern University">
+
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">4 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="accreditation">Accreditation</li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+       <div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Degree Description</h1>
+      <p class="desc">
+    In today’s technology-driven era, the demand for computer scientists in Pakistan is rapidly growing due to increased reliance on technology across various sectors. The Bachelor of Science in Computer Science with a specialization in Artificial Intelligence offers a comprehensive and forward-thinking education for students passionate about computer systems. This degree provides a strong foundation in computer science, preparing graduates to thrive in an ever-evolving technological landscape.<br><br>
+
+    As information technology advances, there is a greater need for professionals who grasp core computing concepts. The program begins with essential principles such as programming, data structures, algorithms, and computer architecture. Students develop proficiency in multiple programming languages and acquire problem-solving skills to address complex real-world challenges.<br><br>
+
+    With a focus on Artificial Intelligence, this specialization equips graduates with a diverse skill set, making them adaptable to various career opportunities in computer science. Students gain the tools necessary to succeed in fields ranging from software development to database management and beyond.<br><br>
+</p>
+        
+        <div class="accordion" id="faqAccordionAI">
+            <!-- Question 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOneAI">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseOneAI">
+                        Why is this degree relevant in Pakistan's current market?
+                    </button>
+                </h2>
+                <div id="collapseOneAI" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        With increased reliance on technology across various sectors, the demand for computer scientists with AI expertise is growing rapidly in Pakistan.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwoAI">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseTwoAI">
+                        What are the core computing principles taught?
+                    </button>
+                </h2>
+                <div id="collapseTwoAI" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        The program covers essential concepts such as programming, data structures, algorithms, and computer architecture.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThreeAI">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseThreeAI">
+                        What programming skills will students acquire?
+                    </button>
+                </h2>
+                <div id="collapseThreeAI" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Students develop proficiency in multiple programming languages and gain problem-solving skills to address real-world challenges.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourAI">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseFourAI">
+                        How does the AI specialization impact career growth?
+                    </button>
+                </h2>
+                <div id="collapseFourAI" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        This specialization equips graduates with a forward-thinking education, preparing them to thrive in an ever-evolving technological landscape.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFiveAI">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseFiveAI">
+                        In which fields can AI graduates find opportunities?
+                    </button>
+                </h2>
+                <div id="collapseFiveAI" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Graduates are prepared for various roles ranging from software development and database management to specialized AI-driven positions.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            <div class="container my-5">
+          <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Eligibility criteria icon - Admission requirements at Northern University" style="padding: 0px;">
+                                <div>
+                                    <h3 class="fs-5">Eligibility Criteria</h3>
+                                  <p class="desc">(Minimum 50% Marks in intermediate is required according to HEC) </p>
+                                    <div class="custom-list">
+                                        <p class="desc">FSC (Pre-Engineering, Pre-Medical), DAE, and ICS with Mathematics.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission procedure icon - Step-by-step admission process at Northern University" style="padding: 0px;" onerror="this.src='assets/img/icon/ADMISSION-FORM.svg';">
+                                <div>
+                                    <h3 class="fs-5">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc">•	Picture</p>
+                                                        <p class="desc">•	CNIC/B-Form</p>
+                                                        <p class="desc">•	Matric Result Card</p>
+                                                        <p class="desc">•	Intermediate Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue">2. Campus Visit</p>
+                                            <p class="desc">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Selection process icon - Final selection criteria for university admission" style="padding: 0px;" onerror="this.src='assets/img/icon/Merit-List.svg';">
+                                <div>
+                                    <h3 class="fs-5">Selection</h3>
+                                  <p class="desc">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+       
+
+         <div id="credit-hours" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Degree Requirements</h2>
+           <p class="desc" style="text-align: center;">
+            BSCS (AI) Program has 45 courses to earn 132 credit hours.
+            </p>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                        <tr class="table-head">
+                            <td>Areas</td>
+                            <td>Credit Hours</td>
+                            <td>Courses</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>Computing Core  </td>
+                            <td>46</td>
+                            <td>14</td>
+                        </tr>
+                        <tr>
+                            <td>Domain Core </td>
+                            <td>18</td>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <td>Domain Elective </td>
+                            <td>21</td>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <td>Mathematics & Supporting Courses </td>
+                            <td>12</td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>Elective Supporting Courses </td>
+                            <td>3</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>General Education Requirement </td>
+                            <td>32</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Total</strong></td>
+                            <td><strong>132</strong></td>
+                            <td><strong>45</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+         </div>
+
+               <div id="accreditation" class="content mt-3 bottom">
+    
+    <div>
+        <h2 class="title blue" id="main-head">Accreditation</h2>
+        
+        <p class="desc">
+                      The <strong>BSCS program </strong> is accredited by the <strong>National Computing Education Accreditation Council (NCEAC) </strong>.
+
+        </p>
+       <div class="mt-3 text-center">
+    <img src="assets/img/NCEAC.webp" alt="NCEAC Logo" style="max-width: 150px;">
+</div>
+    </div>
+</div>
+
+         <div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <!-- <p class="desc" style="color: #3e4095;">BS Computer Science Program</p> -->
+
+    <!-- Responsive Table Wrapper -->
+    <div class="table-responsive">
+          <table class="table table-bordered main-table">
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Semester</th>
+                    <th>Academic Term</th>
+                    <th>Tuition Fee</th>
+                    <th>Admission Fee</th>
+                    <th>Extracurricular Fee</th>
+                    <th>Total Payable</th>
+                </tr>
+            </thead>
+            <tbody>
+              <tr>
+    <td rowspan="3" class="text-center align-middle">BSCS (AI)</td>
+    <td>1st Semester</td>
+    <td>Fall 2026</td>
+    <td>35,000</td>
+    <td>11,000</td>
+    <td>1000</td>
+    <td>47,000</td>
+</tr>
+                <tr>
+                    <td>2nd & 3rd Semester</td>
+              <td style="white-space: normal; line-height: 1.4;">
+                 
+  Spring 2026<br>
+  Fall 2025<br>
+  
+</td>
+                    <td>38,500</td>
+                    <td>-</td>
+                    <td>1000</td>
+                    <td>39,500</td>
+                </tr>
+                        <tr>
+                    <td>4th-8th Semesters</td>
+              <td style="white-space: normal; line-height: 1.4;">
+                 
+  Spring 2025<br>
+  Fall 2024<br>
+  Spring 2024<br>
+   Fall 2023<br>
+  Spring 2023<br>
+  
+</td>
+                    <td>37,000</td>
+                    <td>-</td>
+                    <td>1000</td>
+                    <td>38,000</td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+             
+                <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>
+               
+            </ul>
+        </p>
+    </div>
+</div>
+
+         <div id="fee-structure-content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Fee Structure</h2>
+            <p class="desc" style="color: #3e4095;">Fees Payable at the Time of Admission:</p>
+        
+            <!-- Responsive Table Wrapper -->
+            <div class="table-responsive">
+                <table class="table table-bordered main-table">
+                    <tbody>
+                        <tr class="table-row">
+                            <td class="table-col"><strong>Admission Fee (one-time payable)</strong></td>
+                            <td class="table-col"><strong>10,000/-</strong></td>
+                        </tr>
+                        <tr class="table-row">
+                            <td class="table-col"><strong>Tuition Fee Per Semester</strong></td>
+                            <td class="table-col"><strong>30,250/-</strong></td>
+                        </tr>
+                        <tr class="table-row">
+                            <td class="table-col"><strong>Total</strong></td>
+                            <td class="table-col"><strong>40,250/-</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+         <div id="PLOs" class="content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Learning Outcomes</h2><br />
+
+            <p class="desc">Students will be able to:</p>
+                   
+                    <div>
+                        <p class="desc">• Gain strong programming skills to write efficient and reliable code in multiple languages.</p>
+                        <p class="desc">• Design, analyze, and implement algorithms to solve complex computing problems.</p>
+                        <p class="desc">• Develop, test, and maintain software applications that meet user needs.</p>
+                        <p class="desc">• Organize and manage data effectively through data structures.</p>
+                        <p class="desc">• Create, manage, and use databases for storing and retrieving information.</p>
+                        <p class="desc">• Understand how computer networks work and how to build and manage them.</p>
+                        <p class="desc">• Gain knowledge about cybersecurity to protect systems from threats and attacks.</p>
+                        <p class="desc">• Enhance critical thinking and problem-solving through textual analysis.</p>
+                        <p class="desc">• Build interactive websites and mobile apps.</p>
+                        <p class="desc">• Apply machine learning techniques to real-world problems.</p>
+                        <p class="desc">• Prepare for careers in teaching, publishing, or media.</p>
+                        <p class="desc">• Work effectively in teams on technical projects.</p>
+                        <p class="desc">• Plan, execute, and complete projects within set deadlines and budgets.</p>
+                        <p class="desc">• Communicate technical ideas clearly through written reports and presentations</p>
+                    </div>
+         </div>
+
+
+
+        <div id="4-year-timetable" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue">4 Year Plan</h2><br/>
+    
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <tr class="table-head">
+                <td>#</td>
+                <td>Sem #</td>
+                <td>Code</td>
+                <td>Pre-Reqs</td>
+                <td>Course Title</td>
+                <td>Domain</td>
+                <td>Credit Hours</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <!-- Semester 1 -->
+                <tr>
+                    <td id="colspan" colspan="7" class="table-col">Semester 1</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>ECS-121</td>
+                    <td></td>
+                    <td class="text-start">Programming Fundamentals</td>
+                    <td>Core</td>
+                    <td>4 (3-3)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>ECS-101</td>
+                    <td></td>
+                    <td class="text-start">Application of Information & Communication Technologies</td>
+                    <td>GER</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>ECS-111</td>
+                    <td></td>
+                    <td class="text-start">QR 1 (Discrete Structures)</td>
+                    <td>GER</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>1</td>
+                    <td>SMT-111</td>
+                    <td></td>
+                    <td class="text-start">QR 2 (Calculus and Analytic Geometry)</td>
+                    <td>GER</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>HEN-111</td>
+                    <td></td>
+                    <td class="text-start">Functional English</td>
+                    <td>GER</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>*</td>
+                    <td>1</td>
+                    <td>SMT-100</td>
+                    <td></td>
+                    <td class="text-start">Pre Calculus-I</td>
+                    <td>Maths</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>*</td>
+                    <td>1</td>
+                    <td>SMT-101</td>
+                    <td></td>
+                    <td class="text-start">Pre Calculus-II</td>
+                    <td>Maths</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td colspan="7">* For medical students only</td>
+                </tr>
+
+                <!-- Semester 2 -->
+                <tr>
+                    <td id="colspan" colspan="7" class="table-col">Semester 2</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>2</td>
+                    <td>ECS-122</td>
+                    <td>ECS-121</td>
+                    <td class="text-start">Object Oriented Programming</td>
+                    <td>Core</td>
+                    <td>4 (3-3)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>2</td>
+                    <td>ECS-141</td>
+                    <td></td>
+                    <td class="text-start">Database Systems</td>
+                    <td>Core</td>
+                    <td>4 (3-3)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>2</td>
+                    <td>ECS-151</td>
+                    <td></td>
+                    <td class="text-start">Digital Logic Design</td>
+                    <td>Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>2</td>
+                    <td>SMT-112</td>
+                    <td>SMT-111</td>
+                    <td class="text-start">Multivariable Calculus</td>
+                    <td>Maths</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>2</td>
+                    <td>SMT-113</td>
+                    <td>SMT-111</td>
+                    <td class="text-start">Linear Algebra</td>
+                    <td>Maths</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <!-- <tr>
+                    <td>45</td>
+                    <td>2</td>
+                    <td>HPS-112</td>
+                    <td></td>
+                    <td class="text-start">Pakistan Studies</td>
+                    <td>GER</td>
+                    <td>2 (2-0)</td>
+                </tr> -->
+
+                <!-- Semester 3 -->
+                <tr>
+                    <td id="colspan" colspan="7" class="table-col">Semester 3</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>3</td>
+                    <td>ECS-213</td>
+                    <td>ECS-122</td>
+                    <td class="text-start">Data Structures</td>
+                    <td>Core</td>
+                    <td>4 (3-3)</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>3</td>
+                    <td>ECS-261</td>
+                    <td></td>
+                    <td class="text-start">Information Security</td>
+                    <td>Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>3</td>
+                    <td>ECS-271</td>
+                    <td></td>
+                    <td class="text-start">Artificial Intelligence</td>
+                    <td>Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>3</td>
+                    <td>ECS-253</td>
+                    <td></td>
+                    <td class="text-start">Computer Networks</td>
+                    <td>Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td>3</td>
+                    <td>ECS-231</td>
+                    <td></td>
+                    <td class="text-start">Software Engineering</td>
+                    <td>Core</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td>3</td>
+                    <td>SMT-221</td>
+                    <td></td>
+                    <td class="text-start">Probability & Statistics</td>
+                    <td>Maths</td>
+                    <td>3 (3-0)</td>
+                </tr>
+
+                <!-- Semester 4 -->
+                <tr>
+                    <td id="colspan" colspan="7" class="table-col">Semester 4</td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td>4</td>
+                    <td>ECS-252</td>
+                    <td>ECS-151</td>
+                    <td class="text-start">Computer Organization & Assembly Language</td>
+                    <td>Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td>4</td>
+                    <td>ECS-212</td>
+                    <td></td>
+                    <td class="text-start">Theory of Automata</td>
+                    <td>Domain Core</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td>4</td>
+                    <td>ECS-261</td>
+                    <td></td>
+                    <td class="text-start">Programming for AI</td>
+                    <td>Domain Elective</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>20</td>
+                    <td>4</td>
+                    <td>ECS-254</td>
+                    <td></td>
+                    <td class="text-start">Natural Science (Applied Physics)</td>
+                    <td>GER</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>21</td>
+                    <td>4</td>
+                    <td>HEN-212</td>
+                    <td>HEN-111</td>
+                    <td class="text-start">Expository Writing</td>
+                    <td>GER</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td>4</td>
+                    <td>HGE-211</td>
+                    <td></td>
+                    <td class="text-start">Islamic Studies</td>
+                    <td>GER</td>
+                    <td>2 (2-0)</td>
+                </tr>
+                <!-- <tr>
+                    <td>40</td>
+                    <td>4</td>
+                    <td>AMG-302</td>
+                    <td></td>
+                    <td class="text-start">Social Sciences (Introduction to Management)</td>
+                    <td>GER</td>
+                    <td>2 (2-0)</td>
+                </tr> -->
+
+                <!-- Semester 5 -->
+                <tr>
+                    <td id="colspan" colspan="7" class="table-col">Semester 5</td>
+                </tr>
+                <tr>
+                    <td>23</td>
+                    <td>5</td>
+                    <td>ECS-356</td>
+                    <td></td>
+                    <td class="text-start">Operating Systems</td>
+                    <td>Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>24</td>
+                    <td>5</td>
+                    <td>ECS-314</td>
+                    <td></td>
+                    <td class="text-start">HCI & Computer Graphics</td>
+                    <td>Domain Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>25</td>
+                    <td>5</td>
+                    <td>ECS-361</td>
+                    <td>ECS-261</td>
+                    <td class="text-start">Artificial Neural Networks & Deep Learning</td>
+                    <td>Domain Elective</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>26</td>
+                    <td>5</td>
+                    <td>ECS-242</td>
+                    <td>ECS-141</td>
+                    <td class="text-start">Advance Database Management Systems</td>
+                    <td>Domain Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>27</td>
+                    <td>5</td>
+                    <td>ECS-384</td>
+                    <td>ECS-122</td>
+                    <td class="text-start">Mobile Application Development 1</td>
+                    <td>Domain Elective</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>28</td>
+                    <td>5</td>
+                    <td>AMG-302</td>
+                    <td></td>
+                    <td class="text-start">Social Science (Introduction to Management)</td>
+                    <td>GER</td>
+                    <td>3 (3-0)</td>
+                </tr>
+
+                <!-- Semester 6 -->
+                <tr>
+                    <td id="colspan" colspan="7" class="table-col">Semester 6</td>
+                </tr>
+                <tr>
+                    <td>29</td>
+                    <td>6</td>
+                    <td>ECS-315</td>
+                    <td>ECS-212</td>
+                    <td class="text-start">Compiler Construction</td>
+                    <td>Domain Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>30</td>
+                    <td>6</td>
+                    <td>ECS-324</td>
+                    <td>ECS-356</td>
+                    <td class="text-start">Parallel & Distributed Computing</td>
+                    <td>Domain Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>31</td>
+                    <td>6</td>
+                    <td>ECS-355</td>
+                    <td>ECS-252</td>
+                    <td class="text-start">Computer Architecture</td>
+                    <td>Domain Core</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>32</td>
+                    <td>6</td>
+                    <td>ECS-262</td>
+                    <td>ECS-271</td>
+                    <td class="text-start">Machine Learning</td>
+                    <td>Domain Elective</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>33</td>
+                    <td>6</td>
+                    <td>ECS-363</td>
+                    <td>ECS-361</td>
+                    <td class="text-start">Computer Vision</td>
+                    <td>Domain Elective</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>34</td>
+                    <td>6</td>
+                    <td>ECS-466</td>
+                    <td></td>
+                    <td class="text-start">Deep Learning</td>
+                    <td>Domain Elective</td>
+                    <td>3 (2-3)</td>
+                </tr>
+
+                <!-- Semester 7 -->
+                <tr>
+                    <td id="colspan" colspan="7" class="table-col">Semester 7</td>
+                </tr>
+                <tr>
+                    <td>35</td>
+                    <td>7</td>
+                    <td>ECS-498</td>
+                    <td></td>
+                    <td class="text-start">Final Year Project - I</td>
+                    <td>Core</td>
+                    <td>2 (0-6)</td>
+                </tr>
+                <tr>
+                    <td>36</td>
+                    <td>7</td>
+                    <td>ECS-418</td>
+                    <td>ECS-213</td>
+                    <td class="text-start">Analysis of Algorithms</td>
+                    <td>Core</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                   <tr>
+                    <td>45</td>
+                    <td>2</td>
+                    <td>HPS-112</td>
+                    <td></td>
+                    <td class="text-start">Pakistan Studies</td>
+                    <td>GER</td>
+                    <td>2 (2-0)</td>
+                </tr>
+                <tr>
+                    <td>37</td>
+                    <td>7</td>
+                    <td>ECS-364</td>
+                    <td>ECS-361</td>
+                    <td class="text-start">Natural Language Processing</td>
+                    <td>Domain Elective</td>
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>38</td>
+                    <td>7</td>
+                    <td>AMG-311</td>
+                    <td></td>
+                    <td class="text-start">Social Science (Introduction to Marketing)</td>
+                    <td>SS</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>39</td>
+                    <td>7</td>
+                    <td>HEN-413</td>
+                    <td>HEN-111</td>
+                    <td class="text-start">Technical & Business Writing</td>
+                    <td>EN</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>40</td>
+                    <td>7</td>
+                    <td>HGE-423</td>
+                    <td></td>
+                    <td class="text-start">Entrepreneurship</td>
+                    <td>GER</td>
+                    <td>2 (2-0)</td>
+                </tr>
+
+                <!-- Semester 8 -->
+                <tr>
+                    <td id="colspan" colspan="7" class="table-col">Semester 8</td>
+                </tr>
+                <tr>
+                    <td>42</td>
+                    <td>8</td>
+                    <td>ECS-499</td>
+                    <td>ECS-498</td>
+                    <td class="text-start">Final Year Project - II</td>
+                    <td>Core</td>
+                    <td>4 (0-12)</td>
+                </tr>
+                <tr>
+                    <td>43</td>
+                    <td>8</td>
+                    <td>HGE-421</td>
+                    <td></td>
+                    <td class="text-start">Ideology and Constitution of Pakistan</td>
+                    <td>GER</td>
+                    <td>2 (2-0)</td>
+                </tr>
+                <tr>
+                    <td>44</td>
+                    <td>8</td>
+                    <td>HGE-431</td>
+                    <td></td>
+                    <td class="text-start">Arts & Humanities (Professional Practices)</td>
+                    <td>GER</td>
+                    <td>2 (2-0)</td>
+                </tr>
+                <tr>
+                    <td>45</td>
+                    <td>8</td>
+                    <td>HGE-422</td>
+                    <td></td>
+                    <td class="text-start">Civics and Community Engagement</td>
+                    <td>GER</td>
+                    <td>2 (2-0)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+       
+       
+       <div class="container my-5">
+    <div id="hod-message" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">HoD Message</h1><br />
+
+        <p class="desc">Message From the Head, Department of Computer Science (Artificial Intelligence)</p>
+
+        <div>
+            <p class="desc">
+                Welcome to the Department of Computer Science at Northern University Nowshera. We are living in the age of the "AI Revolution," where intelligent machines are transforming every aspect of human life. Our <strong>BSCS (Artificial Intelligence)</strong> program is designed to put you at the forefront of this exciting technological frontier.
+            </p>
+            
+            <p class="desc">
+                The curriculum for the AI track is focused on empowering students with the tools to build the future. From Machine Learning and Deep Learning to Natural Language Processing and Robotics, we provide a deep dive into the algorithms and data-driven strategies that power modern innovation. Our goal is to develop thinkers who can create systems that see, hear, and make decisions.
+            </p>
+            
+            <p class="desc">
+                We bridge the gap between abstract mathematics and real-world application. Through specialized AI labs, research projects, and industry collaborations, our students learn to solve complex problems using intelligent automation. We also place a strong emphasis on the ethical use of AI to ensure our graduates contribute positively to society.
+            </p>
+            
+            <p class="desc">
+                I warmly invite you to join us and embark on a journey to explore the limitless possibilities of Artificial Intelligence. Together, let’s build the world of tomorrow.
+            </p><br>
+
+            <p><strong class="blue fs-5">Muhammad Athar</strong></p>
+            <p class="desc">HoD, Department of Computer Science<br>Northern University Nowshera</p>
+        </div>
+    </div>
+</div>
+
+        <div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Academic Advising for BS Computer Science Program</h2><br/>
+            <div class="mb-5">
+                <p>At Northern University,  we are dedicated to providing personalized academic advising to support students in the Bachelor of Science in Computer Science (BSCS)   program. Our mission is to guide students in achieving academic success and preparing for dynamic careers in the ever-evolving field of Computer Science.</p>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="mt-2">Roles of Academic Advisors</h3>
+                <p class="mb-4">Our academic advisors play a pivotal role in shaping the educational journey of our students:</p>
+                <div>
+                   <p class="desc"><strong>Course Planning:</strong> Advisors assist students in developing well-structured course schedules, ensuring timely completion of degree requirements while focusing on their interests in computer science.</p>
+
+                    <p class="desc"><strong>Goal Setting:</strong> Advisors help students establish clear academic and career objectives, aligning their coursework and extracurricular activities with their ambitions in this advancing field.</p>
+                    <p class="desc"><strong>Program Clarification: </strong> Advisors explain the curriculum, degree requirements, and academic policies, addressing students’ questions to ensure clarity and confidence in their academic path.</p>
+                    
+                    <p class="desc"><strong>Tracking Progress: </strong>Advisors monitor students' progress, addressing challenges proactively to keep them on track toward successful program completion.</p>
+
+                    <p class="desc"><strong>Resource Guidance: </strong> Advisors recommend workshops, tutorials, and study opportunities to strengthen students’ expertise in various computer science domains.</p>
+                    <p class="desc"><strong>Career Advising:   </strong> Advisors guide students in exploring career paths, securing internships, and preparing for life beyond academia.</p>
+                </div>
+            </div>
+
+
+            <div class="mb-5">
+                <h3 class="mt-2">Job Fair and Career Opportunities</h3>
+                <p class="mb-4">As students near graduation, Northern University hosts an Annual Job Fair to connect students with industry leaders and provide pathways to rewarding careers.</p>
+
+                <p class="mb-4">Key Features of the BSCS Job Fair:</p>
+                <div class="mb-5">
+                    <p class="desc"><strong>Industry Collaboration: </strong> Partnering with leading tech companies, Northern University offers job opportunities in fields like software development, data analysis, system architecture, and IT consulting.</p>
+
+                    <p class="desc"><strong>Interview Preparation: </strong> Students benefit from specialized sessions that focus on programming, algorithm design, and ethical considerations, ensuring they excel in technical interviews.</p>
+
+                    <p class="desc"><strong>Professional Networking: </strong> The job fair facilitates direct engagement with industry professionals, offering insights into the tech job market and building connections for future opportunities.</p>
+                    
+                    <p class="desc"><strong>Job Placement Support: </strong>Many students secure employment offers during the fair. Our career services team provides continued assistance even after graduation, ensuring a smooth transition into the workforce.</p>
+                </div>
+            </div>
+        </div>
+
+        
+
+
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h2 class="title blue">Facilities</h2>
+                <p class="mt-2">Northern University provides state-of-the-art facilities designed to foster a productive and engaging learning environment. With cutting-edge infrastructure and modern resources, the university supports students in achieving academic excellence and driving innovation.</p>
+
+                <h3 class="mt-4 fs-5">Campus Facilities</h3>
+                <p class="mt-2">The campus is equipped with spacious lecture halls and classrooms designed to create an interactive and comfortable learning experience. These spaces feature the latest audio-visual equipment, ensuring students benefit from high-quality instruction and the tools needed for effective discussions and presentations.</p>
+                 
+
+                <h3 class="mt-4 fs-5">Computer Labs</h3>
+                <p class="mt-2">Northern University boasts five computer labs, including four for teaching and one dedicated to research. These labs are equipped with powerful Intel multi-core systems, offering students access to advanced technology for programming, software development, data analysis, and other computing needs.</p>
+
+                <h3 class="mt-4 fs-5">Network Connectivity</h3>
+                <p class="mt-2">All facilities are interconnected through a fast and reliable network infrastructure. With high-speed Ethernet connections, students can collaborate efficiently, access online resources, and conduct research seamlessly.</p>
+        </div>
+
+        <div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Final Year Projects & Research</h2>
+            <p class="desc">
+                   Northern University empowers students to tackle real-world challenges through innovative Final Year Projects (FYPs) and research opportunities.
+            </p>
+            <br>
+
+            <h3 style="color: #3e4095; text-align: center;">Types of Projects</h3>
+            <div>
+              <p class="desc"><strong>1.	Research-Based Projects: </strong> Exploring advanced concepts like machine learning, data science, and information systems to generate impactful solutions.</p>
+              <p  class="desc"><strong>2.	Application-Based Projects: </strong>Developing practical applications in web, mobile, and IoT systems.</p>
+            </div>
+            <br>
+            
+            <h3 style="color: #3e4095; text-align: center;">Key Tracks</h3>
+
+            <div>
+                <div>
+                    <!-- <span>•</span>                  -->
+                    <p class="desc"><strong>1.	Generative AI Projects: </strong>Students delve into cutting-edge AI technologies, such as Generative Adversarial Networks (GANs), to create innovative solutions.</p>
+                </div>
+                <div>
+                    <!-- <span>•</span> -->
+                    <p class="desc"><strong>2.	Data Science Projects: </strong>Focusing on predictive analytics, classification, and data clustering to solve real-world problems.</p>
+                </div>
+                <div>
+                    <!-- <span>•</span> -->
+                    <p class="desc"><strong>3.	Web and Mobile App Development:</strong>Building interactive apps using modern frameworks like React, Angular, and Flutter.</p>
+                </div>
+                <div>
+                    <!-- <span>•</span> -->
+                    <p class="desc"><strong>4.	IoT Hardware Systems: </strong>Designing smart systems that connect devices through the Internet of Things.</p>
+                </div>
+            </div>
+            <br/>
+
+            <h3 style="color: #3e4095; text-align: center;">Examples of FYPs</h3>
+            <div>
+                <div>
+                    <!-- <span>•</span>                  -->
+                    <p class="desc"><strong>1.	Smart Agriculture System: </strong>IoT-based solution for precision farming.</p>
+                </div>
+                <div>
+                    <!-- <span>•</span> -->
+                    <p class="desc"><strong>2.	E-Learning Platform: </strong>A web app for collaborative learning.</p>
+                </div>
+                <div>
+                    <!-- <span>•</span> -->
+                    <p class="desc"><strong>3.	Expense Tracker:</strong>A mobile app for efficient financial management.</p>
+                </div>
+            </div>
+        </div>
+</div>
+</div>
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#3e4095',
+                'color': 'white'
+            });
+    
+            // Delay before smooth scroll to the degree-desc content on page load
+            // setTimeout(function() {
+            //     $('html, body').animate({
+            //         scrollTop: $("#degree-desc").offset().top
+            //     }, {
+            //         duration: 300, // Adjusted duration
+            //         easing: 'swing'
+            //     });
+            // }, 500); // 500 milliseconds delay
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                     'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#3e4095',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+            
+        let currentOpenItem = null;
+            document.querySelectorAll('#faqAccordionAI .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Reset all buttons and panels first
+                    document.querySelectorAll('#faqAccordionAI .accordion-button').forEach(btn => {
+                        btn.classList.add('collapsed');
+                        btn.setAttribute('aria-expanded', 'false');
+                    });
+                    document.querySelectorAll('#faqAccordionAI .accordion-collapse').forEach(item => {
+                        item.classList.remove('show');
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        });
+    </script>
+    
+    
+    
+
+    
+
+</html>

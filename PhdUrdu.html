@@ -1,0 +1,1604 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css" />
+    <link rel="stylesheet" href="assets1/css/academic_program.css" />
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/animate.min.css" />
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="assets/css/nice-select.min.css" />
+    <link rel="stylesheet" href="assets/css/magnific.min.css" />
+    <link rel="stylesheet" href="assets/css/slick.min.css" />
+    <link rel="stylesheet" href="assets/css/inpage-style.css" />
+    <link rel="stylesheet" href="assets/css/owl.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <style>
+    #note {
+        color: #000 !important;
+      }
+      .list-group-item.active {
+        border-color: transparent;
+      }
+      .content h2 {
+        text-align: center;
+        color: #333;
+      }
+      .content {
+        text-align: justify;
+        font-weight: 500;
+        color: black;
+      }
+      h2 {
+        text-align: center;
+      }
+      p {
+        margin-top: 1em;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        color: #333;
+      }
+      .content {
+        margin: 20px auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      h2,
+      h3 {
+        text-align: center;
+        color: #333;
+      }
+      p,
+      ul {
+        text-align: justify;
+        margin: 10px 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 10px;
+      }
+      .example-project {
+        font-style: italic;
+        color: #666;
+      }
+      .white-icon {
+        color: white;
+      }
+      .enhanced-logo img {
+        width: 150px;
+        height: auto;
+      }
+      .apply-now-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 20px;
+        font-size: 16px;
+        white-space: nowrap;
+        min-width: 120px;
+        height: 40px;
+        line-height: 1;
+      }
+
+      /* Career Section Specific Styles */
+      .career-main-heading {
+        color: #3e4095 !important;
+        font-weight: bold;
+        font-size: 1.5rem;
+        margin: 20px 0 10px 0;
+        text-align: right;
+      }
+
+      .career-sub-heading {
+        color: #3e4095 !important;
+        font-weight: 600;
+        font-size: 1.25rem;
+        margin: 15px 0 8px 0;
+        text-align: right;
+      }
+
+      /* Force all list items in career section to be black */
+      #career ul li {
+        color: #000000 !important;
+        text-align: right;
+      }
+
+      /* Override any JavaScript inline styles */
+      #career li {
+        color: #000000 !important;
+      }
+
+      @media (max-width: 768px) {
+        .footer-area {
+          padding-left: 10px !important;
+          padding-right: 10px !important;
+        }
+        .custom-container-footer {
+          padding-left: 10px !important;
+          padding-right: 10px !important;
+        }
+        .widget_about .details {
+          text-align: center !important;
+        }
+        .widget_nav_menu {
+          text-align: center !important;
+        }
+        .widget_contact {
+          text-align: center !important;
+        }
+        .navbar-collapse {
+          display: none;
+        }
+        .navbar-collapse.show {
+          display: block;
+        }
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 105px !important;
+          margin-top: 50px !important;
+        }
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 14px !important;
+        }
+        .fee {
+          margin-top: 30px !important;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-bottom: -130px;
+          /* margin-left: -46px;
+          width: 308px; */
+        }
+      }
+      @media (min-width: 768px) and (max-width: 991px) {
+        #eng-container {
+          line-height: 1.6;
+          max-width: 700px;
+          margin: 0 auto;
+          padding: 30px;
+          background-color: white;
+        }
+        #margin-bottom {
+          margin-bottom: 30px;
+        }
+        #margin-top {
+          margin-top: 30px;
+        }
+        .admission-head {
+          margin-bottom: -40px;
+        }
+        .content {
+          margin-bottom: -130px;
+        }
+      }
+      @media (max-width: 480px) {
+        .fixed-navbar {
+          border-bottom: 2px solid #3e4095;
+          position: fixed;
+          top: 0;
+          left: 0;
+          background-color: white;
+          padding: 10px 20px;
+          z-index: 1000;
+          margin-top: -30px;
+          margin-left: -30px;
+          width: 115% !important;
+        }
+        #main-head {
+          font-size: 22px !important;
+        }
+        .admission-head {
+          margin-bottom: -40px;
+        }
+        #admin-sub-head {
+          font-size: 20px !important;
+        }
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+        }
+        .apply-para {
+          margin-left: -70px;
+        }
+        .apply-para-2 {
+          margin-top: 45px;
+        }
+        #admision-form {
+          margin-left: -70px;
+        }
+        .fee {
+          margin-top: 30px !important;
+        }
+        #text-center {
+          text-align: center;
+        }
+        .table-colored-row {
+          background-color: #3e4095;
+          color: #fff;
+          font-weight: bold;
+          font-size: 14px;
+        }
+        .table-col {
+          font-size: 14px;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 100%;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 100%;
+          margin-bottom: -130px;
+        }
+        #margin-bottom {
+          margin-bottom: 30px;
+        }
+        #margin-top {
+          margin-top: 30px;
+        }
+      }
+      @media (max-width: 400px) {
+        #main-head {
+          font-size: 22px !important;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 335px;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 330px;
+          margin-bottom: -130px;
+        }
+      }
+      @media (max-width: 380px) {
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 17px !important;
+        }
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+          font-size: 16px !important;
+        }
+        .table-colored-row {
+          background-color: #3e4095;
+          color: #fff;
+          font-weight: bold;
+          font-size: 14px;
+        }
+        .table-col {
+          font-size: 14px;
+        }
+        .main-table {
+          width: 300px !important;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 327px;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 318px;
+          margin-bottom: -130px;
+        }
+      }
+      @media (max-width: 100%) {
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 16px !important;
+        }
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+          font-size: 16px !important;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 312px;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: -11px;
+          width: 310px;
+          margin-bottom: -130px;
+        }
+        .main-table {
+          width: 300px !important;
+        }
+      }
+      @media (max-width: 448px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 105px !important;
+          margin-top: 30px !important;
+        }
+      }
+      @media (max-width: 400px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 90px !important;
+          margin-top: 30px !important;
+        }
+      }
+      @media (max-width: 380px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 80px !important;
+          margin-top: 30px !important;
+        }
+      }
+      @media (max-width: 100%) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 75px !important;
+          margin-top: 30px !important;
+        }
+      }
+      .preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      }
+      .preloader .loader {
+        border: 6px solid #f3f3f3;
+        border-top: 6px solid #3e4095;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body class="container-fluid">
+    <div class="preloader">
+      <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+      <div class="row" id="bs-eng-row">
+        <div class="col-lg-8 mt-4">
+          <img
+            src="assets1/images/PHD_Urdu.webp"
+            alt="PhD Urdu program - Doctoral research in Urdu language, poetry, and prose at Northern University"
+          />
+        </div>
+        <div class="col-lg-4 mt-4">
+          <div class="info-table programs-info-table">
+            <ul class="info-table-list">
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="degree-desc"
+              >
+                تفصیلِ ڈگری
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="hod-message"
+              >
+                سربراہ کا پیغام
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="procedure"
+              >
+                داخلہ کی شرائط
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="credit-hours"
+              >
+                ڈگری کے تقاضے
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="fee-structure-content"
+              >
+                فیس کی تفصیلات
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="PLOs"
+              >
+                سیکھنے کے نتائج اور فوائد
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="4-year-timetable"
+              >
+                چار سالہ تعلیمی منصوبہ
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="career"
+              >
+                اکیڈمک ایڈوائزنگ برائے ایم فل اردو پروگرام
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="facilities"
+              >
+                سہولیات
+              </li>
+              <li
+                class="list-group-item text-end"
+                id="program-list"
+                type="button"
+                data-target="fyp-research"
+              >
+                تھیسس اور تحقیق
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="col-lg-12 mt-3 bottom">
+        degree desc -->
+        <!-- <div id="degree-desc" class="content">
+          <div class="empty"></div>
+          <h1 class="title" id="main-head">تعارف</h1>
+          <p class="desc fs-5" id="urdu">
+            ناردرن یونیورسٹی نوشہرہ میں پی ایچ ڈی اردو پروگرام اردو زبان و ادب
+            اور لسانیات کے شعبے میں اعلیٰ تعلیم کے متلاشی طلباء کے لیے ایک منفرد
+            موقع فراہم کرتا ہے۔ یہ پروگرام تحقیق پر مبنی نصاب کے ذریعے طلباء کو
+            تنقیدی تجزیے، علمی تحقیق، اور تخلیقی صلاحیتوں کو فروغ دینے کی راہ
+            ہموار کرتا ہے۔ پی ایچ ڈی اردو پروگرام کا مقصد طلباء کو جدید تحقیقی
+            مہارتوں سے آراستہ کرنا ہے تاکہ وہ اردو ادب کے کلاسیکی اور جدید
+            موضوعات پر گہری تحقیق کر سکیں اور زبان و ادب کے میدان میں قومی اور
+            بین الاقوامی سطح پر نمایاں کردار ادا کر سکیں۔ تجربہ کار اساتذہ کی
+            رہنمائی، وسیع لائبریری، اور تحقیقی وسائل کی دستیابی اس پروگرام کو
+            تحقیق اور علم کے فروغ کے لیے مثالی بناتی ہے۔
+          </p> -->
+
+<div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content" dir="rtl">
+                 <h1 class="title" id="main-head">تعارف</h1>
+          <p class="desc fs-5" id="urdu">
+            ناردرن یونیورسٹی نوشہرہ میں پی ایچ ڈی اردو پروگرام اردو زبان و ادب
+            اور لسانیات کے شعبے میں اعلیٰ تعلیم کے متلاشی طلباء کے لیے ایک منفرد
+            موقع فراہم کرتا ہے۔ یہ پروگرام تحقیق پر مبنی نصاب کے ذریعے طلباء کو
+            تنقیدی تجزیے، علمی تحقیق، اور تخلیقی صلاحیتوں کو فروغ دینے کی راہ
+            ہموار کرتا ہے۔ پی ایچ ڈی اردو پروگرام کا مقصد طلباء کو جدید تحقیقی
+            مہارتوں سے آراستہ کرنا ہے تاکہ وہ اردو ادب کے کلاسیکی اور جدید
+            موضوعات پر گہری تحقیق کر سکیں اور زبان و ادب کے میدان میں قومی اور
+            بین الاقوامی سطح پر نمایاں کردار ادا کر سکیں۔ تجربہ کار اساتذہ کی
+            رہنمائی، وسیع لائبریری، اور تحقیقی وسائل کی دستیابی اس پروگرام کو
+            تحقیق اور علم کے فروغ کے لیے مثالی بناتی ہے۔
+          </p> 
+
+        
+        <div class="accordion" id="phdUrduFull">
+
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed text-end" type="button"  data-bs-target="#q1">
+                        1. پی ایچ ڈی اردو کیا ہے؟
+                    </button>
+                </h2>
+                <div id="q1" class="accordion-collapse collapse" data-bs-parent="#phdUrduFull">
+                    <div class="accordion-body bg-light text-end">یہ پروگرام درحقیقت اردو مطالعات میں اعلیٰ ترین تعلیمی ڈگری ہے، جس کا مقصد ادب، لسانیات، تنقید یا متعلقہ شعبوں میں اصل (Original) تحقیق کرنا ہے۔ یہ علم کے ذخیرے میں نئی جہتوں کا اضافہ کرنے کے ساتھ ساتھ قومی زبان کی ترویج وترقی کے لیے معاون مدد گار ہے</div>
+                </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed text-end" type="button"  data-bs-target="#q2">
+                        2. پی ایچ ڈی اردو کا دورانیہ کیا ہے؟
+                    </button>
+                </h2>
+                <div id="q2" class="accordion-collapse collapse" data-bs-parent="#phdUrduFull">
+                    <div class="accordion-body bg-light text-end">کم از کم: 3 سال، زیادہ سے زیادہ: 5 تا 8 سال (یونیورسٹی/HEC پالیسی کے مطابق)</div>
+                </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed text-end" type="button"  data-bs-target="#q3">
+                        3. اہلیت کا معیار کیا ہے؟
+                    </button>
+                </h2>
+                <div id="q3" class="accordion-collapse collapse" data-bs-parent="#phdUrduFull">
+                    <div class="accordion-body bg-light text-end">اردو یا متعلقہ شعبے میں ایم فل/ایم ایس (18 سالہ تعلیم)، کم از کم CGPA 3.0/4.0، HEC منظور شدہ داخلہ ٹیسٹ یا متعلقہ یونی ورسٹی کا ٹیسٹ پاس کرنا۔ انٹرویو اور ریسرچ پروپوزل کی منظوری۔</div>
+                </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed text-end" type="button"  data-bs-target="#q4">
+                        4. کیا داخلہ ٹیسٹ لازمی ہے؟
+                    </button>
+                </h2>
+                <div id="q4" class="accordion-collapse collapse" data-bs-parent="#phdUrduFull">
+                    <div class="accordion-body bg-light text-end">جی ہاں، امیدوار کو درج ذیل میں سے کسی ایک کو پاس کرنا ہوگا: یونیورسٹی کا داخلہ ٹیسٹ یا تسلیم شدہ ٹیسٹ جیسے National Testing Service (NTS) (GAT Subject)</div>
+                </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed text-end" type="button"  data-bs-target="#q5">
+                        5. کیا ریسرچ پروپوزل ضروری ہے؟
+                    </button>
+                </h2>
+                <div id="q5" class="accordion-collapse collapse" data-bs-parent="#phdUrduFull">
+                    <div class="accordion-body bg-light text-end">✔ جی ہاں (لازمی)۔ امیدوار کو اپنے منتخب موضوع پر ریسرچ پروپوزل/خاکہ جمع کروانا ہوگا۔</div>
+                </div>
+            </div>
+
+           
+
+        </div> </div>
+</div>
+
+<style>
+    /* بٹن کے اندر تیر کا نشان بائیں طرف کرنے کے لیے (چونکہ تحریر دائیں طرف ہے) */
+    .accordion-button::after {
+        margin-left: 0 !important;
+        margin-right: auto !important;
+    }
+    
+    /* اگر آپ کا بوٹسٹریپ RTL ورژن نہیں ہے تو اس سے زبردستی ٹیکسٹ دائیں ہوگا */
+    .text-end {
+        text-align: right !important;
+    }
+</style>
+
+            
+            
+        <!-- Accordion End -->
+
+    </div>
+</div>
+        <!-- hod message -->
+        <div id="hod-message" class="content mt-3 bottom">
+          <div class="empty"></div>
+          <h2 class="title blue" id="main-head">شعبہ سربراہ کا پیغام</h2>
+          <br />
+          <p class="desc fs-5" id="urdu">شعبہ اردو میں خوش آمدید</p>
+          <div>
+            <p class="desc fs-5" id="urdu">
+              ہم شعبہ اردو نادرن یونیورسٹی کی جانب سے نئے انے والے طلبہ و طالبات
+              کو خوش امدید کہتے ہیں جیسا کہ آپ جانتے ہیں کہ کسی بھی قوم کی اصل
+              پہچان اس کی قومی زبان ہوتی ہے اور زبان ہی قوم کو بین الاقوامی سطح
+              پر اصل شناخت دلاتی ہیں۔ زبان ابلاغ اور اظہار کا واحد ذریعہ ہے جو
+              تخلیق، تحقیق اور تنقید میں کلیدی کردار ادا کرتی ہیں ہم شعبہ اردو
+              کی جانب سے نئے تعلیمی سال میں آپ کا خیر مقدم کرتے ہیں۔ ہم اس سفر
+              میں آپ کے ساتھ رہیں گے۔
+            </p>
+            <p class="desc fs-5" id="urdu">
+              نادرن یونیورسٹی میں شعبہ اردو زبان و ادب کی ترقی کے لیے خلوص دل سے
+              کام کر رہا ہے ہماری پوری کوشش ہے کہ اردو زبان و ادب کے حوالے سے
+              ایسا ماحول پیدا کیا جائے جو طلبہ و طالبات میں تخلیقی مزاج،تنقیدی
+              شعور پیدا کرنے کے ساتھ ساتھ ان کی ذہنی صلاحیتوں کو جلا بخشے۔ ہمیں
+              یقین ہے کہ ادبیات اردو کی اس دنیا میں آپ نئے خیالات، امکانات اور
+              تخلیقی محرکات دریافت کرنے کے ساتھ ساتھ نئے افق بھی تلاش کریں
+              گے۔ہمارے اساتذہ کرام اس سفر میں آپ کی رہنمائی کے لیے معاون اور
+              مددگار رہیں گے۔
+            </p>
+            <p class="desc fs-5" id="urdu">
+              ہم آپ کو کامیاب و کامران اسکالر کی صورت میں دیکھنے کی تمنا رکھتے
+              ہیں تاکہ اردو کے علمی اور ادبی ورثے میں مزید اضافہ ہو۔
+            </p>
+            <p class="desc fs-5" id="urdu">
+              اللہ تعالیٰ ہم سب کا حامی و ناصر ہو۔
+            </p>
+          </div>
+        </div>
+
+        <!-- procedure -->
+        <div id="procedure" class="content mt-3 bottom">
+          <div class="empty"></div>
+          <div class="row">
+            <div class="col-sm-12 text-left">
+              <h2 class="title blue" id="main-head">داخلہ کی شرائط</h2>
+              <div class="mt-5">
+                <div>
+                  <ul class="custom-list">
+                    <li>
+                      <p class="desc fs-5" id="urdu">
+                        ایچ ای سی کےتسلیم شدہ تعلیمی ادارے سے ایم فل اردو ڈگری
+                        کا ہونا ضروری ہے
+                      </p>
+                    </li>
+                    <li>
+                      <p class="desc fs-5" id="urdu">کم از کم 3 سی جی پی اے</p>
+                    </li>
+                    <li>
+                      <p class="desc fs-5" id="urdu">
+                        NTS، GAT اور یونیورسٹی کے امتحانات میں پاس ہونے کے لیے
+                        درکار نمبرات
+                      </p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-5">
+                <div>
+                  <h4 id="urdu" class="fs-3">داخلے کا طریقہ کار</h4>
+                  <ol class="order-list">
+                    <li>
+                      <p class="desc fw-bold fs-4 blue" id="urdu">آن لائن</p>
+                      <ul class="unordered-list">
+                        <li>
+                          <p class="desc fs-5" id="urdu">
+                            جو افراد ناردرن یونیورسٹی میں داخلہ لینا چاہتے ہیں،
+                            وہ نیچے دیے گئے لنک پر کلک کر کے آن لائن درخواست دے
+                            سکتے ہیں
+                          </p>
+                        </li>
+                        <p id="urdu">
+                          <a
+                            id="admision-form"
+                            href="https://forms.gle/dFNEHSPhTbrQgkEY8"
+                            >داخلہ پورٹل</a
+                          >
+                        </p>
+                        <li>
+                          <p id="urdu" class="desc fs-5">
+                            آن لائن درخواست کے لیے درج ذیل دستاویزات کی اسکین
+                            کاپی درکار ہوگی
+                          </p>
+                          <ul class="desc-list">
+                            <li><p id="urdu" class="me-5 fs-5">تصویر</p></li>
+                            <li>
+                              <p id="urdu" class="me-5 fs-5">شناختی کارڈ</p>
+                            </li>
+                            <li>
+                              <p id="urdu" class="me-5 fs-5">
+                                میٹرک کی ڈی۔ایم ۔سی
+                              </p>
+                            </li>
+                            <li>
+                              <p id="urdu" class="me-5 fs-5">
+                                انٹرمیڈیٹ کی ڈی ایم سی
+                              </p>
+                            </li>
+                            <li>
+                              <p id="urdu" class="me-5 mb-5 fs-5">
+                                بی اے/بی ایس سی /ایم اے اُردوکی ڈگری مع
+                                ٹرانسکرپٹ
+                              </p>
+                            </li>
+                            <li>
+                              <p id="urdu" class="me-5 fs-5">
+                                ایم فل ڈگری معہ ٹرانسکرپٹ
+                              </p>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <p class="desc fw-bold fs-4 blue" id="urdu">
+                        کیمپس کا دورہ
+                      </p>
+                      <ul class="desc-list">
+                        <li>
+                          <p id="urdu" class="me-5 fs-5">
+                            جو افراد ناردرن یونیورسٹی میں داخلہ لینا چاہتے ہیں،
+                            وہ ہمارے دفتر کا دورہ کر کے درخواست فارم حاصل کر
+                            سکتے ہیں۔ فارم مکمل کرنے کے بعد، اسے مطلوبہ
+                            دستاویزات کے ساتھ بذات خود یا ڈاک کے ذریعے جمع
+                            کروائیں۔
+                          </p>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <h4 id="urdu" class="fs-3 blue">
+                        درخواست جمع کروانے کے بعد
+                      </h4>
+                      <ul class="desc-list">
+                        <li>
+                          <p id="urdu" class="me-5 fs-5">
+                            داخلہ ٹیم کی طرف سے داخلہ ٹسیٹ کی کال کا انتظار
+                            کریں۔
+                          </p>
+                        </li>
+                        <li>
+                          <p id="urdu" class="me-5 fs-5">
+                            میرٹ لسٹ میں شمولیت کی اطلاع حاصل کریں۔
+                          </p>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <h4 id="urdu" class="fs-3">نوٹ</h4>
+                      <ul class="desc-list">
+                        <li>
+                          <p id="urdu" class="me-5 fs-5">
+                            فیس کی ادائیگی مقررہ مدت تک لازم ہے۔ مقررہ مدت کے
+                            اندر فیس کی عدم ادائیگی کی صورت میں داخلہ منسوخ کیا
+                            جا سکتا ہے اور سیٹ اگلے امیدوار کو فراہم کی جاسکتی
+                            ہے۔
+                          </p>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <h4 id="urdu" class="fs-3">انتخاب</h4>
+                      <ul class="desc-list">
+                        <li>
+                          <p id="urdu" class="me-5 fs-5">
+                            تمام پی ایچ ڈی طلبہ کے داخلے داخلہ کمیٹی کے زیر
+                            نگرانی عمل میں آئیں گے اور تحریری داخلہ امتحان میں
+                            حاصل کردہ نمبر ، سابقہ تعلیمی کارکردگی اور انٹرویو
+                            کی بنیاد پر میرٹ لسٹ تیار کی جائے گی۔
+                          </p>
+                        </li>
+                      </ul>
+                    </li>
+                    
+                    <div class="text-end">
+                        <div class="d-flex justify-content-end align-items-center mb-3">
+                          <!-- <img
+                            src="assets/img/icon/Hechat (2).webp"
+                            alt="HEC HAT notice icon"
+                            class="me-2 hec-hat-icon"
+                          /> -->
+                          <h3 class="text-end fs-5 blue mb-0">
+                            HEC HAT داخلہ کا نوٹس
+                          </h3>
+                        </div>
+                        <div class="col-lg-8 mt-4 hec-hat-image ms-auto">
+                          <img
+                            src="assets1/images/HEC HAT.webp"
+                            alt="Advanced research and literary studies - MPhil English program at Northern University"
+                            class="img-fluid"
+                            style="align-items: center; display: block; margin-left: auto; margin-right: auto;"
+                          />
+                       </div>
+                    </div>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- credit hours -->
+        <div id="credit-hours" class="content mt-3 bottom">
+          <div class="empty"></div>
+          <h2 class="title blue" id="main-head">ڈگری کے تقاضے</h2>
+          <p class="desc fs-5" id="urdu">
+            پی ایچ ڈی اردو کے طلبہ کودو سمسٹرزمیں 18 تدریسی گھنٹوں پر مشتمل 6
+            کورسز مکمل کرنے ہوں گے، اور تحقیق کے لیے48 تدریسی گھنٹوں پر مشتمل
+            تحقیقی مقالہ مکمل کرنا ہوگا۔
+          </p>
+          <table class="table table-bordered main-table">
+            <thead>
+              <tr class="table-colored-row fw-bold fs-5">
+                <th class="table-col text-center">شعبے</th>
+                <th class="table-col text-center">کریڈٹ آورز</th>
+                <th class="table-col text-center">کورسز / مقالہ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="table-row fs-5">
+                <td class="table-col text-center">سمسٹر-1</td>
+                <td class="table-col text-center">09</td>
+                <td class="table-col text-center">3</td>
+              </tr>
+              <tr class="table-row fs-5">
+                <td class="table-col text-center">سمسٹر-2</td>
+                <td class="table-col text-center">09</td>
+                <td class="table-col text-center">3</td>
+              </tr>
+              <tr class="table-row fs-5">
+                <td class="table-col text-center">سمسٹر-3</td>
+                <td class="table-col text-center">48</td>
+                <td class="table-col text-center">1</td>
+              </tr>
+              <tr class="table-row fs-5">
+                <td class="table-col text-center">سمسٹر-4</td>
+                <td class="table-col text-center">48</td>
+                <td class="table-col text-center">مقالہ</td>
+              </tr>
+              <tr class="table-row fs-5">
+                <td class="table-col text-center">سمسٹر-5</td>
+                <td class="table-col text-center">48</td>
+                <td class="table-col text-center">مقالہ</td>
+              </tr>
+              <tr class="table-row fs-5">
+                <td class="table-col text-center">سمسٹر-6</td>
+                <td class="table-col text-center">48</td>
+                <td class="table-col text-center">مقالہ</td>
+              </tr>
+              <tr class="table-row fs-5">
+                <td class="table-col text-center" colspan="3" id="urdu">
+                  کل تدریسی گھنٹے: 66
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- fee structure -->
+       
+       
+       <div id="fee-structure-content" class="content mt-3 bottom">
+          <div class="empty"></div>
+          <h2 class="title blue" id="main-head" style="text-align: right">
+            <strong>فیس کی تفصیلات</strong>
+          </h2>
+          <div class="table-responsive">
+            <table class="table table-bordered main-table">
+              <thead>
+                <tr>
+                  <th style="text-align: right"><strong>پروگرام</strong></th>
+                  <th style="text-align: right"><strong>سمسٹر</strong></th>
+                  <th style="text-align: right"><strong>تعلیمی مدت</strong></th>
+                  <th style="text-align: right"><strong>ٹیوشن فیس</strong></th>
+                  <th style="text-align: right"><strong>داخلہ فیس</strong></th>
+                  <th style="text-align: right"><strong>دیگر چارجز</strong></th>
+                  <th style="text-align: right">
+                    <strong>کل قابل ادائیگی</strong>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td rowspan="2" class="text-center align-middle">
+                    <strong>پی ایچ ڈی اردو</strong>
+                  </td>
+                  <td style="text-align: right"><strong>پہلا سمسٹر</strong></td>
+                  <td style="text-align: right"><strong>خزاں 2026</strong><br />
+</td>
+                  <td style="text-align: right"><strong>86,515</strong></td>
+                  <td style="text-align: right"><strong>16,000</strong></td>
+                  <td style="text-align: right"><strong>1000</strong></td>
+                  <td style="text-align: right"><strong>103,515</strong></td>
+                </tr>
+                <tr>
+                  <td style="text-align: right">
+                   <strong>دوسرا تا چھٹا سمسٹر</strong>
+                  </td>
+                  <td
+                    style="
+                      text-align: right;
+                      direction: rtl;
+                      line-height: 1.8;
+                      padding: 8px;
+                    "
+                  >
+                    <strong>بہار 2026</strong><br /><strong>خزاں 2025</strong><br />
+                    <strong>بہار 2025</strong><br /><strong>خزاں 2024</strong
+                    ><br /><strong>بہار 2024</strong>
+                  </td>
+                  <td style="text-align: right"><strong>86,515</strong></td>
+                  <td style="text-align: right"><strong>-</strong></td>
+                  <td style="text-align: right"><strong>1000</strong></td>
+                  <td style="text-align: right"><strong>87,515</strong></td>
+                </tr>
+              </tbody>
+            </table>
+           
+            <p class="desc" style="text-align: right">
+              <strong class="blue">:نوٹ</strong>
+            </p>
+            <ul style="margin-bottom: 0; text-align: right; direction: rtl">
+              <li id="note">
+                ہر تعلیمی سال کے آغاز پر فیس میں 10-15% تک اضافہ کیا جا سکتا ہے
+              </li>
+            </ul>
+            
+          </div>
+        </div>
+
+        <!-- PLOs -->
+        <div id="PLOs" class="content mt-3 bottom">
+          <div class="empty"></div>
+          <h2 class="title blue" id="main-head">سیکھنے کے نتائج اور فوائد</h2>
+          <br />
+          <ul>
+            <li>
+              <p id="urdu" class="fs-5">
+                <strong class="blue fw-bolder fs-4">تعلیمی مہارتیں</strong>
+              </p>
+              <p id="urdu" class="fs-5 me-5">
+                گہرے متنی تجزیے اور تنقیدی نظریات کے ذریعے اعلیٰ ادبی علم
+              </p>
+              <p id="urdu" class="fs-5 me-5">
+                مخصوص ادبی شعبوں میں مہارت (جیسے رومانی ادب، جدیدیت)
+              </p>
+            </li>
+            <li>
+              <p id="urdu" class="fs-5">
+                <strong class="blue fw-bolder fs-4"
+                  >تحقیق اور علمی مہارتیں</strong
+                >
+              </p>
+              <p id="urdu" class="fs-5 me-5">
+                آزادانہ تحقیق کے لیے مضبوط تحقیقی مہارت
+              </p>
+              <p id="urdu" class="fs-5 me-5">
+                مقالہ نویسی اور تحقیقی طریقہ کار میں مہارت
+              </p>
+              <p id="urdu" class="fs-5 me-5">
+                نئے علم میں اضافے کے لیے اصل تحقیق کا حصہ بننا
+              </p>
+            </li>
+            <li>
+              <p id="urdu" class="fs-5">
+                <strong class="blue fw-bolder fs-4">کیریئر کے مواقع</strong>
+              </p>
+              <p id="urdu" class="fs-5 me-5">تدریس اور تعلیمی شعبہ</p>
+              <p id="urdu" class="fs-5 me-5">اشاعت، تدوین، اور ادبی تنقید</p>
+              <p id="urdu" class="fs-5 me-5">مواد نویسی اور کارپوریٹ مواصلات</p>
+            </li>
+            <li>
+              <p id="urdu" class="fs-5">
+                <strong class="blue fw-bolder fs-4">ذاتی ترقی</strong>
+              </p>
+              <p id="urdu" class="fs-5 me-5">
+                تنقیدی سوچ اور مسئلہ حل کرنے کی صلاحیت
+              </p>
+              <p id="urdu" class="fs-5 me-5">
+                تحریری اور زبانی رابطے کی مہارت میں بہتری
+              </p>
+              <p id="urdu" class="fs-5 me-5">
+                ثقافتی آگاہی اور عالمی نظریات کا فروغ
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 4-year timetable -->
+        <div id="4-year-timetable" class="content mt-3 bottom">
+          <div class="empty"></div>
+          <h2 class="title blue" id="main-head">پی ایچ ڈی اردو کا نصاب</h2>
+          <br />
+          <p class="desc fs-5" id="urdu">
+            پی ایچ ڈی اردو کے طلبہ کو 18 تدریسی گھنٹے مکمل کرنے کے لیے درج ذیل 6
+            کورسز اور 48 تدریسی گھنٹے تحقیق کے لیے مکمل کرنے ہوں گے۔
+          </p>
+          <div class="table-responsive">
+            <table class="table table-striped table-bordered">
+              <tr class="table-head fs-5 fw-bold text-center">
+                <td><strong>18 تدریسی گھنٹے</strong></td>
+                <td><strong>06 کورسز</strong></td>
+                <td><strong>فاؤنڈیشن اینڈ کور کورس</strong></td>
+              </tr>
+              <tbody class="table-body text-center">
+                <tr class="fs-5">
+                  <td>48 تدریسی گھنٹے</td>
+                  <td colspan="2">مقالہ نگاری</td>
+                </tr>
+                <tr class="fs-5">
+                  <td>66 تدریسی گھنٹے</td>
+                  <td colspan="2">کل تدریسی گھنٹے</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- CAREER SECTION - COMPLETELY CORRECTED with proper headings and black points -->
+        <div id="career" class="content mt-3 bottom">
+          <div class="empty"></div>
+          <h2 class="title blue" id="main-head">
+            پی ایچ ڈی اردو ڈگری پروگرام کے لیے تعلیمی مشاورت
+          </h2>
+          <br />
+
+          <div class="mb-5">
+            <p id="urdu" class="fs-5">
+              ناردرن یونیورسٹی نوشہرہ پی ایچ ڈی اردو پروگرام میں داخلہ لینے والے
+              طلباء کو تعلیمی مشاورت فراہم کرنے پر زور دیتی ہے۔ ہمارا مقصد طلباء
+              کو اردو ادب اور لسانیات کے شعبے میں ان کے تعلیمی راستے اور مستقبل
+              میں کیریئر کے امکانات کے بارے میں درست فیصلے کرنے میں مدد فراہم
+              کرنا ہے۔ اس سلسلے میں ہماری تعلیمی مشاورتی ٹیم طلباء کی رہنمائی
+              کرتی ہے۔
+            </p>
+          </div>
+
+          <div class="mb-5">
+            <h3 class="mt-2 blue" id="main-head">تعلیمی مشیروں کاکردار</h3>
+            <ul>
+              <li>
+                <p id="urdu" class="fs-5">
+                  <strong class="fs-4 fw-bolder blue"
+                    >تعلیمی منصوبہ بندی:</strong
+                  >
+                  تعلیمی مشیر طلباءکو بہتر انداز میں کورس شیڈول مرتب کرنے میں
+                  مدد فراہم کرتے ہیں۔
+                </p>
+              </li>
+              <li>
+                <p id="urdu" class="fs-5">
+                  <strong class="fs-4 fw-bolder blue">مقاصد کا تعین:</strong>
+                  تعلیمی مشیر طلباء کے ساتھ مل کراُن کی تعلیم اور کیریئر کے
+                  مقاصد کو واضح کرتے ہیں اور ان کے کورس کے انتخاب میں اردو
+                  کےمروجہ میعارات اوراُن کی خواہشات کو ہم آہنگ کرتے ہیں۔
+                </p>
+              </li>
+              <li>
+                <p id="urdu" class="fs-5">
+                  <strong class="fs-4 fw-bolder blue">وضاحت:</strong> کورس کے
+                  مشیر طلباء کے سوالات کا جواب دینے کے لیے دستیاب ہیں اور ڈگری
+                  پروگرام کے تقاضوں کے حوالے سے وضاحت فراہم کرتے ہیں۔
+                </p>
+              </li>
+              <li>
+                <p id="urdu" class="fs-5">
+                  <strong class="fs-4 fw-bolder blue"
+                    >پروگریس مانیٹرنگ:
+                  </strong>
+                  تعلیمی مشیر طلباء کی ترقی پر نظر رکھتے ہیں اور کسی بھی تعلیمی
+                  مرحلے میں درپیش کسی چیلنج یا مسئلے سے نمٹنے کے لیے رہنمائی کا
+                  فریضہ سر انجام دیتے ہیں۔
+                </p>
+              </li>
+              <li>
+                <p id="urdu" class="fs-5">
+                  <strong class="fs-4 fw-bolder blue">وسائل کی سفارشات:</strong>
+                  تعلیمی مشیر طلباء کی سمجھ بوجھ اور مہارت کو بڑھانے کے لیے
+                  ورکشاپس، سیمینارز اور اسٹڈی گروپ جیسے اضافی وسائل کی سفارش
+                  کرتے ہیں۔
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mb-5">
+            <!-- Job Fair Opportunities - Main Heading -->
+            <h3 class="career-main-heading">جاب فیئر کے مواقع</h3>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">ادبی میگزین یا جرنل</li>
+              <li id="urdu" class="me-5 fs-5">پبلشنگ ہاؤسز</li>
+              <li id="urdu" class="me-5 fs-5">تعلیمی ادارے</li>
+              <li id="urdu" class="me-5 fs-5">
+                ڈیجیٹل میڈیا اور مواد تخلیق کرنے والی کمپنیاں
+              </li>
+              <li id="urdu" class="me-5 fs-5">مارکیٹنگ اور اشتہاری ایجنسیز</li>
+              <li id="urdu" class="me-5 fs-5">ایڈیٹنگ اور پروف ریڈنگ سروسز</li>
+              <li id="urdu" class="me-5 fs-5">آن لائن ایجوکیشن پلیٹ فارمز</li>
+              <li id="urdu" class="me-5 fs-5">
+                مواد تحریری اور حکمت عملی کمپنیز
+              </li>
+              <li id="urdu" class="me-5 fs-5">غیر منافع بخش ادارے</li>
+              <li id="urdu" class="me-5 fs-5">حکومتی ادارے</li>
+            </ul>
+
+            <!-- Career Opportunities - Main Heading -->
+            <h3 class="career-main-heading">کیریئر کے مواقع</h3>
+
+            <!-- Writing and Content Creation - Sub Heading -->
+            <h4 class="career-sub-heading">تحریر اور مواد تخلیق</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">مواد لکھنے والا</li>
+              <li id="urdu" class="me-5 fs-5">کاپی رائٹر</li>
+              <li id="urdu" class="me-5 fs-5">ایڈیٹر</li>
+              <li id="urdu" class="me-5 fs-5">پروف ریڈر</li>
+              <li id="urdu" class="me-5 fs-5">فری لانس رائٹر</li>
+              <li id="urdu" class="me-5 fs-5">ناول نگار/مصنف</li>
+              <li id="urdu" class="me-5 fs-5">شاعر/ڈرامہ نویس</li>
+              <li id="urdu" class="me-5 fs-5">اسکرین رائٹر</li>
+              <li id="urdu" class="me-5 fs-5">بلاگر</li>
+              <li id="urdu" class="me-5 fs-5">سوشل میڈیا منیجر</li>
+            </ul>
+
+            <!-- Education and Teaching - Sub Heading -->
+            <h4 class="career-sub-heading">تعلیم اور تدریس</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">اساتذہ (ہائی اسکول/کالج)</li>
+              <li id="urdu" class="me-5 fs-5">لیکچرر</li>
+              <li id="urdu" class="me-5 fs-5">پروفیسر</li>
+              <li id="urdu" class="me-5 fs-5">ٹیوٹر</li>
+              <li id="urdu" class="me-5 fs-5">نصاب سازی</li>
+              <li id="urdu" class="me-5 fs-5">تعلیمی مشیر</li>
+            </ul>
+
+            <!-- Marketing and Communications - Sub Heading -->
+            <h4 class="career-sub-heading">مارکیٹنگ اور کمیونیکیشنز</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">مارکیٹنگ کاپی رائٹر</li>
+              <li id="urdu" class="me-5 fs-5">مواد کے حکمت عملی کا ماہر</li>
+              <li id="urdu" class="me-5 fs-5">پبلک ریلیشن اسپیشلسٹ</li>
+              <li id="urdu" class="me-5 fs-5">برینڈ منیجر</li>
+              <li id="urdu" class="me-5 fs-5">کمیونیکیشن آفیسر</li>
+            </ul>
+
+            <!-- Publishing and Media - Sub Heading -->
+            <h4 class="career-sub-heading">پبلشنگ اور میڈیا</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">پبلشنگ اسسٹنٹ</li>
+              <li id="urdu" class="me-5 fs-5">ادبی ایجنٹ</li>
+              <li id="urdu" class="me-5 fs-5">کتاب کا جائزہ لینے والا</li>
+              <li id="urdu" class="me-5 fs-5">صحافی</li>
+              <li id="urdu" class="me-5 fs-5">میگزین ایڈیٹر</li>
+              <li id="urdu" class="me-5 fs-5">ڈیجیٹل مواد کے منیجر</li>
+            </ul>
+
+            <!-- Transferable Skills - Sub Heading -->
+            <h4 class="career-sub-heading">منتقلی کے قابل مہارتیں</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">تنقیدی سوچ اور تجزیہ</li>
+              <li id="urdu" class="me-5 fs-5">موثر مواصلات</li>
+              <li id="urdu" class="me-5 fs-5">تحریر اور ایڈیٹنگ</li>
+              <li id="urdu" class="me-5 fs-5">تحقیق اور معلومات کی خواندگی</li>
+              <li id="urdu" class="me-5 fs-5">
+                تخلیقی صلاحیت اور مسئلہ حل کرنا
+              </li>
+            </ul>
+
+            <!-- PhD Urdu Job Fair - Main Heading -->
+            <h3 class="career-main-heading">
+              پی ایچ ڈی اردو جاب فیئر کے اہم پہلو
+            </h3>
+
+            <!-- Purpose - Sub Heading -->
+            <h4 class="career-sub-heading">مقصد</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">
+                اردو زبان اور ادب کے گریجویٹس کو ممکنہ آجر کے ساتھ جوڑنا
+              </li>
+              <li id="urdu" class="me-5 fs-5">
+                کیریئر کے مواقع اور نیٹ ورکنگ کے تجربات فراہم کرنا
+              </li>
+            </ul>
+
+            <!-- Participating Industries - Sub Heading -->
+            <h4 class="career-sub-heading">شرکت کرنے والی صنعتیں</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">پبلشنگ اور میڈیا</li>
+              <li id="urdu" class="me-5 fs-5">تعلیم اور تدریس</li>
+              <li id="urdu" class="me-5 fs-5">تحریر اور مواد تخلیق</li>
+              <li id="urdu" class="me-5 fs-5">مارکیٹنگ اور کمیونیکیشنز</li>
+              <li id="urdu" class="me-5 fs-5">ایڈیٹنگ اور پروف ریڈنگ</li>
+            </ul>
+
+            <!-- Job Roles - Sub Heading -->
+            <h4 class="career-sub-heading">جاب رولز</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">مواد لکھنے والا</li>
+              <li id="urdu" class="me-5 fs-5">ایڈیٹر</li>
+              <li id="urdu" class="me-5 fs-5">اساتذہ/لیکچرر</li>
+              <li id="urdu" class="me-5 fs-5">مارکیٹنگ کاپی رائٹر</li>
+              <li id="urdu" class="me-5 fs-5">پبلشنگ اسسٹنٹ</li>
+              <li id="urdu" class="me-5 fs-5">ڈیجیٹل مواد کے منیجر</li>
+              <li id="urdu" class="me-5 fs-5">ٹیکنیکل رائٹر</li>
+            </ul>
+
+            <!-- Job Fair Features - Sub Heading -->
+            <h4 class="career-sub-heading">جاب فیئر کی خصوصیات</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">کمپنی کے بوتھ اور نمائش</li>
+              <li id="urdu" class="me-5 fs-5">
+                جاب انٹرویوز اور موقع پر بھرتی
+              </li>
+              <li id="urdu" class="me-5 fs-5">کیریئر کاؤنسلنگ اور مشاورت</li>
+              <li id="urdu" class="me-5 fs-5">پیشہ ورانہ کوائف مرتب کرنا</li>
+              <li id="urdu" class="me-5 fs-5">
+                المنائی اور صنعت کے ماہرین کے ساتھ نیٹ ورکنگ کے مواقع
+              </li>
+            </ul>
+
+            <!-- Benefits 1 - Sub Heading -->
+            <h4 class="career-sub-heading">فوائد</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">اردو زبان اور ادب کے شوقین</li>
+              <li id="urdu" class="me-5 fs-5">
+                کیریئر کی تبدیلی کرنے والے افراد جو اردو سے متعلق شعبوں میں
+                منتقلی کے خواہش مندہوں
+              </li>
+            </ul>
+
+            <!-- Benefits 2 - Sub Heading -->
+            <h4 class="career-sub-heading">فوائد</h4>
+            <ul class="mb-5">
+              <li id="urdu" class="me-5 fs-5">
+                کیریئر کے مختلف اختیارات اور جاب کے مواقع دریافت کریں
+              </li>
+              <li id="urdu" class="me-5 fs-5">
+                ممکنہ آجر کے ساتھ ملاقات اور تعلقات بنائیں
+              </li>
+              <li id="urdu" class="me-5 fs-5">
+                پیشہ ورانہ مہارتیں اور نیٹ ورکنگ کی حکمت عملی تیار کریں
+              </li>
+              <li id="urdu" class="me-5 fs-5">
+                صنعت کے رجحانات اور ضروریات کے بارے میں بصیرت حاصل کریں
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- facilities -->
+        <div id="facilities" class="content mt-3 bottom">
+          <div class="empty"></div>
+          <h2 class="title blue" id="main-head">سہولیات</h2>
+          <p class="mt-2 fs-5" id="urdu">
+            ناردرن یونیورسٹی نوشہرہ اپنے پی ایچ ڈی اردو کے طلباء کو مختلف
+            سہولیات فراہم کرتی ہے۔شعبہ اُردو کے سکالرز کے لیے تجربہ کار پی ایچ
+            ڈی اساتذہ ہمہ وقتی تدریسی خدمات فراہم کرتے ہیں۔ یونیورسٹی کی سنٹرل
+            لائبریری میں اُردو ادب اور تحقیق و تنقیدکے حوالے سے معقول تعداد میں
+            کتابیں موجود ہیں جو تحقیق کے دوران میں سکالرز کے لیے معاون ثابت ہوتی
+            ہیں
+          </p>
+          <p class="mt-2" id="urdu">
+            <strong class="blue fs-5">مالی معاونت</strong>
+          </p>
+          <p class="mt-2 me-5 fs-5" id="urdu">
+            دیگر یونیورسٹیوں کے مقابلے میں کم فیس کا ڈھانچہ، جو مالی طور پر آسان
+            ہے۔
+          </p>
+          <p class="mt-2 me-5 fs-5" id="urdu">
+            طلباء کے لیے اسکالرشپس اور مالی معاونت کے مواقع۔
+          </p>
+          <p class="mt-2" id="urdu">
+            <strong class="blue fs-5">کیمپس لائف کی سہولیات</strong>
+          </p>
+          <p class="mt-2 me-5 fs-5" id="urdu">
+            کھیلوں اور دیگر تفریحی سرگرمیوں کے لیے کھیل کے میدان۔
+          </p>
+          <p class="mt-2 me-5 fs-5" id="urdu">
+            طلباء کے لیے آرام دہ اور محفوظ ہاسٹل کی سہولت۔
+          </p>
+          <p class="mt-2" id="urdu">
+            <strong class="blue fs-5"
+              >کیرئیر ڈیولپمنٹ کے مواقع بھی دستیاب ہیں</strong
+            >
+          </p>
+          <p class="mt-2 me-5 fs-5" id="urdu">
+            روزگار / کونسلنگ سیل جو طلباء کو ان کے کیریئر بنانے میں مدد فراہم
+            کرتا ہے
+          </p>
+          <p class="mt-2 me-5 fs-5" id="urdu">
+            انٹرن شپ اور ملازمت کے مواقع کے لیے صنعتی روابط
+          </p>
+          <p class="mt-2 me-5 fs-5" id="urdu">
+            تعلیمی دورے جو سیکھنے کے مواقع فراہم کرتے ہیں۔
+          </p>
+        </div>
+
+        <!-- fyp-research -->
+        <div id="fyp-research" class="content mt-3 bottom">
+          <div class="empty"></div>
+          <h2 class="title blue" id="main-head">تھیسس کا مقصد</h2>
+          <p class="mb-5 desc fs-5" id="urdu">
+            پی ایچ ڈی اردو کے پروگرام میں تھیسس لکھنا ایک اہم تحقیقی مرحلہ ہوتا
+            ہے جس کا مقصد نہ صرف علم میں اضافہ کرنا بلکہ اردو ادب اور لسانیات کے
+            مخصوص شعبوں میں نئے پہلوؤں کو اجاگر کرنا ہے۔ تھیسس ایک مستقل تحقیقی
+            منصوبہ ہوتا ہے جو طلباء کو تحقیق کے عمیق طریقوں کو سمجھنے اور انہیں
+            عملی طور پر اپنانے کا موقع فراہم کرتا ہے۔
+          </p>
+          <p class="mt-2 fs-5" id="urdu">
+            <strong class="fw-bolder">تحقیقی طریقہ کار</strong>
+          </p>
+          <p class="mt-2 me-5 fs-5" id="urdu">
+            پی ایچ ڈی کے طلباء کو تحقیق کے جدید ترین طریقہ ہائے کار سے آگاہ کیا
+            جاتا ہے۔ وہ مختلف تحقیقی تکنیکوں، مواد کے تجزیے اور معلوماتی ذرائع
+            کے استعمال میں مہارت حاصل کرتے ہیں۔ اس کے علاوہ، تھیسس لکھنے کا عمل
+            طلباء کو تحقیقی تحریر کی مہارتوں میں بہتری لانے کا موقع فراہم کرتا
+            ہے۔
+          </p>
+          <p class="mt-2 fs-5" id="urdu">
+            <strong class="fw-bolder">تھیسس کی تکمیل</strong>
+          </p>
+          <p class="mt-2 me-5 fs-5" id="urdu">
+            تھیسس کی تکمیل کے دوران میں طلباء کو اپنے تحقیقی سوالات کو واضح
+            کرنےمعلومات کو جمع کرنے، اور مختلف تحریری اسالیب میں اپنے خیالات کو
+            پیش کرنے کی تربیت دی جاتی ہے۔ تھیسس مکمل کرنے کے بعدطلباء کو اپنی
+            تحقیق کی تفصیلات اور تحقیقی نتائج دفاعی کمیٹی کے سامنے پیش
+            کرنےہوتےہیں۔
+          </p>
+          <p class="mt-2 fs-5" id="urdu">
+            <strong class="fw-bolder">تحقیق کا حاصل</strong>
+          </p>
+          <p class="mt-2 me-5 fs-5" id="urdu">
+            پی ایچ ڈی اردو کا تھیسس طلباء کو نہ صرف علمی و تحقیقی میدان میں اپنا
+            حصہ ڈالنے کا موقع فراہم کرتا ہے بلکہ یہ ان کے لیے تحقیق کے نئے افق
+            دریافت کرنے کا ذریعہ بھی بنتا ہے۔ تحقیق میں نئے نتائج اور تخلیقی سوچ
+            کو شامل کرنا تھیسس کا بنیادی مقصد ہوتا ہے۔
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+      (function () {
+        const acc = document.getElementById("nuAccordion");
+        if (acc) {
+          const singleOpen = acc?.getAttribute("data-single-open") === "true";
+
+          function setMaxHeight(panel, expanded) {
+            if (expanded) {
+              panel.style.maxHeight = panel.scrollHeight + "px";
+            } else {
+              panel.style.maxHeight = "0px";
+            }
+          }
+
+          function toggleItem(item) {
+            const isOpen = item.getAttribute("aria-expanded") === "true";
+            const btn = item.querySelector(".nu-acc-button");
+            const panel = item.querySelector(".nu-acc-panel");
+
+            if (singleOpen) {
+              acc
+                .querySelectorAll('.nu-acc-item[aria-expanded="true"]')
+                .forEach((other) => {
+                  if (other !== item) {
+                    other.setAttribute("aria-expanded", "false");
+                    const b = other.querySelector(".nu-acc-button");
+                    const p = other.querySelector(".nu-acc-panel");
+                    b.setAttribute("aria-expanded", "false");
+                    setMaxHeight(p, false);
+                  }
+                });
+            }
+
+            item.setAttribute("aria-expanded", String(!isOpen));
+            btn.setAttribute("aria-expanded", String(!isOpen));
+            setMaxHeight(panel, !isOpen);
+          }
+
+          acc.querySelectorAll(".nu-acc-item").forEach((item) => {
+            const panel = item.querySelector(".nu-acc-panel");
+            if (panel) setMaxHeight(panel, false);
+            const btn = item.querySelector(".nu-acc-button");
+            if (btn) {
+              btn.addEventListener("click", () => toggleItem(item));
+              btn.addEventListener("keydown", (e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  toggleItem(item);
+                }
+              });
+            }
+          });
+
+          const hash = location.hash && document.querySelector(location.hash);
+          if (hash && hash.classList.contains("nu-acc-panel")) {
+            const item = hash.closest(".nu-acc-item");
+            toggleItem(item);
+            setTimeout(
+              () => hash.scrollIntoView({ behavior: "smooth", block: "start" }),
+              100,
+            );
+          }
+
+          window.addEventListener("resize", () => {
+            acc
+              .querySelectorAll(
+                '.nu-acc-item[aria-expanded="true"] .nu-acc-panel',
+              )
+              .forEach((p) => {
+                setMaxHeight(p, true);
+              });
+          });
+        }
+      })();
+
+      function showLoader() {
+        $(".preloader").fadeIn(100);
+      }
+
+      function hideLoader() {
+        $(".preloader").fadeOut(100);
+      }
+
+      $(document).ready(function () {
+        // Hide all content initially
+        $(".content").hide();
+
+        // Show initial description by default
+        $("#degree-desc").show();
+
+        // Activate the list item corresponding to #degree-desc by default
+        $("ul li[data-target='degree-desc']")
+          .addClass("active")
+          .attr("aria-current", "true")
+          .css({
+            "background-color": "#3e4095",
+            color: "white",
+          });
+
+        $("ul li").click(function () {
+          var targetId = $(this).data("target");
+
+          // Remove 'active' class from all list items and reset styles
+          $("ul li").removeClass("active").attr("aria-current", "false").css({
+            "background-color": "transparent",
+            color: "", // Empty string to let CSS handle the color
+          });
+
+          // Activate the clicked list item
+          $(this).addClass("active").attr("aria-current", "true").css({
+            "background-color": "#3e4095",
+            color: "white",
+          });
+
+          // Hide all content and then show the selected content
+          $(".content").hide().attr("aria-current", "false");
+          $("#" + targetId)
+            .show()
+            .attr("aria-current", "true");
+
+          // Hide the degree description when clicking other list items
+          if (targetId !== "degree-desc") {
+            $("#degree-desc, #accordionArtificialIntelligence").hide();
+          }
+
+          // Delay before smooth scrolling to the top of the content section
+          setTimeout(function () {
+            $("html, body").animate(
+              {
+                scrollTop: $("#" + targetId).offset().top - 150,
+              },
+              {
+                duration: 100,
+                easing: "swing",
+              },
+            );
+          }, 500);
+
+          return false;
+        });
+        let currentOpenItem = null;
+            document.querySelectorAll('#phdUrduFull .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Close all other items and reset other buttons
+                    document.querySelectorAll('#phdUrduFull .accordion-button').forEach(btn => {
+                        if (btn !== this) {
+                            btn.classList.add('collapsed');
+                            btn.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                    document.querySelectorAll('#phdUrduFull .accordion-collapse').forEach(item => {
+                        if (item !== collapseElement) {
+                            item.classList.remove('show');
+                        }
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        // Hide preloader
+        hideLoader();
+      });
+    </script>
+  </body>
+</html>

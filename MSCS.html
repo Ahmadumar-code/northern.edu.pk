@@ -1,0 +1,1754 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MS Computer Science</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+    /* Make text wrap for small screens */
+        .content {
+            text-align: center;
+            color: #333;
+        }
+
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+        
+        .hec-hat-icon {
+        width: 50px;
+        height: auto;
+      }
+      .hec-hat-image img {
+        max-width: 380px;
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;}
+
+        .blue {
+          color: #3e4095 !important;
+        }
+
+
+        @media (min-width: 768px) and (max-width: 991px){
+            .content{
+                margin-bottom: -150px;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+
+             #main-head {
+                font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 14px !important;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              /* margin-left: -46px;
+              width: 308px; */
+              margin-bottom: -150px;
+            }
+        }
+
+         @media (max-width: 480px) {
+            .fixed-navbar {
+              border-bottom: 2px solid #3e4095;
+              position: fixed;
+              top: 0;
+              left: 0;
+              background-color: white;
+              padding: 10px 20px;
+              z-index: 1000;
+              margin-top: -30px;
+              margin-left: -30px;
+              width: 115% !important;
+            }
+
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 20px !important;
+            }
+
+            #text-center{
+                text-align: center;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width:  100%;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width:  100%;
+              margin-bottom: -150px;
+            }
+
+        }   
+        
+        
+        @media (max-width: 400px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 335px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 330px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 380px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 17px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 327px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 318px;
+              margin-bottom: -150px;
+            }
+
+        }  
+
+        @media (max-width:  100%) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 16px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 312px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -11px;
+              width: 310px;
+              margin-bottom: -150px;
+            }
+
+        } 
+
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+</head>
+<body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <!--<h3>Software Engineering</h3>-->
+                <img src="assets1/images/MS_Computercience.webp" alt="BS Computer Science (BSCS) program - Learn programming, AI, and software development at Northern University">
+
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">2 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="accreditation">Accreditation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- <div class="col-lg-12 mt-3 bottom">
+            
+            <div id="degree-desc" class="content">
+                <div class="empty"></div>
+                <h1 class="title" id="main-head">Degree Description </h1>
+                <p class="desc">Northern University, Nowshera is proud to announce the launch of the Master of Science in Computer Science (MSCS) programme — marking a significant milestone in the advancement of higher education within the region. This is the first time such a prestigious and internationally aligned postgraduate degree is being offered in Nowshera, providing students with the opportunity to pursue cutting-edge education in computer science, right from their hometown.</p>
+
+                <p class="desc">The MSCS programme is thoughtfully designed to align with the latest industry standards, offering a perfect balance of practical expertise and theoretical depth. With specialised modules in areas such as Artificial Intelligence, Data Science, Cybersecurity, Cloud Computing, and Software Engineering, students will be well-prepared to solve real-world challenges and contribute to technological innovation. Backed by experienced faculty members, modern laboratories, and a research-oriented environment, Northern University is committed to nurturing talent and empowering students to thrive in today’s fast-paced tech landscape.</p>
+                <br/>
+                    
+            </div> -->
+
+            <div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Degree Description</h1>
+                <p class="desc">Northern University, Nowshera is proud to announce the launch of the Master of Science in Computer Science (MSCS) programme — marking a significant milestone in the advancement of higher education within the region. This is the first time such a prestigious and internationally aligned postgraduate degree is being offered in Nowshera, providing students with the opportunity to pursue cutting-edge education in computer science, right from their hometown.</p>
+
+                <p class="desc">The MSCS programme is thoughtfully designed to align with the latest industry standards, offering a perfect balance of practical expertise and theoretical depth. With specialised modules in areas such as Artificial Intelligence, Data Science, Cybersecurity, Cloud Computing, and Software Engineering, students will be well-prepared to solve real-world challenges and contribute to technological innovation. Backed by experienced faculty members, modern laboratories, and a research-oriented environment, Northern University is committed to nurturing talent and empowering students to thrive in today’s fast-paced tech landscape.</p>
+                <br/>
+        <div class="accordion" id="faqAccordionMSCS">
+            <!-- Question 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOneMS">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseOneMS">
+                        What makes the MSCS program at Northern University unique?
+                    </button>
+                </h2>
+                <div id="collapseOneMS" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        It is the first prestigious, internationally aligned postgraduate degree in Computer Science being offered right in the Nowshera region.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwoMS">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseTwoMS">
+                        What are the available specialization areas?
+                    </button>
+                </h2>
+                <div id="collapseTwoMS" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Students can specialize in Artificial Intelligence, Data Science, Cybersecurity, Cloud Computing, or Software Engineering.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThreeMS">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseThreeMS">
+                        How is the curriculum structured?
+                    </button>
+                </h2>
+                <div id="collapseThreeMS" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        The curriculum is thoughtfully designed to align with industry standards, balancing theoretical depth with practical expertise.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourMS">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseFourMS">
+                        Does the program focus on research?
+                    </button>
+                </h2>
+                <div id="collapseFourMS" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Yes, Northern University provides a research-oriented environment supported by experienced faculty and modern laboratory facilities.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFiveMS">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseFiveMS">
+                        How will this degree help my career?
+                    </button>
+                </h2>
+                <div id="collapseFiveMS" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        It prepares students to solve real-world challenges and contribute to global technological innovation in a fast-paced tech landscape.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container my-5">
+    <div id="hod-message" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">HoD Message</h1><br />
+
+        <p class="desc">Message From the Head, Department of Computer Science (MSCS)</p>
+
+        <div>
+            <p class="desc">
+                Welcome to the Graduate Studies program at Northern University Nowshera. Our <strong>MS Computer Science (MSCS)</strong> program is designed for those who seek to go beyond the fundamentals and delve into the complexities of advanced computing. We aim to nurture scholars and innovators who will lead the next wave of technological breakthroughs.
+            </p>
+            
+            <p class="desc">
+                The MSCS curriculum is rigorously structured to provide a deep understanding of advanced algorithms, architecture, and specialized domains such as Artificial Intelligence, Data Science, and Network Security. We place a high priority on research methodology, encouraging our students to contribute to the global body of knowledge through original research and high-impact publications.
+            </p>
+            
+            <p class="desc">
+                Our faculty works closely with graduate students to bridge the gap between academic theory and high-level industrial application. Whether you are aiming for a career in specialized R&D or planning to pursue a PhD, our program provides the intellectual environment and state-of-the-art resources necessary to achieve your professional goals.
+            </p>
+            
+            <p class="desc">
+                I warmly invite you to join our research-driven community. Together, let’s push the boundaries of what is possible in the field of Computer Science and create a lasting impact on the digital world.
+            </p><br>
+
+            <p><strong class="blue fs-5">Muhammad Athar</strong></p>
+            <p class="desc">HoD, Department of Computer Science<br>Northern University Nowshera</p>
+        </div>
+    </div>
+</div>
+        <div id="accreditation" class="content mt-3 bottom">
+    
+    <div>
+        <h2 class="title blue" id="main-head">Accreditation</h2>
+        
+        <p class="desc">
+             The <strong>MSCS program</strong> is accredited by the <strong>Computing Education Accreditation Council (NCEAC)</strong>.
+        </p>
+       <div class="mt-3 text-center">
+    <img src="assets/img/NCEAC.webp" alt="NCEAC Logo" style="max-width: 150px;">
+</div>
+    </div>
+</div>
+
+   <div class="container my-5">
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Eligibility criteria icon - Admission requirements at Northern University" style="padding: 0px;">
+                                <div>
+                                    <h3 class="fs-5">Eligibility Criteria</h3>
+                                  <p class="desc">The applicant pursuing admission in the MSCS program must:</p>
+                                    <div class="custom-list">
+                                        <p class="desc">Students with 16 years of education in a relevant Computer Science like BSCS, BSIT, BSSE,MCS</p>
+                                         <p class="desc">with Minimum 2.0 CGPA</p>
+                                                               <p class="desc apply-para">
+                        Passing marks in NTS/GAT/University Exam.
+                      </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission procedure icon - Step-by-step admission process at Northern University" style="padding: 0px;" onerror="this.src='assets/img/icon/ADMISSION-FORM.svg';">
+                                <div>
+                                    <h3 class="fs-5">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc">•	Picture</p>
+                                                        <p class="desc">•	CNIC/B-Form</p>
+                                                        <p class="desc">•	Matric Result Card</p>
+                                                        <p class="desc">•	Intermediate Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue">2. Campus Visit</p>
+                                            <p class="desc">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Selection process icon - Final selection criteria for university admission" style="padding: 0px;" onerror="this.src='assets/img/icon/Merit-List.svg';">
+                                <div>
+                                    <h3 class="fs-5">Selection</h3>
+                                  <p class="desc">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            
+                            <div>
+                  <div class="d-flex align-items-center mb-3">
+                    <img
+                      src="assets/img/icon/Hechat (2).webp"
+                      alt="HEC HAT notice icon"
+                      class="me-2 hec-hat-icon"
+                    />
+                    <h3 class="text-start fs-5 blue mb-0">
+                      HEC HAT admission notice
+                    </h3>
+                  </div>
+                  <div class="col-lg-8 mt-4 hec-hat-image">
+                    <img
+                      src="assets1/images/HEC HAT.webp"
+                      alt="Advanced research and literary studies - MPhil English program at Northern University"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+                        </div>
+                    </div>
+                </div>
+       
+       
+       
+       
+       <div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+
+    <!-- Responsive Table Wrapper -->
+    <div class="table-responsive">
+        <table class="table table-bordered main-table">
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Semester</th>
+                    <th>Academic Term</th>
+                    <th>Tuition Fee</th>
+                    <th>Admission Fee</th>
+                    <th>Extracurricular Fees</th>
+                    <th>Total Payable</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2" class="text-center align-middle"><strong>MSCS</strong></td>
+                    <td><strong>1st Semester</strong></td>
+                    <td><strong>Fall 2026</strong></td>
+                    <td><strong>60,775</strong></td>
+                    <td><strong>16,000</strong></td>
+                    <td><strong>1000</strong></td>
+                    <td><strong>77,775</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>2nd-4th Semester</strong></td>
+                    <td><strong>Spring 2026<br>Fall 2025<br>Spring 2025<br></strong></td>
+                    <td><strong>60,775</strong></td>
+                    <td><strong>-</strong></td>
+                    <td><strong>1000</strong></td>
+                    <td><strong>61,775</strong></td>
+                </tr>
+                
+            </tbody>
+        </table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+                <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>
+            </ul>
+        </p>
+    </div>
+</div>
+
+
+
+            <div id="credit-hours" class="content mt-3 bottom">
+                <div class="empty"></div>
+                <h2 class="title blue">Degree Requirements</h2>
+               <!-- <p class="desc" style="text-align: center;">
+                BSCS Program has 45 courses to earn 132 credit hours.
+                </p> -->
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered">
+                        
+                            <tr class="table-head">
+                                <td>Category or Area </td>
+                                <td>Credit Hours</td>
+                                
+                            </tr>
+                        <tbody class="table-body text-center">
+                            <tr>
+                                <td>Core  </td>
+                                <td>12</td>
+                            
+                            </tr>
+                            <tr>
+                                <td>Electives</td>
+                                <td>12</td>
+                            
+                            </tr>
+                            <tr>
+                                <td>Thesis / Two Elective Courses</td>
+                                <td>6</td>
+                               
+                            </tr>
+                            
+                            <tr>
+                                <td><strong>Total</strong></td>
+                                <td><strong>30</strong></td>
+                              
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+             </div>
+
+
+
+        <div id="PLOs" class="content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Learning Outcomes</h2><br />
+
+            <p class="desc">Students will be able to:</p>
+                   
+                    <div>
+                        <p class="desc">• Gain strong programming skills to write efficient and reliable code in multiple languages.</p>
+                        <p class="desc">• Design, analyze, and implement algorithms to solve complex computing problems.</p>
+                        <p class="desc">• Develop, test, and maintain software applications that meet user needs.</p>
+                        <p class="desc">• Organize and manage data effectively through data structures.</p>
+                        <p class="desc">• Create, manage, and use databases for storing and retrieving information.</p>
+                        <p class="desc">• Understand how computer networks work and how to build and manage them.</p>
+                        <p class="desc">• Gain knowledge about cybersecurity to protect systems from threats and attacks.</p>
+                        <p class="desc">• Enhance critical thinking and problem-solving through textual analysis.</p>
+                        <p class="desc">• Build interactive websites and mobile apps.</p>
+                        <p class="desc">• Apply machine learning techniques to real-world problems.</p>
+                        <p class="desc">• Prepare for careers in teaching, publishing, or media.</p>
+                        <p class="desc">• Work effectively in teams on technical projects.</p>
+                        <p class="desc">• Plan, execute, and complete projects within set deadlines and budgets.</p>
+                        <p class="desc">• Communicate technical ideas clearly through written reports and presentations</p>
+                    </div>
+         </div>
+
+ 
+        <div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Academic Advising for MS Computer Science Program</h2><br/>
+            <div class="mb-5">
+                <p>At Northern University,  we are dedicated to providing personalized academic advising to support students in the Master of Science in Computer Science (MSCS)   program. Our mission is to guide students in achieving academic success and preparing for dynamic careers in the ever-evolving field of Computer Science.</p>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="mt-2">Roles of Academic Advisors</h3>
+                <p class="mb-4">Our academic advisors play a pivotal role in shaping the educational journey of our students:</p>
+                <div>
+                   <p class="desc"><strong>Course Planning:</strong> Advisors assist students in developing well-structured course schedules, ensuring timely completion of degree requirements while focusing on their interests in computer science.</p>
+
+                    <p class="desc"><strong>Goal Setting:</strong> Advisors help students establish clear academic and career objectives, aligning their coursework and extracurricular activities with their ambitions in this advancing field.</p>
+                    <p class="desc"><strong>Program Clarification: </strong> Advisors explain the curriculum, degree requirements, and academic policies, addressing students’ questions to ensure clarity and confidence in their academic path.</p>
+                    
+                    <p class="desc"><strong>Tracking Progress: </strong>Advisors monitor students' progress, addressing challenges proactively to keep them on track toward successful program completion.</p>
+
+                    <p class="desc"><strong>Resource Guidance: </strong> Advisors recommend workshops, tutorials, and study opportunities to strengthen students’ expertise in various computer science domains.</p>
+                    <p class="desc"><strong>Career Advising:   </strong> Advisors guide students in exploring career paths, securing internships, and preparing for life beyond academia.</p>
+                </div>
+            </div>
+
+
+            <div class="mb-5">
+                <h3 class="mt-2">Job Fair and Career Opportunities</h3>
+                <p class="mb-4">As students near graduation, Northern University hosts an Annual Job Fair to connect students with industry leaders and provide pathways to rewarding careers.</p>
+
+                <p class="mb-4">Key Features of the MSCS Job Fair:</p>
+                <div class="mb-5">
+                    <p class="desc"><strong>Industry Collaboration: </strong> Partnering with leading tech companies, Northern University offers job opportunities in fields like software development, data analysis, system architecture, and IT consulting.</p>
+
+                    <p class="desc"><strong>Interview Preparation: </strong> Students benefit from specialized sessions that focus on programming, algorithm design, and ethical considerations, ensuring they excel in technical interviews.</p>
+
+                    <p class="desc"><strong>Professional Networking: </strong> The job fair facilitates direct engagement with industry professionals, offering insights into the tech job market and building connections for future opportunities.</p>
+                    
+                    <p class="desc"><strong>Job Placement Support: </strong>Many students secure employment offers during the fair. Our career services team provides continued assistance even after graduation, ensuring a smooth transition into the workforce.</p>
+                </div>
+            </div>
+        </div>
+
+         <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h2 class="title blue">Facilities</h2>
+                <p class="mt-2">Northern University provides state-of-the-art facilities designed to foster a productive and engaging learning environment. With cutting-edge infrastructure and modern resources, the university supports students in achieving academic excellence and driving innovation.</p>
+
+                <h3 class="mt-4 fs-5">Campus Facilities</h3>
+                <p class="mt-2">The campus is equipped with spacious lecture halls and classrooms designed to create an interactive and comfortable learning experience. These spaces feature the latest audio-visual equipment, ensuring students benefit from high-quality instruction and the tools needed for effective discussions and presentations.</p>
+                 
+
+                <h3 class="mt-4 fs-5">Computer Labs</h3>
+                <p class="mt-2">Northern University boasts eight computer labs, including seven for teaching and one dedicated to research. These labs are equipped with powerful Intel multi-core systems, offering students access to advanced technology for programming, software development, data analysis, and other computing needs.</p>
+
+                <h3 class="mt-4 fs-5">Network Connectivity</h3>
+                <p class="mt-2">All facilities are interconnected through a fast and reliable network infrastructure. With high-speed Ethernet connections, students can collaborate efficiently, access online resources, and conduct research seamlessly.</p>
+        </div>
+
+        <div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Final Year Projects & Research</h2>
+            <p class="desc">
+                   Northern University empowers students to tackle real-world challenges through innovative Final Year Projects (FYPs) and research opportunities.
+            </p>
+            <br>
+
+            <h3 style="color: #3e4095; text-align: center;">Types of Projects</h3>
+            <div>
+              <p class="desc"><strong>1.	Research-Based Projects: </strong> Exploring advanced concepts like machine learning, data science, and information systems to generate impactful solutions.</p>
+              <p  class="desc"><strong>2.	Application-Based Projects: </strong>Developing practical applications in web, mobile, and IoT systems.</p>
+            </div>
+            <br>
+            
+            <h3 style="color: #3e4095; text-align: center;">Key Tracks</h3>
+
+            <div>
+                <div>
+                    <!-- <span>•</span>                  -->
+                    <p class="desc"><strong>1.	Generative AI Projects: </strong>Students delve into cutting-edge AI technologies, such as Generative Adversarial Networks (GANs), to create innovative solutions.</p>
+                </div>
+                <div>
+                    <!-- <span>•</span> -->
+                    <p class="desc"><strong>2.	Data Science Projects: </strong>Focusing on predictive analytics, classification, and data clustering to solve real-world problems.</p>
+                </div>
+                <div>
+                    <!-- <span>•</span> -->
+                    <p class="desc"><strong>3.	Web and Mobile App Development:</strong>Building interactive apps using modern frameworks like React, Angular, and Flutter.</p>
+                </div>
+                <div>
+                    <!-- <span>•</span> -->
+                    <p class="desc"><strong>4.	IoT Hardware Systems: </strong>Designing smart systems that connect devices through the Internet of Things.</p>
+                </div>
+            </div>
+            <br/>
+
+            <h3 style="color: #3e4095; text-align: center;">Examples of FYPs</h3>
+            <div>
+                <div>
+                    <!-- <span>•</span>                  -->
+                    <p class="desc"><strong>1.	Smart Agriculture System: </strong>IoT-based solution for precision farming.</p>
+                </div>
+                <div>
+                    <!-- <span>•</span> -->
+                    <p class="desc"><strong>2.	E-Learning Platform: </strong>A web app for collaborative learning.</p>
+                </div>
+                <div>
+                    <!-- <span>•</span> -->
+                    <p class="desc"><strong>3.	Expense Tracker:</strong>A mobile app for efficient financial management.</p>
+                </div>
+            </div>
+        </div>
+</div>
+</div>
+
+
+
+
+
+             <div id="4-year-timetable" class="content mt-3 bottom">
+                <div class="empty"></div>
+                <h2 class="title blue" id="main-head" style="margin-top: 50px;">2 Year Plan</h2>
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered">   
+                            <tr>
+                              <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 1</td> 
+                            </tr>
+                            <tr>
+                              <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 1</td> 
+                            </tr>
+                            
+                            <tr class="table-head">
+                                <td>S.No</td>
+                                <td>Code</td>
+                                <td>Course Title</td>
+                                <td>Credit Hours.</td>
+                            </tr>
+                        <tbody class="table-body text-center">
+                            <tr>
+                                <td>1</td>
+                                <td>CS-703</td>
+                                <td>Advanced Theory of Computation</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>CS-701</td>
+                                <td>Advanced Analysis of Algorithm</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>CS-xxx</td>
+                                <td>Elective 1</td>
+                                <td>3</td>
+                            </tr>
+                            
+                            <tr>
+                                <td colspan="3"></td>
+                                <td><strong>9</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+    
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered">
+                            <tr>
+                              <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 2</td> 
+                            </tr>
+                            <tr class="table-head">
+                                <td>S.N0.</td>
+                                <td>Code</td>
+                                <td>Course Title</td>
+                                <td>Credit Hours</td>
+                            </tr>
+                        <tbody class="table-body text-center">
+                            <tr>
+                                <td>1</td>
+                                <td>CS-704</td>
+                                <td>Advanced Operating Systems</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>EE-702</td>
+                                <td>Advanced Computer Architecture</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>CS-XXX</td>
+                                <td>Elective II</td>
+                                <td>3</td>
+                            </tr>
+                            
+                          
+                            <tr>
+                                <td colspan="3"></td>
+                                <td><strong>9</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+    
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered">
+                            <tr>
+                              <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 2</td> 
+                            </tr>
+                            <tr>
+                              <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 3 </td> 
+                            </tr>
+                            <tr class="table-head">
+                                <td>S.No</td>
+                                <td>Code</td>
+                                <td>Course Title</td>
+                                <td>Credit Hours.</td>
+                            </tr>
+                        <tbody class="table-body text-center">
+                            <tr>
+                                <td>1</td>
+                                <td>CS-768</td>
+                                <td>Thesis-I</td>
+                                <td>3</td>
+                            </tr> 
+                            <tr>
+                                <td>2</td>
+                                <td>CS-XXX</td>
+                                <td>Elective III</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>CS-XXX</td>
+                                <td>Elective IV</td>
+                                <td>3</td>
+                            </tr>                       
+                            <tr>
+                                <td colspan="3"></td>
+                                <td><strong>9</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+<div class="table-responsive">
+    <table class="table table-striped table-bordered">
+        <tr>
+            <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 2</td> 
+        </tr>
+        <tr>
+            <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 4</td> 
+        </tr>
+        <tr class="table-head">
+            <td>S.No</td>
+            <td>Code</td>
+            <td>Course Title</td>
+            <td>Credit Hours.</td>
+        </tr>
+        <tbody class="table-body text-center">
+            <tr>
+                <td>1</td>
+                <td>CS-769</td>
+                <td>Thesis-II</td>
+                <td>3</td>
+            </tr> 
+            <tr>
+                <td colspan="3"></td>
+                <td><strong>3</strong></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="table-responsive">
+    <table class="table table-striped table-bordered">
+        <tr>
+            <td id="colspan" style="border: none;" colspan="3" class="text-center semester">List of Elective Courses</td> 
+        </tr>
+        <tr class="table-head">
+            <td>Code</td>
+            <td>Course Title</td>
+            <td>Credit Hours</td>
+        </tr>
+        <tbody class="table-body text-center">
+            <tr><td>CS-721</td><td>Advanced Artificial Neural Networks</td><td>3</td></tr>
+            <tr><td>CS-720</td><td>Advanced Machine Learning</td><td>3</td></tr>
+            <tr><td>CS-722</td><td>Deep Learning</td><td>3</td></tr>
+            <tr><td>CS-723</td><td>Fuzzy Logic</td><td>3</td></tr>
+            <tr><td>CS-724</td><td>Intelligent User Interfaces</td><td>3</td></tr>
+            <tr><td>CS-725</td><td>Deep Reinforcement Learning</td><td>3</td></tr>
+            <tr><td>CS-730</td><td>Big Data Analytics</td><td>3</td></tr>
+            <tr><td>CS-731</td><td>Tools and Techniques in Data Science</td><td>3</td></tr>
+            <tr><td>CS-732</td><td>Data Warehousing and Business Intelligence</td><td>3</td></tr>
+            <tr><td>CS-733</td><td>Statistical and Mathematical Methods for Data Science</td><td>3</td></tr>
+            <tr><td>CS-734</td><td>Data Visualization</td><td>3</td></tr>
+            <tr><td>CS-735</td><td>Advanced Computer Vision</td><td>3</td></tr>
+            <tr><td>CS-740</td><td>Advanced Information Security</td><td>3</td></tr>
+            <tr><td>CS-741</td><td>Quantum Computing and Information Security</td><td>3</td></tr>
+            <tr><td>CS-742</td><td>Advanced Cyber Security</td><td>3</td></tr>
+            <tr><td>CS-743</td><td>Advanced Applied Cryptography</td><td>3</td></tr>
+            <tr><td>CS-744</td><td>Cloud Computing Security</td><td>3</td></tr>
+            <tr><td>CS-745</td><td>Cyber Intelligence</td><td>3</td></tr>
+            <tr><td>CS-746</td><td>Securing the Internet of Things</td><td>3</td></tr>
+            <tr><td>CS-747</td><td>Advanced Network Security</td><td>3</td></tr>
+            <tr><td>CS-750</td><td>Advanced Digital Signal Processing</td><td>3</td></tr>
+            <tr><td>CS-751</td><td>Semantic Web</td><td>3</td></tr>
+            <tr><td>CS-752</td><td>Multimedia Database</td><td>3</td></tr>
+            <tr><td>CS-753</td><td>Data Mining</td><td>3</td></tr>
+            <tr><td>CS-754</td><td>Text Mining & Information Retrieval</td><td>3</td></tr>
+            <tr><td>CS-755</td><td>Web Mining</td><td>3</td></tr>
+            <tr><td>CS-756</td><td>Graph Theory</td><td>3</td></tr>
+            <tr><td>CS-757</td><td>Advanced Software System Architecture</td><td>3</td></tr>
+            <tr><td>CS-758</td><td>Advanced Requirements Engineering</td><td>3</td></tr>
+            <tr><td>CS-759</td><td>Advanced Parallel and Distributed Computing</td><td>3</td></tr>
+            <tr><td>CS-760</td><td>Advanced Software Project Management</td><td>3</td></tr>
+            <tr><td>CS-761</td><td>Formal Methods in Software Engineering</td><td>3</td></tr>
+            <tr><td>CS-762</td><td>Natural Language Processing</td><td>3</td></tr>
+            <tr><td>CS-763</td><td>Component Based Software Engineering</td><td>3</td></tr>
+            <tr><td>CS-764</td><td>Distributed Data Processing</td><td>3</td></tr>
+            <tr><td>CS-765</td><td>Knowledge Representation and Reasoning</td><td>3</td></tr>
+            <tr><td>CS-766</td><td>Advanced Human Computer Interaction</td><td>3</td></tr>
+            <tr><td>CS-767</td><td>Software Testing and Quality Assurance</td><td>3</td></tr>
+        </tbody>
+    </table>
+</div>
+<div class="table-responsive">
+    <table class="table table-striped table-bordered">
+        <tr>
+            <td id="colspan" style="border: none;" colspan="4" class="text-center semester">List of Core Courses</td> 
+        </tr>
+        <tr class="table-head">
+            <td>S.No</td>
+            <td>Code</td>
+            <td>Course Title</td>
+            <td>Credit Hours</td>
+        </tr>
+        <tbody class="table-body text-center">
+            <tr>
+                <td>1</td>
+                <td>CS-734</td>
+                <td>Advance Theory of Computation</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>CS-701</td>
+                <td>Advanced Algorithm Analysis</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>CS-705</td>
+                <td>Advanced Operating Systems</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>CS-702</td>
+                <td>Advanced Computer Architecture</td>
+                <td>3</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<!-- 
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered">
+                            <tr>
+                              <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 2</td> 
+                            </tr>
+                            <tr>
+                              <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 3 (Track II)</td> 
+                            </tr>
+                            <tr class="table-head">
+                                <td>S.No11</td>
+                                <td>Code</td>
+                                <td>Course Title</td>
+                                <td>Credit Hours.</td>
+                            </tr>
+                        <tbody class="table-body text-center">
+                          
+                            <tr>
+                                <td>1</td>
+                                <td>CS-XXX</td>
+                                <td>Elective III</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>CS-XXX</td>
+                                <td>Elective IV</td>
+                                <td>3</td>
+                            </tr>                       
+                            <tr>
+                                <td colspan="3"></td>
+                                <td><strong>6</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered">
+                            <tr>
+                              <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 2</td> 
+                            </tr>
+                            <tr>
+                              <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 4 (Track II)</td> 
+                            </tr>
+                            <tr class="table-head">
+                                <td>S.No</td>
+                                <td>Code</td>
+                                <td>Course Title</td>
+                                <td>Credit Hours.</td>
+                            </tr>
+                        <tbody class="table-body text-center">
+                            <tr>
+                                <td>1</td>
+                                <td>CS-XXX</td>
+                                <td>Elective IV </td>
+                                <td>3</td>
+                            </tr> 
+                            <tr>
+                                <td>2</td>
+                                <td>CS-XXX</td>
+                                <td>Elective IV </td>
+                                <td>3</td>
+                            </tr> 
+                                          
+                            <tr>
+                                <td colspan="3"></td>
+                                <td><strong>6</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div> -->
+    
+                 <!--  -->
+
+
+ 
+    
+    
+        <div class="container my-5">
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Eligibility criteria icon - Admission requirements at Northern University">
+                                <div>
+                                    <h3 class="fs-5">Eligibility Criteria</h3>
+                                  <p class="desc">Degree in relevant subject, earned from a recognized university after 16 years of education with at least 60% marks or CGPA of at least 2.0 (on a scale of 4.0).
+                                    <p class="desc apply-para">Passing marks in NTS/GAT/University Exam.</p>
+                                </p>
+                                   
+                                </div>
+                            </div>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION-FORM.svg" id="AdmissionIcon" alt="Admission procedure icon - Step-by-step admission process at Northern University">
+                                <div>
+                                    <h3 class="fs-5">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://admissions.northern.edu.pk/">Admission Portal</a>
+                                                <p class="desc">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc">•	Picture</p>
+                                                        <p class="desc">•	CNIC/B-Form</p>
+                                                        <p class="desc">•	Matric Result Card</p>
+                                                        <p class="desc">•	Intermediate Result Card</p>
+                                                        <p class="desc">•	Bachelors Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue">2. Campus Visit</p>
+                                            <p class="desc">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Selection process icon - Final selection criteria for university admission">
+                                <div>
+                                    <h3 class="fs-5">Selection</h3>
+                                  <p class="desc">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+
+
+            
+    </body>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+   <script>
+  (function(){
+    const acc = document.getElementById('nuAccordion');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+      if(expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    }
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      const btn = item.querySelector('.nu-acc-button');
+      const panel = item.querySelector('.nu-acc-panel');
+
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other !== item){
+            other.setAttribute('aria-expanded','false');
+            const b = other.querySelector('.nu-acc-button');
+            const p = other.querySelector('.nu-acc-panel');
+            b.setAttribute('aria-expanded','false');
+            setMaxHeight(p,false);
+          }
+        });
+      }
+
+      item.setAttribute('aria-expanded', String(!isOpen));
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      setMaxHeight(panel, !isOpen);
+    }
+
+    // Init
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const panel = item.querySelector('.nu-acc-panel');
+      setMaxHeight(panel, false);
+      // Enable keyboard: Enter/Space
+      const btn = item.querySelector('.nu-acc-button');
+      btn.addEventListener('click', ()=>toggleItem(item));
+      btn.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          toggleItem(item);
+        }
+      });
+    });
+
+    // Optional: open from hash (#nu-panel-3)
+    const hash = location.hash && document.querySelector(location.hash);
+    if(hash && hash.classList.contains('nu-acc-panel')){
+      const item = hash.closest('.nu-acc-item');
+      toggleItem(item);
+      setTimeout(()=>hash.scrollIntoView({behavior:'smooth', block:'start'}), 100);
+    }
+
+    // Recalculate height if content size changes (e.g., fonts/images)
+    window.addEventListener('resize', ()=>{
+      acc.querySelectorAll('.nu-acc-item[aria-expanded="true"] .nu-acc-panel').forEach(p=>{
+        setMaxHeight(p,true);
+      });
+    });
+  })();
+</script>
+<script>
+  (function(){
+    const acc = document.getElementById('nuAccordion');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+      if(expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    }
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      const btn = item.querySelector('.nu-acc-button');
+      const panel = item.querySelector('.nu-acc-panel');
+
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other !== item){
+            other.setAttribute('aria-expanded','false');
+            const b = other.querySelector('.nu-acc-button');
+            const p = other.querySelector('.nu-acc-panel');
+            b.setAttribute('aria-expanded','false');
+            setMaxHeight(p,false);
+          }
+        });
+      }
+
+      item.setAttribute('aria-expanded', String(!isOpen));
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      setMaxHeight(panel, !isOpen);
+    }
+
+    // Init
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const panel = item.querySelector('.nu-acc-panel');
+      setMaxHeight(panel, false);
+      // Enable keyboard: Enter/Space
+      const btn = item.querySelector('.nu-acc-button');
+      btn.addEventListener('click', ()=>toggleItem(item));
+      btn.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          toggleItem(item);
+        }
+      });
+    });
+
+    // Optional: open from hash (#nu-panel-3)
+    const hash = location.hash && document.querySelector(location.hash);
+    if(hash && hash.classList.contains('nu-acc-panel')){
+      const item = hash.closest('.nu-acc-item');
+      toggleItem(item);
+      setTimeout(()=>hash.scrollIntoView({behavior:'smooth', block:'start'}), 100);
+    }
+
+    // Recalculate height if content size changes (e.g., fonts/images)
+    window.addEventListener('resize', ()=>{
+      acc.querySelectorAll('.nu-acc-item[aria-expanded="true"] .nu-acc-panel').forEach(p=>{
+        setMaxHeight(p,true);
+      });
+    });
+  })();
+</script>
+<script>
+  (function(){
+    const acc = document.getElementById('nuAccordion');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+      if(expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    }
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      const btn = item.querySelector('.nu-acc-button');
+      const panel = item.querySelector('.nu-acc-panel');
+
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other !== item){
+            other.setAttribute('aria-expanded','false');
+            const b = other.querySelector('.nu-acc-button');
+            const p = other.querySelector('.nu-acc-panel');
+            b.setAttribute('aria-expanded','false');
+            setMaxHeight(p,false);
+          }
+        });
+      }
+
+      item.setAttribute('aria-expanded', String(!isOpen));
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      setMaxHeight(panel, !isOpen);
+    }
+
+    // Init
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const panel = item.querySelector('.nu-acc-panel');
+      setMaxHeight(panel, false);
+      // Enable keyboard: Enter/Space
+      const btn = item.querySelector('.nu-acc-button');
+      btn.addEventListener('click', ()=>toggleItem(item));
+      btn.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          toggleItem(item);
+        }
+      });
+    });
+
+    // Optional: open from hash (#nu-panel-3)
+    const hash = location.hash && document.querySelector(location.hash);
+    if(hash && hash.classList.contains('nu-acc-panel')){
+      const item = hash.closest('.nu-acc-item');
+      toggleItem(item);
+      setTimeout(()=>hash.scrollIntoView({behavior:'smooth', block:'start'}), 100);
+    }
+
+    // Recalculate height if content size changes (e.g., fonts/images)
+    window.addEventListener('resize', ()=>{
+      acc.querySelectorAll('.nu-acc-item[aria-expanded="true"] .nu-acc-panel').forEach(p=>{
+        setMaxHeight(p,true);
+      });
+    });
+  })();
+</script>
+<script>
+  (function(){
+    const acc = document.getElementById('nuAccordion');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+      if(expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    }
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      const btn = item.querySelector('.nu-acc-button');
+      const panel = item.querySelector('.nu-acc-panel');
+
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other !== item){
+            other.setAttribute('aria-expanded','false');
+            const b = other.querySelector('.nu-acc-button');
+            const p = other.querySelector('.nu-acc-panel');
+            b.setAttribute('aria-expanded','false');
+            setMaxHeight(p,false);
+          }
+        });
+      }
+
+      item.setAttribute('aria-expanded', String(!isOpen));
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      setMaxHeight(panel, !isOpen);
+    }
+
+    // Init
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const panel = item.querySelector('.nu-acc-panel');
+      setMaxHeight(panel, false);
+      // Enable keyboard: Enter/Space
+      const btn = item.querySelector('.nu-acc-button');
+      btn.addEventListener('click', ()=>toggleItem(item));
+      btn.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          toggleItem(item);
+        }
+      });
+    });
+
+    // Optional: open from hash (#nu-panel-3)
+    const hash = location.hash && document.querySelector(location.hash);
+    if(hash && hash.classList.contains('nu-acc-panel')){
+      const item = hash.closest('.nu-acc-item');
+      toggleItem(item);
+      setTimeout(()=>hash.scrollIntoView({behavior:'smooth', block:'start'}), 100);
+    }
+
+    // Recalculate height if content size changes (e.g., fonts/images)
+    window.addEventListener('resize', ()=>{
+      acc.querySelectorAll('.nu-acc-item[aria-expanded="true"] .nu-acc-panel').forEach(p=>{
+        setMaxHeight(p,true);
+      });
+    });
+  })();
+</script>
+<script>
+  (function(){
+    const acc = document.getElementById('nuAccordion');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+      if(expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    }
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      const btn = item.querySelector('.nu-acc-button');
+      const panel = item.querySelector('.nu-acc-panel');
+
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other !== item){
+            other.setAttribute('aria-expanded','false');
+            const b = other.querySelector('.nu-acc-button');
+            const p = other.querySelector('.nu-acc-panel');
+            b.setAttribute('aria-expanded','false');
+            setMaxHeight(p,false);
+          }
+        });
+      }
+
+      item.setAttribute('aria-expanded', String(!isOpen));
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      setMaxHeight(panel, !isOpen);
+    }
+
+    // Init
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const panel = item.querySelector('.nu-acc-panel');
+      setMaxHeight(panel, false);
+      // Enable keyboard: Enter/Space
+      const btn = item.querySelector('.nu-acc-button');
+      btn.addEventListener('click', ()=>toggleItem(item));
+      btn.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          toggleItem(item);
+        }
+      });
+    });
+
+    // Optional: open from hash (#nu-panel-3)
+    const hash = location.hash && document.querySelector(location.hash);
+    if(hash && hash.classList.contains('nu-acc-panel')){
+      const item = hash.closest('.nu-acc-item');
+      toggleItem(item);
+      setTimeout(()=>hash.scrollIntoView({behavior:'smooth', block:'start'}), 100);
+    }
+
+    // Recalculate height if content size changes (e.g., fonts/images)
+    window.addEventListener('resize', ()=>{
+      acc.querySelectorAll('.nu-acc-item[aria-expanded="true"] .nu-acc-panel').forEach(p=>{
+        setMaxHeight(p,true);
+      });
+    });
+  })();
+</script>
+<script>
+  (function(){
+    const acc = document.getElementById('nuAccordion');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+      if(expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    }
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      const btn = item.querySelector('.nu-acc-button');
+      const panel = item.querySelector('.nu-acc-panel');
+
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other !== item){
+            other.setAttribute('aria-expanded','false');
+            const b = other.querySelector('.nu-acc-button');
+            const p = other.querySelector('.nu-acc-panel');
+            b.setAttribute('aria-expanded','false');
+            setMaxHeight(p,false);
+          }
+        });
+      }
+
+      item.setAttribute('aria-expanded', String(!isOpen));
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      setMaxHeight(panel, !isOpen);
+    }
+
+    // Init
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const panel = item.querySelector('.nu-acc-panel');
+      setMaxHeight(panel, false);
+      // Enable keyboard: Enter/Space
+      const btn = item.querySelector('.nu-acc-button');
+      btn.addEventListener('click', ()=>toggleItem(item));
+      btn.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          toggleItem(item);
+        }
+      });
+    });
+
+    // Optional: open from hash (#nu-panel-3)
+    const hash = location.hash && document.querySelector(location.hash);
+    if(hash && hash.classList.contains('nu-acc-panel')){
+      const item = hash.closest('.nu-acc-item');
+      toggleItem(item);
+      setTimeout(()=>hash.scrollIntoView({behavior:'smooth', block:'start'}), 100);
+    }
+
+    // Recalculate height if content size changes (e.g., fonts/images)
+    window.addEventListener('resize', ()=>{
+      acc.querySelectorAll('.nu-acc-item[aria-expanded="true"] .nu-acc-panel').forEach(p=>{
+        setMaxHeight(p,true);
+      });
+    });
+  })();
+</script>
+ <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#3e4095',
+                'color': 'white'
+            });
+    
+            // Delay before smooth scroll to the degree-desc content on page load
+            // setTimeout(function() {
+            //     $('html, body').animate({
+            //         scrollTop: $("#degree-desc").offset().top
+            //     }, {
+            //         duration: 300, // Adjusted duration
+            //         easing: 'swing'
+            //     });
+            // }, 500); // 500 milliseconds delay
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                    'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#3e4095',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+let currentOpenItem = null;
+            document.querySelectorAll('#faqAccordionMSCS .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Reset all buttons and panels first
+                    document.querySelectorAll('#faqAccordionMSCS .accordion-button').forEach(btn => {
+                        btn.classList.add('collapsed');
+                        btn.setAttribute('aria-expanded', 'false');
+                    });
+                    document.querySelectorAll('#faqAccordionMSCS .accordion-collapse').forEach(item => {
+                        item.classList.remove('show');
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+
+        });
+    </script>
+    
+    
+
+</html>

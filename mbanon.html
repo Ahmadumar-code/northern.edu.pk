@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css" />
+    <link rel="stylesheet" href="assets1/css/academic_program.css" />
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/animate.min.css" />
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="assets/css/nice-select.min.css" />
+    <link rel="stylesheet" href="assets/css/magnific.min.css" />
+    <link rel="stylesheet" href="assets/css/slick.min.css" />
+    <link rel="stylesheet" href="assets/css/inpage-style.css" />
+    <link rel="stylesheet" href="assets/css/owl.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <style>
+      /* ORIGINAL CSS - NO CHANGES HERE */
+      .list-group-item.active {
+        border-color: transparent;
+      }
+      .main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+      }
+      .table-bordered td,
+      .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap;
+      }
+      @media (max-width: 600px) {
+        .table-bordered td,
+        .table-bordered th {
+          white-space: normal;
+        }
+      }
+      .content h2 {
+        text-align: center;
+        color: #333;
+      }
+      .content {
+        text-align: justify;
+        font-weight: 500;
+        color: black;
+      }
+      h2 {
+        text-align: center;
+      }
+      p {
+        margin-top: 1em;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        color: #333;
+      }
+      .content {
+        margin: 20px auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      h2 {
+        text-align: center;
+        color: #333;
+      }
+      p,
+      ul {
+        text-align: justify;
+        margin: 10px 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 10px;
+        color: #3e4095;
+      }
+      .example-project {
+        font-style: italic;
+        color: #666;
+      }
+      .white-icon {
+        color: white;
+      }
+      .enhanced-logo img {
+        width: 150px;
+        height: auto;
+      }
+      
+      
+      .hec-hat-icon {
+        width: 50px;
+        height: auto;
+      }
+      .hec-hat-image img {
+        max-width: 380px;
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;}
+        
+        
+      .apply-now-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 20px;
+        font-size: 16px;
+        white-space: nowrap;
+        min-width: 120px;
+        height: 40px;
+        line-height: 1;
+      }
+      @media (min-width: 768px) and (max-width: 991px) {
+        #eng-container {
+          line-height: 1.6;
+          max-width: 700px;
+          margin: 0 auto;
+          padding: 30px;
+          background-color: white;
+        }
+        #margin-bottom {
+          margin-bottom: 30px;
+        }
+        #margin-top {
+          margin-top: 30px;
+        }
+        .content {
+          margin-bottom: -150px;
+        }
+      }
+      @media (max-width: 768px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 105px !important;
+          margin-top: 50px !important;
+        }
+        .footer-area {
+          padding-left: 10px !important;
+          padding-right: 10px !important;
+        }
+        .custom-container-footer {
+          padding-left: 10px !important;
+          padding-right: 10px !important;
+        }
+        .widget_about .details {
+          text-align: center !important;
+        }
+        .widget_nav_menu {
+          text-align: center !important;
+        }
+        .widget_contact {
+          text-align: center !important;
+        }
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 14px !important;
+        }
+        .fee {
+          margin-top: 30px !important;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-bottom: -150px;
+        }
+      }
+      @media (max-width: 480px) {
+        .fixed-navbar {
+          border-bottom: 2px solid #3e4095;
+          position: fixed;
+          top: 0;
+          left: 0;
+          background-color: white;
+          padding: 10px 20px;
+          z-index: 1000;
+          margin-top: -30px;
+          margin-left: -30px;
+          width: 115% !important;
+        }
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 20px !important;
+        }
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+        }
+        .apply-para {
+          margin-left: -70px;
+        }
+        .apply-para-2 {
+          margin-top: 45px;
+        }
+        #admision-form {
+          margin-left: -70px;
+        }
+        .fee {
+          margin-top: 30px !important;
+        }
+        #text-center {
+          text-align: center;
+        }
+        .table-colored-row {
+          background-color: #3e4095;
+          color: #fff;
+          font-weight: bold;
+          font-size: 14px;
+        }
+        .table-col {
+          font-size: 14px;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 100%;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 100%;
+          margin-bottom: -150px;
+        }
+        #margin-bottom {
+          margin-bottom: 30px;
+        }
+        #margin-top {
+          margin-top: 30px;
+        }
+      }
+      @media (max-width: 400px) {
+        #main-head {
+          font-size: 22px !important;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 335px;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 330px;
+          margin-bottom: -150px;
+        }
+      }
+      @media (max-width: 380px) {
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 17px !important;
+        }
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+          font-size: 16px !important;
+        }
+        .table-colored-row {
+          background-color: #3e4095;
+          color: #fff;
+          font-weight: bold;
+          font-size: 14px;
+        }
+        .table-col {
+          font-size: 14px;
+        }
+        .main-table {
+          width: 300px !important;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 327px;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 318px;
+          margin-bottom: -150px;
+        }
+      }
+      @media (max-width: 100%) {
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 16px !important;
+        }
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+          font-size: 16px !important;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 312px;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: -11px;
+          width: 310px;
+          margin-bottom: -150px;
+        }
+        .main-table {
+          width: 300px !important;
+        }
+      }
+      @media (max-width: 448px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 105px !important;
+          margin-top: 30px !important;
+        }
+      }
+      @media (max-width: 400px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 90px !important;
+          margin-top: 30px !important;
+        }
+      }
+      @media (max-width: 380px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 80px !important;
+          margin-top: 30px !important;
+        }
+      }
+      @media (max-width: 100%) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 75px !important;
+          margin-top: 30px !important;
+        }
+      }
+      .preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      }
+      .preloader .loader {
+        border: 6px solid #f3f3f3;
+        border-top: 6px solid #3e4095;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* ONLY FAQ FIX - MINIMAL CHANGES */
+      .mba-faq-item {
+        border: 1px solid #ddd;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        overflow: hidden;
+      }
+
+      .mba-faq-btn {
+        width: 100%;
+        padding: 15px 20px;
+        text-align: left;
+        background: #f8f9fa;
+        border: none;
+        color: #3e4095;
+        font-weight: 600;
+        font-size: 16px;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: background-color 0.3s;
+      }
+
+      .mba-faq-btn:hover {
+        background: #e9ecef;
+      }
+
+      .mba-faq-btn.active {
+        background: #3e4095;
+        color: white;
+      }
+
+      .mba-faq-icon {
+        font-size: 20px;
+        font-weight: bold;
+        transition: transform 0.3s;
+      }
+
+      .mba-faq-btn.active .mba-faq-icon {
+        transform: rotate(45deg);
+      }
+
+      .mba-faq-content {
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 20px;
+        transition: all 0.3s ease;
+        background: white;
+      }
+
+      .mba-faq-content.show {
+        max-height: 500px;
+        padding: 15px 20px;
+      }
+
+      /* ===== ORDERED LIST FIX - FORCES DECIMAL NUMBERING ===== */
+      #PLOs ol {
+        list-style-type: decimal !important;
+        list-style-position: outside !important;
+        padding-left: 40px !important;
+        margin-left: 0 !important;
+        counter-reset: none !important;
+      }
+
+      #PLOs ol li {
+        display: list-item !important;
+        list-style-type: decimal !important;
+        list-style-position: outside !important;
+        padding-left: 8px !important;
+        margin-left: 0 !important;
+        counter-increment: none !important;
+      }
+
+      #PLOs ol li::before {
+        content: none !important;
+        display: none !important;
+      }
+
+      /* Global fallback for any ol inside .content */
+      .content ol {
+        list-style-type: decimal !important;
+        list-style-position: outside !important;
+        padding-left: 40px !important;
+        margin-left: 0 !important;
+      }
+
+      .content ol li {
+        display: list-item !important;
+        list-style-type: decimal !important;
+        list-style-position: outside !important;
+        padding-left: 8px !important;
+        margin-left: 0 !important;
+      }
+
+      .content ol li::before {
+        content: none !important;
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body class="container-fluid">
+    <div class="preloader">
+      <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+      <div class="row" id="bs-eng-row">
+        <div class="col-lg-8 mt-4">
+          <img
+            src="assets1/images/MBA_NonBusinesss.webp"
+            alt="MBA Non-Business program at Northern University"
+            style="
+              width: 100%;
+              height: auto;
+              max-height: 600px;
+              border-radius: 8px;
+              box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            "
+          />
+        </div>
+        <div class="col-lg-4 mt-4">
+          <div class="info-table programs-info-table">
+            <ul class="info-table-list">
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="degree-desc"
+              >
+                Introduction
+              </li>
+              <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="procedure"
+              >
+                How to get in
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="credit-hours"
+              >
+                Degree Requirements
+              </li>
+              
+              
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="fee-structure-content"
+              >
+                Fee Structure
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="PLOs"
+              >
+                Learning Outcomes
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="4-year-timetable"
+              >
+                2 Year Plan
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="advisors-career"
+              >
+                Advisors & Career
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="facilities"
+              >
+                Facilities
+              </li>
+              <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">Thesis & Research</li>
+              <!--<li class="list-group-item" id="program-list" type="button" data-target="accreditation">Accreditation</li>-->
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="4-year-timetable" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">2 Year Plan</h2><br />
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover table-striped">
+            <thead>
+              <tr class="table-head text-center">
+                <td>#</td>
+                <td>Sem #</td>
+                <td>Code</td>
+                <td>Course Title</td>
+                <td>Domain</td>
+                <td>Credit Hours</td>
+              </tr>
+            </thead>
+            <tbody class="text-center table-body">
+              <!-- Semester 1 -->
+              <tr>
+                <td
+                  id="colspan"
+                  colspan="6"
+                  class="fw-bold text-start"
+                >
+                  <center><h5>Semester 1 — Total 18 Cr Hrs</h5></center>
+                </td>
+              </tr>
+              <tr>
+                <td>1</td><td>1</td><td>AEC700</td><td>Principles of Economics</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>2</td><td>1</td><td>ECS700</td><td>Introduction to Computer</td><td>Core Course</td><td>3 (2-3)</td>
+              </tr>
+              <tr>
+                <td>3</td><td>1</td><td>AMG701</td><td>Principles of Management</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>4</td><td>1</td><td>AMG702</td><td>Principles of Marketing</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>5</td><td>1</td><td>AMG703</td><td>Principles of Accounting</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>6</td><td>1</td><td>AMG704</td><td>Business Mathematics & Statistics</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+
+              <!-- Semester 2 -->
+              <tr>
+                <td
+                  id="colspan"
+                  colspan="6"
+                  class="fw-bold text-start"
+                >
+                  <center><h5>Semester 2 — Total 18 Cr Hrs</h5></center>
+                </td>
+              </tr>
+              <tr>
+                <td>7</td><td>2</td><td>HEN710</td><td>Technical & Business Writing</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>8</td><td>2</td><td>AMG711</td><td>Cost Accounting</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>9</td><td>2</td><td>AEC720</td><td>Fundamentals of Econometrics</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>10</td><td>2</td><td>AMG721</td><td>Human Resource Management</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>11</td><td>2</td><td>AMG722</td><td>Financial Management</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>12</td><td>2</td><td>AMG723</td><td>Managerial Economics</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+
+              <!-- Semester 3 -->
+              <tr>
+                <td
+                  id="colspan"
+                  colspan="6"
+                  class="fw-bold text-start"
+                >
+                  <center><h5>Semester 3 — Total 12 Cr Hrs</h5></center>
+                </td>
+              </tr>
+              <tr>
+                <td>13</td><td>3</td><td>AMG769</td><td>Strategic Business Management</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>14</td><td>3</td><td>AMG804</td><td>Strategic Marketing</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>15</td><td>3</td><td>AMG</td><td>Elective/Specialization I</td><td>Elective</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>16</td><td>3</td><td>AMG</td><td>Elective/Specialization II</td><td>Elective</td><td>3 (3-0)</td>
+              </tr>
+
+              <!-- Semester 4 -->
+              <tr>
+                <td
+                  id="colspan"
+                  colspan="6"
+                  class="fw-bold text-start"
+                >
+                  <center><h5>Semester 4 — Total 18 Cr Hrs</h5></center>
+                </td>
+              </tr>
+              <tr>
+                <td>17</td><td>4</td><td>AMG805</td><td>Advanced Research Methodology</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>18</td><td>4</td><td>AMG806</td><td>Strategic Finance</td><td>Core Course</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>19</td><td>4</td><td>AMG</td><td>Elective/Specialization III</td><td>Elective</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>20</td><td>4</td><td>AMG</td><td>Elective/Specialization IV</td><td>Elective</td><td>3 (3-0)</td>
+              </tr>
+              <tr>
+                <td>21</td><td>4</td><td>AMG798</td><td>Thesis / Two Specialized Courses</td><td>Thesis</td><td>6 (0-18)</td>
+              </tr>
+
+              <!-- Program Total -->
+              <tr>
+                <td
+                  id="colspan"
+                  colspan="6"
+                  class="fw-bold text-start"
+                >
+                  Program Total Credit Hours: 66
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+<div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Thesis or Research in the MBA (Non-Business Background) Program</h2>
+
+            <p class="mb-5 desc">
+                The Thesis and Research component of the MBA (Non-Business Background) program is the pinnacle of the program, offering students from diverse academic fields the unique opportunity to engage in applied research that translates their prior knowledge into powerful business acumen. This critical stage of the program involves several key aspects:
+            </p>
+
+            <div>
+                <div class="mt-4">            
+                    <h3>Research Topic Selection and Proposal Development:</h3>
+                    <p class="desc">In consultation with their advisors, students select a thesis topic that bridges their original academic background (such as engineering, sciences, or humanities) with modern corporate dynamics. They then develop a detailed research proposal outlining their management objectives, organizational methodology, and anticipated insights for the business world.</p>
+                </div>
+                <div class="mt-4">
+                    <h3>Methodology and Data Collection:</h3>
+                    <p class="desc">Students apply advanced business research techniques, strategic analysis frameworks, and managerial diagnostics to explore their chosen topic. Depending on their area of focus, students may use cross-industry case studies, empirical market research, commercial feasibility modeling, or corporate data collection as part of their methodology.</p>
+                </div>
+                <div class="mt-4">
+                    <h3>Thesis Writing and Documentation:</h3>
+                    <p class="desc">The thesis process involves comprehensive reporting and structured academic writing, where students document their interdisciplinary research journey, explain their business methodologies, and articulate corporate findings clearly and concisely. This process includes continuous feedback and revisions in collaboration with senior faculty advisors.</p>
+                </div>
+                <div class="mt-4">
+                    <h3>Oral Defense and Presentation:</h3>
+                    <p class="desc">Upon completion of their thesis, students present and defend their strategic findings before a panel of corporate leaders, faculty members, and peers. The defense assesses their corporate thinking, their ability to articulate cross-functional business solutions, and their readiness for high-level management and leadership roles.</p>
+                </div>
+                <div class="mt-4">
+                    <h3>Publication and Research Contributions:</h3>
+                    <p class="desc">High-quality interdisciplinary theses are highly encouraged for publication in professional business journals or conversion into industrial whitepapers. This opportunity helps graduates establish their professional profile in the commercial community and share their unique cross-industry insights with a wider audience.</p>
+                </div>
+            </div>
+            <br/>
+
+             <p class="mb-5 desc">
+                The thesis and research component of the MBA (Non-Business Background) program is designed to empower students to conduct innovative commercial research, build strong managerial expertise by blending their diverse academic roots with strategic business frameworks, and lay a solid foundation for future executive leadership or entrepreneurship pathways.
+            </p>
+        </div>
+        
+        <div id="hod-message" class="content mt-3 bottom">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">HoD Message</h2><br />
+
+                    <p class="desc">Welcome to the Department of Business Administration at Northern University.</p>
+                    <div>
+                        <p class="desc">The business world is evolving at an unprecedented pace, and it is imperative to equip future leaders with the knowledge, skills, and ethical foundation required to navigate and excel in this dynamic environment. At the Department of Business Administration, we are committed to fostering academic excellence, innovation, and a culture of critical thinking.
+                        </p>
+                        <p class="desc">Our programs are designed to bridge the gap between theory and practice, providing students with a comprehensive understanding of core business principles while preparing them to address real-world challenges. With a highly qualified faculty, a focus on research and practical learning, and strong industry linkages, we ensure our graduates are well-prepared to contribute meaningfully to the corporate sector, entrepreneurship, and beyond.
+                        </p>
+                        <p class="desc">As the Head of the Department, I am dedicated to creating an environment that inspires academic growth, nurtures talent, and promotes lifelong learning. Whether through our academic offerings, industry collaborations, or research initiatives, we strive to empower our students to become effective leaders and change-makers in their respective fields.
+                        </p>
+                        <p class="desc">Thank you for visiting our department's page. I encourage you to explore our programs and initiatives and look forward to welcoming you to our community of learners and leaders.</p>
+                    </div>
+                </div>
+    
+    
+    
+    
+    
+    
+    
+      <div id="fee-structure-content" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">Fee Structure</h2>
+        <div class="table-responsive">
+          <table class="table table-bordered main-table">
+            <thead>
+              <tr>
+                <th style="color: #fff !important">Program</th>
+                <th style="color: #fff !important">Semester</th>
+                <th style="color: #fff !important">Academic Term</th>
+                <th style="color: #fff !important">Tuition Fee</th>
+                <th style="color: #fff !important">Admission Fee</th>
+                <th style="color: #fff !important">Extracurricular Fee</th>
+                <th style="color: #fff !important">Total Payable</th>
+              </tr>
+            </thead>
+            <tbody>
+                   <tr>
+                    <td rowspan="2" style="vertical-align: middle; text-align: center;">MBA(Non-Business)</td>
+                    <td>1st Semester</td>
+                    <td>Fall 2026</td>
+                    <td>50,000</td>
+                    <td>16,000</td>
+                    <td>1000</td>
+                    <td>67,000</td>
+                </tr>
+                <tr>
+                    <!--<td>MBA</td>-->
+                    <td>2nd & 3rd Semester</td>
+                    <td>Spring 2026<br>Fall 2025<br></td>
+                    <td>50,000</td>
+                    <td>-</td>
+                    <td>1000</td>
+                    <td>51,000</td>
+                </tr>
+            </tbody>
+          </table>
+          <p class="desc">
+            <strong>Note:</strong>
+            <ul style="margin-bottom: 0;">
+              <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>
+            </ul>
+          </p>
+        </div>
+      </div>
+
+
+
+
+
+      <div id="procedure" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <div class="row">
+          <div class="col-sm-12 text-left">
+            <h2 class="title blue" id="main-head">Admission Requirements</h2>
+
+            <div class="mt-5">
+              <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Admission Icon">
+              <div>
+                <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                <p class="desc apply-para apply-para-2">Students with 16 years Non-Business background like BS, BE, MBBS, MA, M.Sc, Law and other equivalent qualification with minimum 45% marks are eligible to apply for this Program.</p>
+                                    <p class="desc apply-para">
+                        Passing marks in NTS/GAT/University Exam.
+                      </p>
+              </div>
+            </div>
+
+            <div class="mt-5">
+              <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission Icon">
+              <div>
+                <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                <div class="order-list">
+                  <p class="desc fw-bolder blue" id="apply-head">1. Online</p>
+                  <div class="unordered-list">
+                    <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                    <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                    <p class="desc apply-para">Following documents will be required in soft to apply online:</p>
+                    <div class="desc-list">
+                      <p class="desc apply-para">• Picture</p>
+                      <p class="desc apply-para">• CNIC/B-Form</p>
+                      <p class="desc apply-para">• Matric Result Card</p>
+                      <p class="desc apply-para">• Intermediate Result Card</p>
+                      <p class="desc apply-para">• Bachelors Result Card</p>
+                    </div>
+                  </div>
+
+                  <p class="fw-bolder desc blue" id="apply-head">2. Campus Visit</p>
+                  <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents.</p>
+                  <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5">
+              <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Admission Icon">
+              <div>
+                <h3 class="text-start fs-5 blue">Selection</h3>
+                <p class="desc apply-para apply-para-2">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.</p>
+              </div>
+            </div>
+            <div>
+                  <div class="d-flex align-items-center mb-3">
+                    <img
+                      src="assets/img/icon/Hechat (2).webp"
+                      alt="HEC HAT notice icon"
+                      class="me-2 hec-hat-icon"
+                    />
+                    <h3 class="text-start fs-5 blue mb-0">
+                      HEC HAT admission notice
+                    </h3>
+                  </div>
+                  <div class="col-lg-8 mt-4 hec-hat-image">
+                    <img
+                      src="assets1/images/HEC HAT.webp"
+                      alt="Advanced research and literary studies - MPhil English program at Northern University"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+          </div>
+        </div>
+      </div>
+
+<div id="PLOs" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Learning Outcomes</h2>
+
+    <p class="desc">The students who earn the MBA degree will be able to:</p>
+    <div class="list-unstyled">
+        <p class="desc"><span class="bullet">•</span>Effectively utilize various human relation skills including leadership; oral and written communication; teamwork and collaboration.</p>
+        <p class="desc"><span class="bullet">•</span> Demonstrate competence in applying the tools and techniques of business management, drawing on a broad-based knowledge of the major functions like accounting, economics, finance, information systems, marketing, strategy and management to solve complex business problems and make sound business decisions.</p>
+        <p class="desc"><span class="bullet">•</span> Use qualitative and quantitative methods and analytic tools to diagnose business challenges, identify and analyze alternatives in a business context and leverage technology and analytic reasoning to cultivate new ways to successfully recognize, mitigate and solve problems.</p>
+        <p class="desc"><span class="bullet">•</span> Demonstrate a thorough understanding of the internal structures and operations of businesses ranging in size from small to multinational.</p>
+        <p class="desc"><span class="bullet">•</span> Demonstrate a thorough understanding of how the interplay between business and various external forces, both domestic and international, e.g., regulatory, competitive, environmental and non-governmental interest groups shape management decisions strategies and outcomes.</p>
+        <p class="desc"><span class="bullet">•</span> Think critically and creatively in seeking solutions to practical and theoretical problems by using developed skills to evaluate information, solve problems, and make sound decisions.</p>
+        <p class="desc"><span class="bullet">•</span> Recognize legal and ethical problems that arise in the domestic and international environment and choose and defend solutions.</p>
+        <p class="desc"><span class="bullet">•</span> Recognize and reconcile cultural differences when solving complex business problems.</p>
+        <p class="desc"><span class="bullet">•</span> Identify, articulate and disseminate core organizational values, evaluate the ethical, global and social issues of various business options for all stakeholder groups and demonstrate the ability to propose feasible solutions to ethical, global, and social dilemmas consistent with stakeholder and organizational values.</p>
+    </div>
+</div>
+
+      <div id="credit-hours" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">Degree Requirements (Credit Hours)</h2>
+        <p class="desc">Students are required to take the following 20 Courses (60 Credit Hours) and a Thesis/Two Courses (06 Credit Hours) to earn 66 credit hours in 02 years.</p>
+        <div class="table-responsive">
+          <table class="table table-bordered main-table">
+          <thead>
+            <tr class="table-colored-row">
+              <th class="table-col">Areas</th>
+              <th class="table-col">Credit Hours</th>
+              <th class="table-col">Courses</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="table-col">Core Courses</td>
+              <td class="table-col">42</td>
+              <td class="table-col">14</td>
+            </tr>
+            <tr>
+              <td class="table-col">Faculty Requirement</td>
+              <td class="table-col">3</td>
+              <td class="table-col">1</td>
+            </tr>
+            <tr>
+              <td class="table-col">University Requirement</td>
+              <td class="table-col">3</td>
+              <td class="table-col">1</td>
+            </tr>
+            <tr>
+              <td class="table-col">Elective/Specialization Courses</td>
+              <td class="table-col">12</td>
+              <td class="table-col">4</td>
+            </tr>
+            <tr>
+              <td class="table-col">Thesis/Two Courses</td>
+              <td class="table-col">6</td>
+              <td class="table-col">-</td>
+            </tr>
+            <tr>
+              <td><strong>Total</strong></td>
+              <td><strong>66</strong></td>
+              <td><strong>20</strong></td>
+            </tr>
+            <tr class="table-row">
+              <td class="table-col" colspan="3">
+                <strong>Master of Business Administration – MBA- 66 Credit Hours</strong><br>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+      
+      
+      
+      
+      
+      
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h2 class="title blue" id="main-head">Facilities</h2>
+                <div class="list-unstyled">
+                  <p class="mt-2">• Research Labs</p>
+                  <p class="mt-2">• Library Resources</p>
+                  <p class="mt-2">• Computing Facilities</p>
+                  <p class="mt-2">• Expert Advisors Guidance</p>
+                  <p class="mt-2">• Publication Assistance</p>
+                  <p class="mt-2">• Administrative Supports</p>
+                  <p class="mt-2">• Access to equipment</p>
+                  <p class="mt-2">• Technical Support</p>
+                </div>
+        </div>
+
+
+        <div id="advisors-career" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Guidance and Professional Development for MBA (Non-Business Background) Students</h2><br/>
+
+    <p class="desc">At Northern University, Nowshera, we understand that pivoting from fields like engineering, medicine, sciences, or humanities into the business world is a significant and exciting transition. Our dedicated Advisors and Careers support program for MBA (Non-Business Background) students is specially designed to bridge the gap between your prior academic expertise and the core demands of modern corporate management.</p>
+
+    <p class="desc">Our experienced career advisors and academic mentors specialize in helping non-business graduates build a solid foundational understanding of commercial frameworks. From your first semester, advisors work closely with you to transform your technical, analytical, or creative skills into powerful business acumen. These personalized sessions ensure you smoothly adapt to business concepts, set realistic corporate goals, and confidently step into the dynamic market landscape.</p>
+
+    <div class="mb-5">
+        <p class="desc">To support your transition from a non-business discipline into an industry-ready leader, the Advisors and Careers program offers targeted assistance across key areas:</p>
+        <div>
+            <div>
+                <p class="desc"><strong>Foundational Academic Counselling:</strong> Advisors provide step-by-step guidance on aligning your unique background with core business modules, helping you navigate deficiency or foundation courses in finance, marketing, and management effectively.</p>
+            </div>
+            <div>
+                <p class="desc"><strong>Career Bridging & Coaching:</strong> We assist you in restructuring your technical or general resume into a business-focused profile, highlighting transferable skills and preparing you for managerial interviews through case study workshops.</p>
+            </div>
+            <div>
+                <p class="desc"><strong>Cross-Industry Exposure:</strong> Through organized corporate networking events, business simulations, and guest lectures, we introduce you directly to real-world business practices and help you connect with top industry executives.</p>
+            </div>
+            <div>
+                <p class="desc"><strong>Targeted Placement & Internship Assistance:</strong> Our placement cell actively helps non-business background students secure practical internships and corporate roles that value your dual expertise combining your bachelor's field with your new advanced management skills.</p>
+            </div>
+        </div>   
+    </div>
+
+    <p class="desc">This comprehensive, bridge focused advising approach empowers our MBA students to make informed strategic choices that elevate their career paths. By the end of the program, your prior academic expertise will be seamlessly merged with advanced leadership skills, unlocking new pathways in corporate management, entrepreneurship, and executive leadership across multiple diverse industries.</p>
+</div>
+<div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Degree Description</h1>
+        <p class="desc">
+            The MBA (Non-Business Background) program at Northern University, Nowshera, is designed for graduates from diverse academic fields such as engineering, sciences, social sciences, and humanities. This program equips students with foundational and advanced knowledge in business, management, finance, and leadership to bridge the gap between their prior academic background and the demands of the business world.
+        </p>
+        <p class="desc">
+            Through case studies, practical projects, and interactive learning, students develop the strategic thinking and managerial skills needed to thrive in today's dynamic market. Join us to transform your academic expertise into business acumen and unlock new career pathways in management, entrepreneurship, and leadership across multiple industries.
+        </p>
+        <br/>
+
+        <div class="accordion" id="accordionMBANonBus">
+            
+            <!-- Question 1 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingOneNB">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseOneNB" aria-expanded="false" aria-controls="collapseOneNB">
+                        Who is the MBA (Non-Business) program designed for?
+                    </button>
+                </div>
+                <div id="collapseOneNB" class="accordion-collapse collapse" aria-labelledby="headingOneNB"
+                    >
+                    <div class="accordion-body">    
+                        <p class="desc">This program is specifically designed for graduates from non-business backgrounds, including Engineering, Sciences, Social Sciences, and Humanities, who wish to transition into the business and management sector.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingTwoNB">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseTwoNB" aria-expanded="false" aria-controls="collapseTwoNB">
+                        How does this program bridge the gap for non-business students?
+                    </button>
+                </div>
+                <div id="collapseTwoNB" class="accordion-collapse collapse" aria-labelledby="headingTwoNB"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">The curriculum provides a mix of foundational and advanced knowledge in management, finance, and leadership. It transforms your existing academic expertise into professional business acumen through interactive learning.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingThreeNB">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseThreeNB" aria-expanded="false" aria-controls="collapseThreeNB">
+                        What teaching methodologies are used in this MBA program?
+                    </button>
+                </div>
+                <div id="collapseThreeNB" class="accordion-collapse collapse" aria-labelledby="headingThreeNB"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">We utilize practical case studies, industry-related projects, and highly interactive learning sessions. This approach helps students develop the strategic thinking skills necessary to navigate today's dynamic market.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingFourNB">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseFourNB" aria-expanded="false" aria-controls="collapseFourNB">
+                        What career pathways can I explore after completing this degree?
+                    </button>
+                </div>
+                <div id="collapseFourNB" class="accordion-collapse collapse" aria-labelledby="headingFourNB"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">Graduates can unlock new career opportunities in executive management, entrepreneurship, and leadership roles across various industries, including technology, healthcare, and finance.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingFiveNB">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseFiveNB" aria-expanded="false" aria-controls="collapseFiveNB">
+                        Does the program focus on leadership and strategic skills?
+                    </button>
+                </div>
+                <div id="collapseFiveNB" class="accordion-collapse collapse" aria-labelledby="headingFiveNB"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">Yes, developing managerial skills and strategic thinking is a core part of the program. Our goal is to equip you with the leadership qualities required to lead teams and organizations effectively.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+      </div>
+
+      <div></div>
+    </div>
+
+ <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        // Preloader
+        setTimeout(function () {
+          $(".preloader").fadeOut(500);
+        }, 1000);
+
+        // Navigation (original code)
+        $(".content").hide();
+        $("#degree-desc").show();
+
+        $("ul li[data-target='degree-desc']").addClass("active").css({
+          "background-color": "#3e4095",
+          color: "white",
+        });
+
+        $("ul li[id='program-list']").click(function () {
+          var targetId = $(this).data("target");
+
+          $("ul li[id='program-list']").removeClass("active").css({
+            "background-color": "transparent",
+            color: "#3e4095",
+          });
+
+          $(this).addClass("active").css({
+            "background-color": "#3e4095",
+            color: "white",
+          });
+
+          $(".content").hide();
+          $("#" + targetId).show();
+
+          $("html, body").animate(
+            {
+              scrollTop: $("#" + targetId).offset().top - 100,
+            },
+            500
+          );
+
+          return false;
+        });
+
+        // FAQ Accordion (SIMPLE FIX)
+        $(".mba-faq-btn").click(function () {
+          var $this = $(this);
+          var $content = $this.next(".mba-faq-content");
+
+          // Close other FAQs
+          $(".mba-faq-btn").not($this).removeClass("active");
+          $(".mba-faq-content").not($content).removeClass("show");
+
+          // Toggle current FAQ
+          $this.toggleClass("active");
+          $content.toggleClass("show");
+        });
+
+        // Image resizing (optional)
+        $('.col-lg-8.mt-4 img').css({
+            'width': '100%',
+            'height': '100%',
+             
+            'object-fit': 'revert-layer',
+            'border-radius': '8px',
+            'box-shadow': '0 4px 8px rgba(0,0,0,0.1)'
+        });
+        
+        function adjustImageSize() {
+          if ($(window).width() <= 768) {
+            $(".col-lg-8.mt-4 img").css("max-height", "300px");
+          } else {
+            $(".col-lg-8.mt-4 img").css("max-height", "700px");
+          }
+        }
+
+        adjustImageSize();
+        $(window).resize(adjustImageSize);
+      });
+    </script>
+   <script>
+            let currentOpenItem = null;
+            document.querySelectorAll('#accordionMBANonBus .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Reset all buttons and panels first
+                    document.querySelectorAll('#accordionMBANonBus .accordion-button').forEach(btn => {
+                        btn.classList.add('collapsed');
+                        btn.setAttribute('aria-expanded', 'false');
+                    });
+                    document.querySelectorAll('#accordionMBANonBus .accordion-collapse').forEach(item => {
+                        item.classList.remove('show');
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Send Div ID</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<div id="div1" class="clickable" style="padding:20px; background:#cce; margin:10px;">Div 1</div>
+<div id="div2" class="clickable" style="padding:20px; background:#cec; margin:10px;">Div 2</div>
+<div id="div3" class="clickable" style="padding:20px; background:#ecc; margin:10px;">Div 3</div>
+
+<script>
+$(document).ready(function(){
+  $(".clickable").click(function(){
+    let divId = $(this).attr("id");
+
+    // Send ID to next page using GET
+    window.location.href = "next.php?id=" + divId;
+  });
+});
+</script>
+
+</body>
+</html>

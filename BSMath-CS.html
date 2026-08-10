@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            text-align: center;
+        } */
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        h4 {
+            margin-top: 20px;
+            color: #555;
+        }
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        .blue {
+          color: #3e4095 !important;
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+        }
+
+
+        @media (min-width: 768px) and (max-width: 991px){
+
+            #eng-container {
+                line-height: 1.6;
+                max-width: 700px;
+                margin: 0 auto;
+                padding: 30px;
+                background-color: white;
+            }
+            
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            .content {
+              margin-bottom: -150px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+
+            #main-head {
+                font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 14px !important;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-bottom: -150px;
+              /* margin-left: -46px;
+              width: 308px; */
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .fixed-navbar {
+              border-bottom: 2px solid #3e4095;
+              position: fixed;
+              top: 0;
+              left: 0;
+              background-color: white;
+              padding: 10px 20px;
+              z-index: 1000;
+              margin-top: -30px;
+              margin-left: -30px;
+              width: 115% !important;
+            }
+            
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            #admin-sub-head {
+              font-size: 20px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+            }
+
+            .apply-para {
+              margin-left: -70px;
+            }
+
+            .apply-para-2 {
+              margin-top: 45px;
+            }
+
+            #admision-form {
+                margin-left: -70px;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            #text-center{
+                text-align: center;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width:  100%;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width:  100%;
+              margin-bottom: -150px;
+            }
+
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+        }   
+        
+        
+        @media (max-width: 400px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 335px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 330px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 380px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 17px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 327px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 318px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width:  100%) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 16px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 312px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -11px;
+              width: 310px;
+              margin-bottom: -150px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+        } 
+
+
+        @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width:  100%) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .carreer li{
+            list-style-type: disc !important;
+            color: #333333 !important;
+        }
+
+        .carreer-2 li{
+            list-style-type: disc !important;
+            color: #333333 !important;
+            margin-left: 20px;
+        }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+</head>
+<body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <img src="assets1/images/BS_MATHS_CyberSecurity.webp" alt="BS Mathematics with specialization in Cyber Security - Northern University">
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">4 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Degree Description</h1>
+        <p class="desc">
+            The BS (Hons) Mathematics Specialization in Cyber Security degree program is designed to equip students with the theoretical and practical skills required to protect information systems and networks from cyber threats.
+        </p>
+        
+        <br/>
+        <div class="accordion" id="accordionMath">
+            <!-- Question 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseOne">
+                        What is the main focus of this degree?
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        The program focuses on equipping students with theoretical and practical skills to protect information systems and networks from cyber threats.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseTwo">
+                        Which subjects are covered in this program?
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        It offers a combination of Mathematics, Computer Science, and Cyber Security courses.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseThree">
+                        Who should apply for this degree?
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        This program is ideal for students who have a keen interest in Cyber Security and want to pursue a professional career in this field.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFour">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseFour">
+                        What skills will I gain?
+                    </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Students will gain a deeper understanding of security protocols and the mathematical foundations needed for data protection.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFive">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseFive">
+                        What are the career options after graduation?
+                    </button>
+                </h2>
+                <div id="collapseFive" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Graduates can work as Cyber Security Analysts, Consultants, and Managers in various industries.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+            <div class="container my-5">
+                <div id="hod-message" class="content" class="content mt-3 bottom">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">HoD Message</h2><br />
+                    <p class="desc">Welcome to the Department of Mathematics at Northern University</p>
+                    <div>
+                        <p class="desc">Where innovation meets inspiration, the Department of Mathematics at Northern University is committed to excellence in education, groundbreaking research, and fostering intellectual curiosity. Whether you're just beginning your mathematical journey or pursuing advanced studies, our programs are designed to challenge, inspire, and prepare you for success in a rapidly evolving world.
+                        </p>
+
+                        <p class="desc"><strong class="blue">Why Choose Mathematics at Northern University?</strong></p>
+
+                        <ul class="carreer">
+                            <li><p class="desc">Our programs combine rigorous theoretical foundations with practical, real-world applications. With a blend of cutting-edge courses and hands-on learning, we equip students with the analytical and problem-solving skills needed in diverse industries.</p></li>
+
+                            <li><p class="desc">Our faculty are internationally recognized for their contributions to mathematics, engaging in pioneering research across fields like pure and applied mathematics, statistics, and computational mathematics.
+                            </p></li>
+
+                            <li><p class="desc">Provide plate-form through signing MOUs with leading degree awarding institutes of HEC recognized institutions.</p></li>
+
+                            <li><p class="desc">Our students and research scholars contributed in numerous international exchange programs, prestigious internships, and global conferences.</p></li>
+                        </ul>
+
+                        <p class="desc"><strong class="blue">Research Areas of Excellence</strong></p>
+                        <p class="desc">Our department is know as a hub for innovative research, bridging theories and their applications. Key areas of expertise include:</p>
+
+                        <ul class="carreer">
+                            <li><p class="desc">Algebra, Number Theory, and Topology</p></li>
+                            <li><p class="desc">Geometry and Mathematical Modeling</p></li>
+                            <li><p class="desc">Computational Mathematics and Data Science</p></li>
+                            <li><p class="desc">Applied Mathematics in Engineering and Machine Learning</p></li>
+                            <li><p class="desc">Machine Learning and Cyber Security </p></li>
+                            <li><p class="desc">Fluid Mechanics</p></li>
+                            <li><p class="desc">Thermodynamics</p></li>
+                        </ul>
+
+
+
+                        <p class="desc"><strong class="blue">Student-Centered Opportunities</strong></p>
+                        <p class="desc">At Northern University, we go beyond the classroom to empower our students. Our vibrant community offers opportunities to, compete in national and international mathematics competitions, collaborate on impactful research projects, and Pursue internships and career paths in academia, technology, finance, and beyond.</p>
+
+
+                        <p class="desc"><strong class="blue">Join Our Dynamic Community</strong></p>
+                        <p class="desc">Discover a world of possibilities with the Department of Mathematics at Northern University! Whether you're a future student, researcher, or collaborator, we provide a platform for personal and professional growth. With a passion for innovation and excellence, we’re here to help you shape your future in mathematics.</p>
+                        <p class="desc">Explore our programs, connect with our faculty, and join a legacy of mathematical excellence. Your journey begins here.</p>
+                    </div>
+                </div>
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue" id="main-head">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Eligibility criteria icon - Admission requirements at Northern University">
+                                <div>
+                                  <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                                    <p class="desc apply-para apply-para-2">Candidates seeking admission to the BS (Hons) Mathematics Specialization in Cyber Security program must meet the following eligibility criteria:</p>
+
+                                    <div class="custom-list">
+
+                                      <p class="desc apply-para"><strong class="blue">1.	Intermediate with Mathematics:  </strong> Candidates must have successfully completed their intermediate education with Mathematics as a compulsory subject.</p>
+
+                                      <p class="desc apply-para"><strong class="blue">2.	Minimum Marks:  </strong>Candidates must have secured a minimum of 45% marks in aggregate in their intermediate examination.</p>
+
+                                      <p class="desc apply-para">For candidates with foreign qualifications, the equivalence and percentage of marks will be determined by the Inter Board Committee of Chairmen (IBCC) or the relevant authority.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission procedure icon - Step-by-step admission process at Northern University">
+                                <div>
+                                    <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue" id="apply-head">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc apply-para" id="margin-t">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue" id="apply-head">2. Campus Visit</p>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Selection process icon - Final selection criteria for university admission">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Selection</h3>
+                                  <p class="desc apply-para apply-para-2">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+         <div id="credit-hours" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Degree Requirements</h2>
+            <table class="table table-bordered main-table">
+                <thead>
+                    <tr class="table-colored-row">
+                        <th class="table-col">Areas</th>
+                        <th class="table-col">Credit Hours</th>
+                        <th class="table-col">Courses</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td class="table-col">Major</td>
+                        <td class="table-col">72</td>
+                        <td class="table-col">24</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Interdisciplinary/Allied courses</td>
+                        <td class="table-col">10</td>
+                        <td class="table-col">3</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">General education courses</td>
+                        <td class="table-col">30</td>
+                        <td class="table-col">12</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Elective Core Courses</td>
+                        <td class="table-col">16</td>
+                        <td class="table-col">4</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Capstone project</td>
+                        <td class="table-col">03</td>
+                        <td class="table-col">1</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Field Experience / Internship</td>
+                        <td class="table-col">03</td>
+                        <td class="table-col">1</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Total</td>
+                        <td class="table-col"><strong>136</strong></td>
+                        <td class="table-col"><strong>46</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+         </div>
+
+<!--        <div id="fee-structure-content" class="content mt-3 bottom">-->
+<!--    <div class="empty"></div>-->
+<!--    <h2 class="title blue" id="main-head">Fee Structure</h2>-->
+    <!-- <p class="desc" style="color: #3e4095;">MBA Program</p> -->
+
+    <!-- Responsive Table Wrapper -->
+<!--    <div class="table-responsive">-->
+<!--        <table class="table table-bordered main-table">-->
+<!--            <thead>-->
+<!--                <tr>-->
+<!--                    <th>Program</th>-->
+<!--                    <th>Semester</th>-->
+<!--                    <th>Academic Term</th>-->
+<!--                    <th>Tuition Fee</th>-->
+<!--                    <th>Admission Fee</th>-->
+<!--                    <th>Extracurricular Fee</th>-->
+<!--                    <th>Total Payable</th>-->
+<!--                </tr>-->
+<!--            </thead>-->
+<!--            <tbody>-->
+<!--                <tr>-->
+<!--                    <td  rowspan="2" class="text-center align-middle">BS Maths (Cyber Security)</td>-->
+<!--                    <td>1st Semester</td>-->
+<!--                    <td>Spring 2026</td>-->
+<!--                    <td>30,250</td>-->
+<!--                    <td>11,000</td>-->
+<!--                    <td>1000</td>-->
+<!--                    <td>42,250</td>-->
+<!--                </tr>-->
+                <!--   <tr>-->
+                    <!--<td class="text-center align-middle">BS Maths (Cyber Security)</td>-->
+                <!--    <td>2nd Semester</td>-->
+                <!--    <td>Fall 2025</td>-->
+                <!--    <td>30,250</td>-->
+                <!--    <td>-</td>-->
+                <!--    <td>1000</td>-->
+                <!--    <td>31,250</td>-->
+                <!--</tr>-->
+<!--            </tbody>-->
+<!--        </table>-->
+<!--        <p class="desc"><strong>Note:</strong> -->
+<!--            <ul style="margin-bottom: 0;">-->
+               
+<!--                <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>-->
+              
+<!--            </ul>-->
+<!--        </p>-->
+<!--    </div>-->
+<!--</div>-->
+
+
+
+<div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <!-- <p class="desc" style="color: #3e4095;">MBA Program</p> -->
+
+    <!-- Responsive Table Wrapper -->
+    <div class="table-responsive">
+        <table class="table table-bordered main-table">
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Semester</th>
+                    <th>Academic Term</th>
+                    <th>Tuition Fee</th>
+                    <th>Admission Fee</th>
+                    <th>Extracurricular Fee</th>
+                    <th>Total Payable</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td  rowspan="2" class="text-center align-middle">BS Maths (Cyber Security)</td>
+                    <td>1st Semester</td>
+                    <td>Fall 2026</td>
+                    <td>20,000</td>
+                    <td>11,000</td>
+                    <td>1000</td>
+                    <td>32,000</td>
+                </tr>
+                <!--   <tr>-->
+                    <!--<td class="text-center align-middle">BS Maths (Cyber Security)</td>-->
+                <!--    <td>2nd Semester</td>-->
+                <!--    <td>Fall 2025</td>-->
+                <!--    <td>30,250</td>-->
+                <!--    <td>-</td>-->
+                <!--    <td>1000</td>-->
+                <!--    <td>31,250</td>-->
+                <!--</tr>-->
+            </tbody>
+        </table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+               
+                <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>
+              
+            </ul>
+        </p>
+    </div>
+</div>
+
+
+         <div id="PLOs" class="content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Learning Outcomes</h2><br />
+            <div>
+                <p class="desc">Graduates of the BS (Hons) Mathematics Specialization in Cyber Security program will be able to:</p>
+                <ul class="carreer">
+                    <li><p class="desc">Demonstrate a strong understanding of advanced mathematical concepts and their applications in cyber security.</p></li>
+
+                    <li><p class="desc">Apply mathematical models, cryptography techniques, and optimization theories to solve complex cyber security challenges.</p></li>
+
+                    <li><p class="desc">Analyses and designs secure systems by integrating knowledge from mathematics, programming, and cyber security fundamentals.</p></li>
+
+                    <li><p class="desc">Develop practical solutions to identify, assess, and mitigate cyber threats through hands-on experience in cyber-attack modelling and forensic analysis.</p></li>
+
+                    <li> <p class="desc">Engage in interdisciplinary problem-solving using mathematics, computer science, and engineering principles.</p></li>
+
+                    <li><p class="desc">Exhibit professional ethics and communication skills suitable for roles in academia, industry, and research settings.</p></li>
+                </ul>                       
+            </div>
+         </div>
+
+         <div id="4-year-timetable" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">4 Year Plan</h2><br/>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 1</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 1  (15/136) </td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>1</td>
+                    <td>SMT-101</td>
+                    <td></td>
+                    <td>Calculus and Analytical Geometry </td>
+                    <td>Core</td>
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>ECS-101</td>
+                    <td></td>
+                    <td>Application of Information & Communication Technologies</td>
+                    <td>GER</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>HEN-111</td>
+                    <td></td>
+                    <td>Functional English</td>
+                    <td>GER</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>ECS-111</td>
+                    <td></td>
+                    <td>Quantitative Reasoning – 1 (Discrete Structures)</td>
+                    <td>GER</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>ECS-112</td>
+                    <td></td>
+                    <td>Quantitative Reasoning – 2 (Exploring Quantitative Skills)</td>
+                    <td>GER</td>    
+                    <td>3 (3-0) </td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>15(14-3)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 1</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 2  (31/136)</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>2</td>
+                    <td>SMT-102</td>
+                    <td></td>
+                    <td>Linear Algebra</td>
+                    <td>Core</td>
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>SMT-103</td>
+                    <td></td>
+                    <td>Mathematical Methods</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>SMT-112</td>
+                    <td>SMT-111</td>
+                    <td>Multivariable Calculus</td>
+                    <td>Core</td>    
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>SMT-115</td>
+                    <td></td>
+                    <td>Complex Analysis</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>ECS-122</td>
+                    <td>ECS-121</td>
+                    <td>Object-Oriented Programming</td>
+                    <td>IND</td>    
+                    <td>4(3-3)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>16(15-3)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 2</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 3  (48/136)</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>3</td>
+                    <td>SMT-203</td>
+                    <td></td>
+                    <td>Differential Equation</td>
+                    <td>Core</td>
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>SMT-209</td>
+                    <td></td>
+                    <td>Real Analysis</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>HEN-212</td>
+                    <td>HEN-111</td>
+                    <td>Expository Writing </td>
+                    <td>GER </td>    
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>ECS-254</td>
+                    <td></td>
+                    <td>Natural Sciences (Applied Physics)</td>
+                    <td>GER</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>SMT-211</td>
+                    <td></td>
+                    <td>Numerical Data Visualization</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>HPS-112</td>
+                    <td></td>
+                    <td>Pakistan Studies</td>
+                    <td>GER</td>    
+                    <td>2 (2-0)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>17(16-3)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 2</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 4 (64/136)</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>4</td>
+                    <td>SMT-202</td>
+                    <td></td>
+                    <td>Computational Methods</td>
+                    <td>Core</td>
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>SMT-205</td>
+                    <td></td>
+                    <td>Differential Geometry</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>SMT-207</td>
+                    <td></td>
+                    <td>Number Theory</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>SMT-208</td>
+                    <td></td>
+                    <td>Partial Differential Equations</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>HGE-211</td>
+                    <td></td>
+                    <td>Islamic Studies</td>
+                    <td>GER</td>    
+                    <td>2 (2-0) </td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>AMG-302</td>
+                    <td></td>
+                    <td>Social Sciences (Example: Introduction to Management)</td>
+                    <td>GER</td>    
+                    <td>2 (2-0) </td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>16(15-6)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 3</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 5  (82/136)</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>5</td>
+                    <td>SMT-301</td>
+                    <td></td>
+                    <td>Graph Theory</td>
+                    <td>Core</td>
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>SMT-303</td>
+                    <td></td>
+                    <td>Introduction to Group Theory</td>
+                    <td>Core </td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>SMT-315</td>
+                    <td></td>
+                    <td>Mathematical Models in Data Science/Machine Learning</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>SMT-305</td>
+                    <td></td>
+                    <td>Numerical Analysis</td>
+                    <td>Core</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>SMT-310</td>
+                    <td></td>
+                    <td>Probability and Statistics</td>
+                    <td>Core</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                
+                <tr>
+                    <td>5</td>
+                    <td>SMT-308</td>
+                    <td></td>
+                    <td>Rings and Fields</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>18(16-6)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 3</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 6  (100/136)</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>6</td>
+                    <td>SMT-302</td>
+                    <td></td>
+                    <td>Introduction to Fluid Mechanics</td>
+                    <td>Core</td>
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>SMT-306</td>
+                    <td></td>
+                    <td>Optimization Theory</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>SMT-312</td>
+                    <td></td>
+                    <td>Cryptography</td>
+                    <td>Core </td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>SMT-317</td>
+                    <td></td>
+                    <td>Topological Space</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>ECS-xxx</td>
+                    <td></td>
+                    <td>Introduction to Programming</td>
+                    <td>IND</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>SMT-311</td>
+                    <td></td>
+                    <td>Vector Calculus</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>18(17-3)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 4</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 7  (119/136)</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>7</td>
+                    <td>SMT-318</td>
+                    <td></td>
+                    <td>Mathematical for Crypt Analysis </td>
+                    <td>Core</td>
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>ECS-xxx</td>
+                    <td></td>
+                    <td>Cyber Security Fundamentals and Programming</td>
+                    <td>IND</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>HGE-423</td>
+                    <td></td>
+                    <td>Entrepreneurship</td>
+                    <td>GRE</td>    
+                    <td>2(2-0)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>SCS-345</td>
+                    <td></td>
+                    <td>Machine Learning for Cyber Security</td>
+                    <td>ELE</td>    
+                    <td>4(3-3)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>SCS-346</td>
+                    <td></td>
+                    <td>Secure Software Design and Development</td>
+                    <td>ELE</td>    
+                    <td>4(3-3)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>HED-401</td>
+                    <td></td>
+                    <td>Pedagogical skill in Mathematics</td>
+                    <td>FE</td>    
+                    <td>3(0-9)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>19(12-21)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 4</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 8  (136/136)</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>8</td>
+                    <td>HGE-421</td>
+                    <td></td>
+                    <td>Ideology and Constitution of Pakistan</td>
+                    <td>GRE</td>
+                    <td>2(2-0)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>HGE-431</td>
+                    <td></td>
+                    <td>Arts & Humanities (Professional Practices)</td>
+                    <td>GRE</td>    
+                    <td>2(2-0)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>HGE-422</td>
+                    <td></td>
+                    <td>Civics and Community Engagement</td>
+                    <td>GRE </td>    
+                    <td>2(2-0)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>SCS-347</td>
+                    <td></td>
+                    <td>Cyber Attacks Modelling and Analysis</td>
+                    <td>ELE</td>    
+                    <td>4(3-3)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>SCS-348</td>
+                    <td></td>
+                    <td>Web Security and Forensic</td>
+                    <td>ELE</td>    
+                    <td>4(3-3)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>SMT-500</td>
+                    <td></td>
+                    <td>Project in Cyber Security</td>
+                    <td>CP</td>    
+                    <td>3(0-9)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>17(12-15)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+       
+        <div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Advisors and Career</h2><br/>
+            <div class="mb-5">
+              <p class="mb-4">The program offers dedicated academic advisors who assist students in course selection, academic planning, and career guidance. Advisors also support students in choosing specializations, internships, and capstone projects.</p>
+
+              <p class="mb-3"><strong class="blue">Career Opportunities for Graduates</strong></p>
+
+                <p class="desc mt-4"><span class="blue"><b>Cyber Security Analyst :</b></span></p>
+                <p class="desc"> Safeguard organizational systems by identifying vulnerabilities and responding to threats.</p>
+
+                <p class="desc mt-4"><span class="blue"><b>Cryptography Specialist :</b></span></p>
+                <p class="desc">Design and implement secure communication protocols.</p>
+
+                <p class="desc mt-4"><span class="blue"><b>Secure Software Developer :</b></span></p> 
+                <p class="desc">Create software that resists cyber attacks while ensuring data integrity.</p>
+
+                <p class="desc mt-4"><span class="blue"><b>Cyber Security Consultant :</b></span></p> 
+                <p class="desc">Provide expert advice on protecting information systems.</p>
+                
+                <p class="desc mt-4"><span class="blue"><b>Data Security Manager :</b></span></p> 
+                <p class="desc">Oversee the security of sensitive organizational data.</p>
+
+                <p class="desc mt-4"><span class="blue"><b>Researcher :</b></span></p> 
+                <p class="desc">Contribute to the advancement of mathematical approaches in cyber security.</p>
+            </div>
+        </div>
+
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h2 class="title blue" id="main-head">Facilities</h2>
+            <p class="mt-5 desc">To enhance the learning experience, Northern University offers:</p>
+        
+            
+            <p class="mt-4 desc"><strong class="blue">Modern Computer Labs : </strong></p>
+            <p class="desc">Equipped with advanced tools and software for programming, data analysis, and cyber security simulations.</p>
+        
+            <p class="mt-4 desc"><strong class="blue">Cyber Security Research Hub : </strong></p>
+            <p class="desc">A dedicated space for students to work on projects, practice ethical hacking, and simulate real-world cyber security scenarios.</p>
+
+            <p class="mt-4 desc"><strong class="blue">Mathematics and Programming Resources : </strong></p>
+            <p class="desc">Comprehensive libraries and online databases supporting the mathematical and computational needs of the program.</p>
+        
+            <p class="mt-4 desc"><strong class="blue">Collaborative Spaces : </strong></p>
+            <p class="desc">Group study rooms and discussion areas for teamwork and brainstorming sessions.</p>
+
+            <p class="mt-4 desc"><strong class="blue">Experienced Faculty : </strong></p>
+            <p class="desc">Experts in mathematics, programming, and cyber security guide students through theoretical and practical challenges.</p>
+        </div>
+
+        <div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">FYP & Research</h2><br>
+
+            <p class="desc">
+                The capstone project (Final Year Project) is a cornerstone of the program, undertaken in the final semester.
+            </p><br>
+
+            <p><strong>1.	Project in Cyber Security (Final Semester):</strong></p>
+
+            <ul class="carreer-2">
+                <li><p class="desc">Focuses on problem identification, research methodology, and solution implementation.</p></li>
+                <li> <p class="desc">Students design, develop, and present a functional cyber security solution.</p></li>
+                <li><p class="desc">Demonstrates technical skills, and innovation through a detailed project report and defense.</p></li>
+                <li><p class="desc">Credit Hours: 3 (0-9).</p></li>
+            </ul>
+            <br>
+
+
+           
+
+            <p><strong>Research Opportunities:</strong></p>
+            <p class="desc">Students are encouraged to collaborate with faculty on cutting-edge research topics such as:</p>
+
+            <ul class="carreer-2">
+                <li><p class="desc">Cryptanalysis and secure communication protocols.</p></li>
+                <li> <p class="desc">Machine learning applications in threat detection.</p></li>
+                <li><p class="desc">Mathematical modelling of cyber-attack scenarios.</p></li>
+                <li><p class="desc">Optimization techniques for resource allocation in security systems.</p></li>
+            </ul>
+        </div>
+</div>
+</div>
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#3e4095',
+                'color': 'white'
+            });
+    
+            // Delay before smooth scroll to the degree-desc content on page load
+            // setTimeout(function() {
+            //     $('html, body').animate({
+            //         scrollTop: $("#degree-desc").offset().top
+            //     }, {
+            //         duration: 300, // Adjusted duration
+            //         easing: 'swing'
+            //     });
+            // }, 500); // 500 milliseconds delay
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                     'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#3e4095',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+       let currentOpenItem = null;
+            document.querySelectorAll('#accordionMath .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Reset all accordion buttons and panels
+                    document.querySelectorAll('#accordionMath .accordion-button').forEach(btn => {
+                        btn.classList.add('collapsed');
+                        btn.setAttribute('aria-expanded', 'false');
+                    });
+                    document.querySelectorAll('#accordionMath .accordion-collapse').forEach(item => {
+                        item.classList.remove('show');
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        });
+    </script>
+</html>

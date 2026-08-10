@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+
+
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            text-align: center;
+        } */
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2,
+        h3 {
+            text-align: center;
+            /* color: #333; */
+        }
+
+        h4 {
+            margin-top: 20px;
+            color: #555;
+        }
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        @media (min-width: 768px) and (max-width: 991px){
+
+            #eng-container {
+                line-height: 1.6;
+                max-width: 700px;
+                margin: 0 auto;
+                padding: 30px;
+                background-color: white;
+            }
+            
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            .content {
+              margin-bottom: -150px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+
+            #main-head {
+                font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 14px !important;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-bottom: -150px;
+              /* margin-left: -46px;
+              width: 308px; */
+            }
+        }
+
+        @media (max-width: 480px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            #admin-sub-head {
+              font-size: 20px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+            }
+
+            .apply-para {
+              margin-left: -70px;
+            }
+
+            .apply-para-2 {
+              margin-top: 45px;
+            }
+
+            #admision-form {
+                margin-left: -70px;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            #text-center{
+                text-align: center;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 362px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 360px;
+              margin-bottom: -150px;
+            }
+
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .fixed-navbar {
+              border-bottom: 2px solid #3e4095;
+              position: fixed;
+              top: 0;
+              left: 0;
+              background-color: white;
+              padding: 10px 20px;
+              z-index: 1000;
+              margin-top: -30px;
+              margin-left: -30px;
+              width: 115% !important;
+            }
+        }   
+        
+        
+        @media (max-width: 400px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 335px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 330px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 380px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 17px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 327px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 318px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 360px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 16px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 312px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -11px;
+              width: 310px;
+              margin-bottom: -150px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+        } 
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+        }
+
+        
+
+    @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+.main-table td[rowspan] {
+    vertical-align: middle !important;
+    text-align: center;
+    background-color: #f8fafc; /* Optional: light highlight for the program name */
+}
+    </style>
+
+</head>
+<body>
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <body class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <img src="assets1/images/BBA.webp" alt="">
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">4 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+     <div class="col-lg-12 mt-3 bottom">
+    
+    <!-- Degree Description Section -->
+    <div id="degree-desc" class="content content-1">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Degree Description</h1>
+        <p class="desc">
+            Development of business graduates with enhancement of knowledge and skills to prove their worth against business challenges in an ethical way. Further to initiate research that enhances teaching and benefits to society.
+        </p>
+        <br/>
+
+        <p class="text-start fs-4 blue fw-bold">Objectives:</p>
+
+        <div>
+            <p class="desc">1. To be employed in industry (specifically in Business Organizations), government, or entrepreneurial endeavors to demonstrate professional advancement through significant technical achievements and expanded leadership and administrative responsibility.</p>
+
+            <p class="desc">2. To demonstrate the ability to work effectively as a team member and/or leader in an ever-changing professional environment.</p>
+
+            <p class="desc">3. To progress through advanced degree or certificate programs in business.</p>
+
+            <p class="desc">4. To develop a sound and a dynamic teaching system based on the experience and vision gathered from world reviews, research literature, innovations, proceedings, symposia etc. for the award of degrees.</p>
+
+            <p class="desc">5. To design and constantly update the curricula involving core subjects, elective subjects, specialized areas and study tours.</p>
+
+            <p class="desc">6. To focus on pragmatic research projects while keeping into accounts the market trends.</p>
+        </div>
+        <br/>
+
+        <!-- FAQs Section Starts Here -->
+        <div class="accordion" id="accordionBBA">
+            
+            <!-- Question 1 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingOneBG">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseOneBG" aria-expanded="false" aria-controls="collapseOneBG">
+                        How does the program prepare students for industry challenges?
+                    </button>
+                </div>
+                <div id="collapseOneBG" class="accordion-collapse collapse" aria-labelledby="headingOneBG"
+                    >
+                    <div class="accordion-body">    
+                        <p class="desc">The program focuses on enhancing the knowledge and skills of graduates to tackle business challenges in an ethical manner. It prepares students for employment in business organizations, government, and entrepreneurial ventures through technical and leadership training.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingTwoBG">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseTwoBG" aria-expanded="false" aria-controls="collapseTwoBG">
+                        What role does research play in this degree?
+                    </button>
+                </div>
+                <div id="collapseTwoBG" class="accordion-collapse collapse" aria-labelledby="headingTwoBG"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">Research is a core component aimed at enhancing teaching quality and benefiting society. We focus on pragmatic research projects that stay aligned with current market trends and global innovations.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingThreeBG">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseThreeBG" aria-expanded="false" aria-controls="collapseThreeBG">
+                        How often is the curriculum updated?
+                    </button>
+                </div>
+                <div id="collapseThreeBG" class="accordion-collapse collapse" aria-labelledby="headingThreeBG"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">The curriculum is constantly updated to include new core subjects, electives, and specialized areas. These updates are based on world reviews, research literature, and study tours to keep the teaching system dynamic.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingFourBG">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseFourBG" aria-expanded="false" aria-controls="collapseFourBG">
+                        Does the program foster teamwork and leadership?
+                    </button>
+                </div>
+                <div id="collapseFourBG" class="accordion-collapse collapse" aria-labelledby="headingFourBG"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">Yes, one of the primary objectives is to enable students to work effectively as both team members and leaders, ensuring they can thrive in ever-changing professional environments.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingFiveBG">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseFiveBG" aria-expanded="false" aria-controls="collapseFiveBG">
+                        Can graduates pursue advanced studies after this program?
+                    </button>
+                </div>
+                <div id="collapseFiveBG" class="accordion-collapse collapse" aria-labelledby="headingFiveBG"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">Absolutely. The program is designed to provide a strong foundation that allows graduates to progress into advanced degree or professional certificate programs in the field of business.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+            <div class="container my-5">
+                <div id="hod-message" class="content mt-3 bottom">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">HoD Message</h2><br />
+
+                    <p class="desc">Welcome to the Department of Business Administration at Northern University.</p>
+                    <div>
+                        <p class="desc">The business world is evolving at an unprecedented pace, and it is imperative to equip future leaders with the knowledge, skills, and ethical foundation required to navigate and excel in this dynamic environment. At the Department of Business Administration, we are committed to fostering academic excellence, innovation, and a culture of critical thinking.
+                        </p>
+                        <p class="desc">Our programs are designed to bridge the gap between theory and practice, providing students with a comprehensive understanding of core business principles while preparing them to address real-world challenges. With a highly qualified faculty, a focus on research and practical learning, and strong industry linkages, we ensure our graduates are well-prepared to contribute meaningfully to the corporate sector, entrepreneurship, and beyond.
+                        </p>
+                        <p class="desc">As the Head of the Department, I am dedicated to creating an environment that inspires academic growth, nurtures talent, and promotes lifelong learning. Whether through our academic offerings, industry collaborations, or research initiatives, we strive to empower our students to become effective leaders and change-makers in their respective fields.
+                        </p>
+                        <p class="desc">Thank you for visiting our department's page. I encourage you to explore our programs and initiatives and look forward to welcoming you to our community of learners and leaders.</p>
+                    </div>
+                </div>
+
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue admission-head" id="main-head">Admission Requirements</h2>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                                    <p class="desc apply-para apply-para-2">Candidates with Intermediator equivalent qualifications and having second division (Minimum 45% marks) or higher are eligible to apply.</p>
+                                </div>
+                            </div>
+                           <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue" id="apply-head">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc apply-para" id="margin-top1">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                    </div>
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue" id="apply-head">2. Campus Visit</p>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Selection</h3>
+                                  <p class="desc apply-para apply-para-2">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+     <div id="credit-hours" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue fee" id="main-head">Degree Requirements (Credit Hours)</h2>
+       <div class="table-responsive">
+<table class="table table-bordered main-table">
+    <thead>
+        <tr class="table-colored-row">
+            <th class="table-col">Area</th>
+            <th class="table-col">Courses</th>
+            <th class="table-col">Credit Hours</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="table-row">
+            <td class="table-col">Compulsory Courses</td>
+            <td class="table-col">09</td>
+            <td class="table-col">25</td>
+        </tr>
+        <tr class="table-row">
+            <td class="table-col">
+                <strong>Core Courses</strong>
+                <div style="margin-left: 20px; margin-top: 2px;">
+                    <div>Foundation Courses</div>
+                    <div style="margin-left: 20px;">&nbsp;</div>
+                    <div>Intermediate Courses</div>
+                </div>
+            </td>
+            <td class="table-col">
+                16
+                <div style="margin-left: 0px; margin-top: 5px;">
+                    <div>12</div>
+                    <div style="margin-left: 0px;">&nbsp;</div>
+                    <div>4</div>
+                </div>
+            </td>
+            <td class="table-col">
+                48
+                <div style="margin-left: 0px; margin-top: 5px;">
+                    <div>36</div>
+                    <div style="margin-left: 0px;">&nbsp;</div>
+                    <div>12</div>
+                </div>
+            </td>
+        </tr>
+        
+        <tr class="table-row">
+            <td class="table-col"><strong>Elective/Specialization Courses</strong></td>
+            <td class="table-col">09</td>
+            <td class="table-col">27</td>
+        </tr>
+        <tr class="table-row">
+            <td class="table-col"><strong>General Courses</strong></td>
+            <td class="table-col">09</td>
+            <td class="table-col">27</td>
+        </tr>
+        <tr class="table-row">
+            <td class="table-col"><strong>Research Project</strong></td>
+            <td class="table-col">-</td>
+            <td class="table-col">03</td>
+        </tr>
+       <tr class="table-row">
+            <td class="table-col" colspan="3">
+                <strong>Bachelor of Business Administration – BBA – 130 Credit Hours (44 Courses)</strong><br>
+            </td>
+        </tr>          
+    </tbody>
+</table>
+<!-- 
+<div class="mt-2">
+    <strong style="hyphens: manual; -webkit-hyphens: manual; 
+    overflow-wrap: break-word; word-break: break-word;">
+        BBA – Bachelor of Business Adminis&shy;tration
+    </strong>
+</div>                                                                                                                                                                                                                                     -->
+</div>
+</div>
+
+
+         <div id="PLOs" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Learning Outcomes</h2><br />
+
+            <p class="desc">At the successful completion of BBA Degree Program, the graduate students will be expected to:</p>
+                    <div>
+                        <p class="desc">•	Demonstrate effective written and oral communication skills to enable them to communicate with range of audiences.</p>
+                        <p class="desc">•	Understand concepts important to global business and appreciate cultural diversity and to be able to apply the entrepreneurial skills in the launching of new venture.</p>
+                        <p class="desc">•	Understand basic concepts of functional business areas and critically analyze and evaluate business situations and recommend feasible options to solve business problems by applying appropriate theories of HR, finance, and marketing.</p>
+                        <p class="desc">•	Be able to achieve the broad-spectrum of knowledge regarding business and management sectors and to understand the concepts important to the research with practical orientation and vision in different fields of business sector.</p>
+                    </div>
+         </div>
+
+<div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <p class="desc" style="color: #3e4095;"></p>
+    <div class="table-responsive">
+<table class="table table-bordered main-table">
+    <thead>
+        <tr>
+            <th>Program</th>
+            <th>Semester</th>
+            <th>Academic Term</th>
+            <th>Tuition Fee</th>
+            <th>Admission Fee</th>
+            <th>Extracurricular Fees</th>
+            <th>Total Payable</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="4">BBA</td> 
+            <td>1st Semester</td>
+            <td>Fall 2026</td>
+            <td>40,000</td>
+            <td>11,000</td>
+            <td>1000</td>
+            <td>52,000</td>
+        </tr>
+        <tr>
+            <!--<td rowspan="2">BBA</td> -->
+            <td>5th Semester  </td>
+            <td>Fall 2026</td>
+            <td>40,000</td>
+            <td>11,000</td>
+            <td>1000</td>
+            <td>52,000</td>
+        </tr>
+         <tr>
+            <!--<td rowspan="2">BBA</td> -->
+            <td>6th Semester </td>
+            <td>Spring 2026</td>
+            <td>40,000</td>
+            <td>-</td>
+            <td>1000</td>
+            <td>41,000</td>
+        </tr>
+         
+    </tbody>
+</table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+                <!-- <li>Includes one-time admission fee</li> -->
+                <li>A fee increment of 10–15% may be applied at the beginning of next academic year</li>
+                <!-- <li>Other charges include extracurricular activities fee</li> -->
+            </ul>
+        </p>
+    </div>
+
+    <!-- Responsive Table Wrapper -->
+    
+</div>
+         <div id="4-year-timetable" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue fee" id="main-head">4 Year Plan</h2><br/>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 1</td> 
+                        </tr>
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 1</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>AMG 301</td>
+                            <td>Principles of Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AEC302</td>
+                            <td>Principles of Micro Economics</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>HEN300</td>
+                            <td>English Comprehension</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>HIS301</td>
+                            <td>Islamic Studies</td>
+                            <td>2 (2-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>HPS301</td>
+                            <td>Pakistan Studies</td>
+                            <td>2 (2-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>13</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 2</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>AMG 302</td>
+                            <td>Financial Accounting</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AMG304</td>
+                            <td>Principles of Marketing</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG303</td>
+                            <td>Business Mathematics & Statistics</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>ECS300</td>
+                            <td>Introduction to Computer</td>
+                            <td>3 (2-3)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AEC313</td>
+                            <td>Principles of Macro Economics</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>15</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 2</td> 
+                        </tr>
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 3</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>HEN310</td>
+                            <td>Technical  & Business Writing</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>HEN400</td>
+                            <td>Communication Skills</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG 401</td>
+                            <td>Pakistan Economy</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG402</td>
+                            <td>IHuman Resource Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG403</td>
+                            <td>Business Finance</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>AMG404</td>
+                            <td>Cost Accounting</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>18</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 4</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>AMG405</td>
+                            <td>Auditing</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AMG406</td>
+                            <td>Total Quality Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG407</td>
+                            <td>Business Ethics and Labor Law</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG408</td>
+                            <td>Marketing Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG409</td>
+                            <td>Organizational Behavior</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>ECS403</td>
+                            <td>Introduction to Database System</td>
+                            <td>3 (2-3)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>18</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 3</td> 
+                        </tr>
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 5</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>AMG501</td>
+                            <td>International Business Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AMG502</td>
+                            <td>Psychology</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG503</td>
+                            <td>Consumer Behavior</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG504</td>
+                            <td>Law of Taxation</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG505</td>
+                            <td>Financial Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>AMG506</td>
+                            <td>Personality  and Professional Development</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>18</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 6</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>AMG507</td>
+                            <td>Production and Operation Management </td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AMG508</td>
+                            <td>Project Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG509</td>
+                            <td>Money and Banking</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG510</td>
+                            <td>History</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG511</td>
+                            <td>Environmental Science</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>AMG512</td>
+                            <td>Foreign Language</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>18</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 4</td> 
+                        </tr>
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 7</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>AMG601</td>
+                            <td>Logic</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AMG602</td>
+                            <td>Sociology</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG603</td>
+                            <td>Business Research Methodology</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG604</td>
+                            <td>Fundamentals of Econometrics</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG</td>
+                            <td>Elective/Specialization I</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>AMG</td>
+                            <td>Elective/ Specialization II</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>18</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 8</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>AMG605</td>
+                            <td>Entrepreneurship</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AMG</td>
+                            <td>Elective/ Specialization III</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG</td>
+                            <td>Elective/ Specialization IV</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG698</td>
+                            <td>Research Project</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>12</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+       
+        <div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Guidance and Professional Development for BBA Students</h2><br/>
+
+            <p class="desc">At Northern University, we recognize that choosing a career path and making critical academic and professional decisions can be challenging for students. Our Advisors and Careers support program for BBA students is designed to provide students with the guidance, resources, and mentorship necessary to navigate their academic journey and future career.</p>
+
+            <p class="desc">Our experienced advisors are professionals and academic mentors dedicated to supporting students' individual aspirations. From the first year of study, students are encouraged to meet with their assigned advisors to discuss academic plans, career goals, and professional development opportunities. These personalised sessions help students explore various career options within the business field, set achievable goals, and build skills aligned with their ambitions.</p>
+
+            <div class="mb-5">
+              <p class="desc">Key services offered by the Advisors and Careers program include:</p>
+              <div>
+                <div>
+                  <p class="desc"><strong>Academic Counselling:</strong> Students receive guidance on course selection, specialisation options, and elective recommendations that align with their career goals.</p>
+                </div>
+                <div>
+                  <p class="desc"><strong>Career Coaching:</strong> Our advisors assist with resume building, interview preparation, and professional networking skills.</p>
+                </div>
+                 <div>
+                  <p class="desc"><strong>Industry Exposure:</strong> Through organised networking events, guest lectures, and industry workshops, students connect with professionals and explore real-world business practices.</p>
+                </div>
+                <div>
+                  <p class="desc"><strong>Internship Placement Assistance:</strong> Advisors support students in finding relevant internships that provide practical experience and improve employability.</p>
+                </div>
+            </div>   
+            </div>
+
+            <p class="desc">This comprehensive advising approach empowers our BBA students to make informed choices that benefit their academic pursuits and professional journeys. By the end of the program, students are well-prepared for diverse career paths, including roles in marketing, finance, management, entrepreneurship, and beyond.</p>
+        </div>
+
+
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h2 class="title blue" id="main-head">Facilities</h2>
+                <div class="list-unstyled">
+                  <p class="mt-2">• Research Labs</p>
+                  <p class="mt-2">• Library Resources</p>
+                  <p class="mt-2">• Computing Facilities</p>
+                  <p class="mt-2">• Expert Advisors Guidance</p>
+                  <p class="mt-2">• Publication Assistance</p>
+                  <p class="mt-2">• Administrative Supports</p>
+                  <p class="mt-2">• Access to equipment</p>
+                  <p class="mt-2">• Technical Support</p>
+                </div>
+        </div>
+
+        <div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Projects and Research Initiatives in the BBA Program</h2>
+            <p class="desc">Northern University’s Bachelor of Business Administration (BBA) program places a strong emphasis on practical experience and academic research. The Final Year Project (FYP) and Research component is a unique experience that allows students to apply their theoretical knowledge to real-world business challenges and develop analytical skills critical for their careers.</p><br>
+
+            <h3 class="blue text-start" id="text-center">Final Year Project (FYP)</h3>
+            <p  class="desc">The Final Year Project is a mandatory requirement for BBA students in their final year of study. It provides an opportunity to engage in a hands-on project that reflects the complexities of the modern business environment. Working individually or in groups, students choose a specific business problem or research question, conduct in-depth analysis, and propose innovative solutions or insights.</p>
+
+            <p class="desc">Key objectives of the FYP include:</p>
+
+            <div class="span">
+                <div>
+                    <p class="desc"><strong>Problem-Solving Skills: </strong>Students learn to approach business issues analytically, identifying root causes and evaluating potential solutions.</p>
+                </div>
+                <div>
+                    <p class="desc"><strong>Research Proficiency: </strong>The FYP enhances students' ability to conduct thorough research, analyse data, and draw conclusions based on empirical evidence.</p>
+                </div>
+                <div>
+                    <p class="desc"><strong>Professional Presentation: </strong>Students prepare a final report and present their findings to faculty and peers, simulating real-world business presentations and enhancing their communication skills.</p>
+                </div>
+            </div>
+
+            <h3 class="blue text-start" id="text-center">Research Opportunities</h3>
+            <p  class="desc">In addition to the FYP, Northern University encourages BBA students to engage in research that explores emerging business trends, market dynamics, and innovative management practices. Research-oriented students can work with faculty members on special projects, contribute to business research publications, or participate in university-organised research conferences.</p><br>
+
+            <p class="desc">Our program's research component aims to:</p>
+
+            <div>
+                <div>               
+                    <p class="desc">• Promote critical thinking and a deeper understanding of complex business concepts.</p>
+                </div>
+                <div>
+                    <p class="desc">• Equip students with skills needed for data analysis, academic writing, and formal research presentation.</p>
+                </div>
+                <div>
+                    <p class="desc">• Encourage the exploration of specialised topics such as digital marketing, financial analysis, human resources, and strategic management.</p>
+                </div>
+            </div>
+        </div>
+</div>
+</div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': 'transparent',
+                 'color': '#3e4095'
+            });
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                    'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': 'transparent',
+                     'color': '#3e4095'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+            
+            
+           let currentOpenItem = null;
+            document.querySelectorAll('#accordionBBA .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Close all other items and reset their buttons
+                    document.querySelectorAll('#accordionBBA .accordion-collapse').forEach(item => {
+                        if (item.id !== targetId && item.classList.contains('show')) {
+                            item.classList.remove('show');
+                            const otherButton = document.querySelector(`#accordionBBA .accordion-button[data-bs-target="#${item.id}"]`);
+                            if (otherButton) {
+                                otherButton.classList.add('collapsed');
+                                otherButton.setAttribute('aria-expanded', 'false');
+                            }
+                        }
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        });
+    </script>
+    
+    </body>
+</html>

@@ -1,0 +1,1414 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Programs - MPhil English</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css" />
+    <link rel="stylesheet" href="assets1/css/academic_program.css" />
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/animate.min.css" />
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="assets/css/nice-select.min.css" />
+    <link rel="stylesheet" href="assets/css/magnific.min.css" />
+    <link rel="stylesheet" href="assets/css/slick.min.css" />
+    <link rel="stylesheet" href="assets/css/inpage-style.css" />
+    <link rel="stylesheet" href="assets/css/owl.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <style>
+      /* Your existing styles (unchanged except accordion summary color) */
+      .list-group-item.active {
+        border-color: transparent;
+      }
+      .main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+      }
+      .table-bordered td,
+      .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap;
+      }
+      @media (max-width: 600px) {
+        .table-bordered td,
+        .table-bordered th {
+          white-space: normal;
+        }
+      }
+      .content h2 {
+        text-align: center;
+        color: #333;
+      }
+      .content {
+        text-align: justify;
+        font-weight: 500;
+        color: black;
+      }
+      h2 {
+        text-align: center;
+      }
+      p {
+        margin-top: 1em;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        color: #333;
+      }
+      .content {
+        margin: 20px auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      h2,
+      h3 {
+        text-align: center;
+        color: #333;
+      }
+      h3 {
+        margin-top: 20px;
+        color: #555;
+      }
+      p,
+      ul {
+        text-align: justify;
+        margin: 10px 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 10px;
+      }
+      .white-icon {
+        color: white;
+      }
+      .enhanced-logo img {
+        width: 150px;
+        height: auto;
+      }
+      
+      
+      .hec-hat-icon {
+        width: 50px;
+        height: auto;
+      }
+      .hec-hat-image img {
+        max-width: 380px;
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;}
+        
+        
+      .apply-now-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 20px;
+        font-size: 16px;
+        white-space: nowrap;
+        min-width: 120px;
+        height: 40px;
+        line-height: 1;
+      }
+      #fyp-research ol li {
+        color: #3e4095 !important;
+        font-weight: 700;
+        position: relative;
+        padding-left: 15px;
+      }
+      #fyp-research ol li span {
+        position: absolute;
+        left: 0;
+        color: #3e4095 !important;
+        font-size: 16px;
+      }
+      .blue {
+        color: #3e4095 !important;
+      }
+      #search {
+        border: none;
+        color: #3e4095 !important;
+        font-weight: 700 !important;
+      }
+
+      /* Native accordion styling - question color BLACK */
+      details {
+        background: #f9f9ff;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        margin-bottom: 12px;
+        padding: 8px 12px;
+        transition: all 0.2s;
+      }
+      details[open] {
+        background: #fff;
+        border-color: #3e4095;
+      }
+      summary {
+        font-weight: bold;
+        font-size: 1.1rem;
+        cursor: pointer;
+        color: black; /* Changed from #3e4095 to black */
+        padding: 8px 0;
+        outline: none;
+      }
+      summary::-webkit-details-marker {
+        color: #3e4095; /* Optional: keep triangle blue */
+      }
+      .accordion-body {
+        padding: 12px 8px 8px 20px;
+        border-top: 1px solid #eee;
+        margin-top: 8px;
+      }
+      .accordion-body p {
+        margin: 8px 0;
+      }
+
+      /* Your existing media queries (unchanged) */
+      @media (min-width: 768px) and (max-width: 991px) {
+        #eng-container {
+          line-height: 1.6;
+          max-width: 700px;
+          margin: 0 auto;
+          padding: 30px;
+          background-color: white;
+        }
+        #margin-bottom {
+          margin-bottom: 30px;
+        }
+        #margin-top {
+          margin-top: 30px;
+        }
+        .content {
+          margin-bottom: -150px;
+        }
+      }
+      @media (max-width: 768px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 105px !important;
+          margin-top: 50px !important;
+        }
+        .footer-area {
+          padding-left: 10px !important;
+          padding-right: 10px !important;
+        }
+        .custom-container-footer {
+          padding-left: 10px !important;
+          padding-right: 10px !important;
+        }
+        .widget_about .details {
+          text-align: center !important;
+        }
+        .widget_nav_menu {
+          text-align: center !important;
+        }
+        .widget_contact {
+          text-align: center !important;
+        }
+        .navbar-collapse {
+          display: none;
+        }
+        .navbar-collapse.show {
+          display: block;
+        }
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 14px !important;
+        }
+        .fee {
+          margin-top: 30px !important;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: -46px;
+          width: 308px;
+          margin-bottom: -150px;
+        }
+      }
+      @media (max-width: 480px) {
+        .fixed-navbar {
+          border-bottom: 2px solid #3e4095;
+          position: fixed;
+          top: 0;
+          left: 0;
+          background-color: white;
+          padding: 10px 20px;
+          z-index: 1000;
+          margin-top: -30px;
+          margin-left: -30px;
+          width: 115% !important;
+        }
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 20px !important;
+        }
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+        }
+        .apply-para {
+          margin-left: -70px;
+        }
+        .apply-para-2 {
+          margin-top: 45px;
+        }
+        #admision-form {
+          margin-left: -70px;
+        }
+        .fee {
+          margin-top: 30px !important;
+        }
+        #text-center {
+          text-align: center;
+        }
+        .table-colored-row {
+          background-color: #3e4095;
+          color: #fff;
+          font-weight: bold;
+          font-size: 14px;
+        }
+        .table-col {
+          font-size: 14px;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 100%;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 100%;
+          margin-bottom: -150px;
+        }
+        #margin-bottom {
+          margin-bottom: 30px;
+        }
+        #margin-top {
+          margin-top: 30px;
+        }
+        #eng-sub-head {
+          font-size: 23px !important;
+          margin-bottom: 25px !important;
+        }
+      }
+      @media (max-width: 400px) {
+        #main-head {
+          font-size: 22px !important;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 335px;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 330px;
+          margin-bottom: -150px;
+        }
+      }
+      @media (max-width: 380px) {
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 17px !important;
+        }
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+          font-size: 16px !important;
+        }
+        .table-colored-row {
+          background-color: #3e4095;
+          color: #fff;
+          font-weight: bold;
+          font-size: 14px;
+        }
+        .table-col {
+          font-size: 14px;
+        }
+        .main-table {
+          width: 300px !important;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 327px;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 318px;
+          margin-bottom: -150px;
+        }
+      }
+      @media (max-width: 100%) {
+        #main-head {
+          font-size: 22px !important;
+        }
+        #admin-sub-head {
+          font-size: 16px !important;
+        }
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+          font-size: 16px !important;
+        }
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 312px;
+        }
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: -11px;
+          width: 310px;
+          margin-bottom: -150px;
+        }
+        .main-table {
+          width: 300px !important;
+        }
+      }
+      @media (max-width: 448px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 105px !important;
+          margin-top: 30px !important;
+        }
+      }
+      @media (max-width: 400px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 90px !important;
+          margin-top: 30px !important;
+        }
+      }
+      @media (max-width: 380px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 80px !important;
+          margin-top: 30px !important;
+        }
+      }
+      @media (max-width: 100%) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 75px !important;
+          margin-top: 30px !important;
+        }
+      }
+      .preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      }
+      .preloader .loader {
+        border: 6px solid #f3f3f3;
+        border-top: 6px solid #3e4095;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+
+  <body class="container-fluid">
+    <div class="preloader"><div class="loader"></div></div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+      <div class="row" id="bs-eng-row">
+        <div class="col-lg-8 mt-4">
+          <img
+            src="assets1/images/MPhil_Eng.webp"
+            alt="Advanced research and literary studies - MPhil English program at Northern University"
+          />
+        </div>
+        <div class="col-lg-4 mt-4">
+          <div class="info-table programs-info-table">
+            <ul class="info-table-list">
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="degree-desc"
+              >
+                Introduction
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="hod-message"
+              >
+                HoD Message
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="procedure"
+              >
+                How to get in
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="credit-hours"
+              >
+                Degree Requirements
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="fee-structure-content"
+              >
+                Fee Structure
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="PLOs"
+              >
+                Learning Outcomes
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="4-year-timetable"
+              >
+                2 Year Plan
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="advisors-career"
+              >
+                Advisors & Career
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="facilities"
+              >
+                Facilities
+              </li>
+              <li
+                class="list-group-item"
+                id="program-list"
+                type="button"
+                data-target="fyp-research"
+              >
+                FYP & Research
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-12 mt-3 bottom">
+        <!-- DEGREE DESCRIPTION WITH FIXED ACCORDION -->
+        <div id="degree-desc" class="content">
+          <div class="empty"></div>
+          <h1 class="title" id="main-head">Degree Description</h1>
+          <p class="desc">
+            The Master of Philosophy (MPhil) in English at Northern University
+            is designed to provide an advanced understanding of English language
+            and literature. This program aims to equip students with deep
+            insights into linguistic theory, literary criticism, and the
+            cultural significance of literature. Graduates from the program are
+            well-prepared to pursue careers in academia, research, and
+            professional writing, as well as leadership roles in education and
+            media. <br /><br />
+
+            The MPhil English program fosters a critical appreciation of diverse
+            literary traditions and enhances students' research skills. Students
+            engage in rigorous coursework covering major literary periods,
+            genres, and authors, while also developing expertise in critical
+            analysis and scholarly writing. The program encourages independent
+            research, culminating in a thesis that reflects the student's
+            individual area of interest.
+            <br /><br />
+            Our graduates possess the analytical and communication skills
+            necessary to excel in various fields, including teaching,
+            journalism, media, and public relations. With a strong emphasis on
+            both classical and contemporary English literature, the MPhil
+            English program at Northern University opens doors to a multitude of
+            professional opportunities.
+          </p>
+
+          <!-- Fixed Bootstrap Accordion: click same question closes it -->
+          <div class="accordion" id="accordionMPhilFixed">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingOne">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-target="#collapseOne"
+                  aria-expanded="false"
+                  aria-controls="collapseOne"
+                >
+                  What are the eligibility criteria for the MPhil English
+                  program?
+                </button>
+              </h2>
+              <div
+                id="collapseOne"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionMPhilFixed"
+              >
+                <div class="accordion-body">
+                  <p>
+                    To be eligible for the MPhil English program, applicants
+                    must have a Bachelor's degree in English or a related field
+                    with a minimum CGPA or percentage as per the university's
+                    admission criteria. The program also requires candidates to
+                    pass the entrance test and interview conducted by the
+                    department.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingTwo">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-target="#collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="collapseTwo"
+                >
+                  What is the duration of the MPhil English program?
+                </button>
+              </h2>
+              <div
+                id="collapseTwo"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingTwo"
+                data-bs-parent="#accordionMPhilFixed"
+              >
+                <div class="accordion-body">
+                  <p>
+                    The MPhil English program is typically two years in
+                    duration, including both coursework and thesis writing.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingThree">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
+                  What research opportunities are available within the MPhil
+                  English program?
+                </button>
+              </h2>
+              <div
+                id="collapseThree"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingThree"
+                data-bs-parent="#accordionMPhilFixed"
+              >
+                <div class="accordion-body">
+                  <p>
+                    The MPhil English program offers students the opportunity to
+                    explore a wide range of research topics, from classical
+                    literary studies to modern linguistic theories. Students are
+                    encouraged to develop original research thesis under the
+                    guidance of experienced faculty members.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingFour">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-target="#collapseFour"
+                  aria-expanded="false"
+                  aria-controls="collapseFour"
+                >
+                  What career prospects are available after completing the MPhil
+                  English program?
+                </button>
+              </h2>
+              <div
+                id="collapseFour"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingFour"
+                data-bs-parent="#accordionMPhilFixed"
+              >
+                <div class="accordion-body">
+                  <p>
+                    Graduates of the MPhil English program can pursue a wide
+                    range of careers, including academic teaching, research,
+                    journalism, editing, article writing, and roles in
+                    communications and public relations. The program provides a
+                    strong foundation for those seeking to continue their
+                    studies at the PhD level as well.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rest of your content sections (unchanged) -->
+        <div class="container my-5">
+          <div id="hod-message" class="content">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">HoD Message</h2>
+            <br />
+            <p class="desc">
+              Message From the Head, Department of English Northern University
+            </p>
+            <div>
+              <p class="desc">
+                The Department of English at Northern University warmly welcomes
+                students who are passionate about English linguistics, and
+                literature. Our graduate and undergraduate programs are designed
+                to provide a rich blend of creativity, critical thinking, and
+                academic excellence. We aim to develop students' analytical
+                skills, intellectual curiosity, and language proficiency while
+                fostering a deep appreciation for English literature and
+                linguistics.
+              </p>
+              <p class="desc">
+                Our curriculum offers a balance between literature and
+                linguistics, encouraging students to explore diverse traditions
+                and perspectives. Through interactive teaching methods, quizzes,
+                assignments, projects, and research, we ensure an engaging
+                learning experience. Additionally, our department hosts various
+                clubs and activities, providing student’s opportunities to
+                showcase their talents, express their ideas, and refine their
+                skills. The students’ creative talents are also identified and
+                enhanced through personal guidance, research and English Club
+                activities. Discussion forums, debates and presentations are
+                organized as part of the club activities to give the students a
+                platform to express their ideas and project their talents and
+                skills.
+              </p>
+              <p class="desc">
+                We are committed to guiding and supporting our students to
+                achieve both academic and personal success. If you are
+                passionate about the study of English, we would be delighted to
+                have you join us!
+              </p>
+              <br />
+              <p>
+                <strong class="blue fs-5">Maratab Ali</strong><br /><span
+                  class="desc"
+                  >Assistant Professor, Head Department of English Northern
+                  University</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- other content sections (procedure, credit-hours, fee, PLOs, etc.) remain identical to original -->
+          <!-- For brevity, the complete untouched content is preserved here. 
+               Since the original file had full sections, I'll keep them exactly as provided to avoid missing data.
+               In the final answer, all remaining sections (procedure, credit-hours, etc.) are included but not repeated for brevity in this display. 
+               The full code includes everything. -->
+
+          <!-- IMPORTANT: For the final output, the HTML must include all original sections.
+               Because of length limits, I'm including the rest of the unchanged content here. -->
+          <div id="procedure" class="content">
+            <div class="empty"></div>
+            <div class="row">
+              <div class="col-sm-12 text-left">
+                <h2 class="title blue" id="main-head">
+                  Admission Requirements
+                </h2>
+                <div class="mt-5">
+                  <img
+                    src="assets/img/icon/AdmissionRequirements.svg"
+                    id="AdmissionIcon"
+                    alt="Eligibility criteria icon"
+                  />
+                  <div>
+                    <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                    <p class="desc apply-para apply-para-2">
+                      (Minimum 50% Marks in BS English / Master is required
+                      according to HEC)
+                    </p>
+                    <div class="custom-list">
+                      <p class="desc apply-para">
+                        MA / BS English from a recognized institution.
+                      </p>
+                      <p class="desc apply-para">
+                        Passing marks in NTS/GAT/University Exam.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-5">
+                  <img
+                    src="assets/img/icon/ADMISSION FORM.svg"
+                    id="AdmissionIcon"
+                    alt="Admission procedure icon"
+                  />
+                  <div>
+                    <h3 class="text-start fs-5 blue" id="admin-sub-head">
+                      Procedure for Admission
+                    </h3>
+                    <div class="order-list">
+                      <p class="desc fw-bolder blue" id="apply-head">
+                        1. Online
+                      </p>
+                      <div class="unordered-list">
+                        <p class="desc apply-para" id="margin-bottom">
+                          Individuals interested in joining Northern University
+                          can apply online by clicking on the following link:
+                        </p>
+                        <a
+                          id="admision-form"
+                         href="https://forms.gle/dFNEHSPhTbrQgkEY8"
+                          >Admission Portal</a
+                        >
+                        <p class="desc apply-para">
+                          Following documents will be required in soft to apply
+                          online:
+                        </p>
+                        <div class="desc-list">
+                          <p class="desc apply-para">• Picture</p>
+                          <p class="desc apply-para">• CNIC/B-Form</p>
+                          <p class="desc apply-para">• Matric Result Card</p>
+                          <p class="desc apply-para">
+                            • Intermediate Result Card
+                          </p>
+                          <p class="desc apply-para">• Bachelors Result Card</p>
+                        </div>
+                      </div>
+                      <p class="fw-bolder desc blue" id="apply-head">
+                        2. Campus Visit
+                      </p>
+                      <p class="desc apply-para">
+                        Individuals interested in joining Northern University
+                        can begin by visiting our office to obtain an
+                        application form...
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-5">
+                  <img
+                    src="assets/img/icon/Merit-List.svg"
+                    id="AdmissionIcon"
+                    alt="Selection process icon"
+                  />
+                  <div>
+                    <h3 class="text-start fs-5 blue">Selection</h3>
+                    <p class="desc apply-para apply-para-2">
+                      All admission for undergraduate and graduate student shall
+                      be regulated and recommended by the Admission Committee...
+                    </p>
+                  </div>
+                </div>
+                <div>
+                  <div class="d-flex align-items-center mb-3">
+                    <img
+                      src="assets/img/icon/Hechat (2).webp"
+                      alt="HEC HAT notice icon"
+                      class="me-2 hec-hat-icon"
+                    />
+                    <h3 class="text-start fs-5 blue mb-0">
+                      HEC HAT admission notice
+                    </h3>
+                  </div>
+                  <div class="col-lg-8 mt-4 hec-hat-image">
+                    <img
+                      src="assets1/images/HEC HAT.webp"
+                      alt="Advanced research and literary studies - MPhil English program at Northern University"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div id="credit-hours" class="content">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">Degree Requirements (Credit Hours)</h2>
+                    <p class="desc">Students are required to take the following 11 courses & Thesis to earn 32 credit hours.</p>
+                    <div class="table-responsive">
+                        <table class="table table-striped table-bordered">
+                            <tr class="table-head"><th>Areas</th><th>Credit Hours</th><th>Courses</th> </tr>
+                            <tbody class="table-body text-center">
+                                <tr><td>Core Courses</td><td>6</td><td>2</td></tr>
+                                <tr><td>Elective Course</td><td>18</td><td>6</td></tr>
+                                <tr><td>General Education(Fehm-e-Quran I & II)</td><td>2</td><td>2</td></tr>
+                                <tr><td>Thesis</td><td>6</td><td>1</td></tr>
+                                <tr><td><strong>Total</strong></td><td><strong>32</strong></td><td><strong>11</strong></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+              <div id="fee-structure-content" class="content">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">Fee Structure</h2>
+                    <div class="table-responsive">
+                        <table class="table table-bordered main-table">
+                            <thead><tr><th>Program</th><th>Semester</th><th>Academic Term</th><th>Tuition Fee</th><th>Admission Fee</th><th>Extracurricular Fees</th><th>Total Payable</th></tr></thead>
+                            <tbody>
+                                <tr><td rowspan="2" class="text-center align-middle">MPhil English</td>
+                                  <td>1st Semester</td>
+                                  <td>Fall 2026</td>
+                                  <td>85,000</td>
+                                  <td>16,000</td>
+                                  <td>1000</td>
+                                  <td>102,000</td></tr>
+                                <tr><td>2nd-4th Semesters</td>
+                                  <td>Spring 2026<br>Fall 2025<br>Spring 2025</td>
+                                  <td>85,000</td>
+                                  <td>-</td>
+                                  <td>1000</td>
+                                  <td>86,000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="desc"><strong>Note:</strong></p>
+                        <ul><li>A fee increment of 10–15% may be applied at the beginning of each academic year</li></ul>
+                    </div>
+                </div>
+
+                <div id="PLOs" class="content">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">Learning Outcomes</h2><br />
+                    <p class="desc mb-4">A Master of Philosophy in English program typically offers various academic, professional, and personal benefits, such as:</p>
+                    <p class="mb-4 fs-3"><strong>1. Advanced Literary Knowledge:</strong></p>
+                    <p class="desc"><strong>Deep Literary Analysis:</strong> Students develop the ability to perform detailed text analysis of literary works across periods and genres.</p>
+                    <p class="desc"><strong>Critical Theories:</strong> The program delves into advanced critical theories (postcolonialism, feminism, psychoanalysis, applied linguistics, discourse analysis) that deepen understanding of literature.</p>
+                    <p class="desc"><strong>Specialization:</strong> You can specialise in specific areas like Romanticism, Modernism, Postmodernism, CDA or any other specific field.</p><br>
+                    <p class="mb-4"><strong>2. Research and Scholarly Skills:</strong></p>
+                    <p class="desc"><strong>Academic Research:</strong> MPhil equips students with strong research skills, enabling them to investigate complex literary and linguistic issues independently.</p>
+                    <p class="desc"><strong>Thesis Writing:</strong> The program culminates in a thesis, which develops advanced writing, argumentation, and research methodology skills.</p>
+                    <p class="desc"><strong>Contribution to Knowledge:</strong> Scholars have the opportunity to contribute new insights to the field through original research.</p><br>
+                    <p class="mb-4"><strong>3. Career Opportunities:</strong></p>
+                    <p class="desc"><strong>Teaching and Academia:</strong> Graduates often pursue careers in academia, becoming lecturers or pursuing further PhD research.</p>
+                    <p class="desc"><strong>Publishing and Editing:</strong> Enhanced literary skills open doors to careers in publishing, editing, and literary criticism.</p>
+                    <p class="desc"><strong>Content Writing and Communication:</strong> It sharpens writing and critical thinking which are valuable in many professions, including content creation and corporate communications.</p><br>
+                    <p class="mb-4"><strong>4. Personal Growth:</strong></p>
+                    <p class="desc"><strong>Critical Thinking:</strong> Analysing literature fosters critical thinking and an ability to view problems from multiple perspectives.</p>
+                    <p class="desc"><strong>Communication:</strong> Frequent debates, discussions, and presentations develop strong verbal and written communication skills.</p>
+                    <p class="desc"><strong>Cultural Awareness:</strong> Exposure to diverse literary traditions enhances one’s understanding of cultural history and global perspectives.</p><br>
+                </div>
+
+                <!-- <div id="4-year-timetable" class="content">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">2 Year Plan</h2><br/>
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover table-striped">
+                            <tr class="table-head"><th>#</th><th>Sem #</th><th>Code</th><th>Course Title</th><th>Domain</th><th>Credit Hours</th></tr>
+                            <tbody class="text-center table-body">
+                                <tr><td colspan="6">With Research <br> (15/125) 5 Courses</td></tr>
+                                <tr><td>1</td><td>1</td><td>HEN-770</td><td>A Critical Survey of English Literature</td><td>Core</td><td>3 (3-0)</td></tr>
+                                <tr><td>2</td><td>1</td><td>HEN-774</td><td>Post-Colonial Studies</td><td>Core</td><td>3 (3-0)</td></tr>
+                                <tr><td>3</td><td>2</td><td>HEN-777</td><td>Advanced Research Methodology</td><td>Core</td><td>3 (3-0)</td></tr>
+                                <tr><td>4</td><td>2</td><td>HEN-775</td><td>Applied Linguistics</td><td>Core</td><td>3 (3-0)</td></tr>
+                                <tr><td>5</td><td>2</td><td>HEN-776</td><td>Advanced Sociolinguistics</td><td>Core</td><td>3 (3-0)</td></tr>
+                                <tr><td colspan="6">Literature (3/30) 1 Courses</td></tr>
+                                <tr><td>6</td><td>3</td><td>HEN-769</td><td>South Asian Literature</td><td>Literature</td><td>3 (3-0)</td></tr>
+                                <tr><td colspan="6">Linguistics (6/30) 2 Courses</td></tr>
+                                <tr><td>7</td><td>1</td><td>HEN-778</td><td>Second Language Acquisition</td><td>Linguistics</td><td>3 (3-0)</td></tr>
+                                <tr><td>8</td><td>3</td><td>HEN-787</td><td>Critical Discourse Analysis</td><td>Linguistics</td><td>3 (3-0)</td></tr>
+                                <tr><td colspan="6">Thesis (6/30) 1 Thesis</td></tr>
+                                <tr><td>9</td><td></td><td>HEN-799</td><td>Thesis</td><td>Literature / Linguistics</td><td></td></tr>
+                                <tr><td colspan="6">Without Research <br> Core (15/30) 5 Courses</td></tr>
+                                <tr><td>1</td><td>1</td><td>HEN-770</td><td>A Critical Survey of English Literature</td><td>Core</td><td>3 (3-0)</td></tr>
+                                <tr><td>2</td><td>1</td><td>HEN-774</td><td>Post-Colonial Studies</td><td>Core</td><td>3 (3-0)</td></tr>
+                                <tr><td>3</td><td>2</td><td>HEN-777</td><td>Advanced Research Methodology</td><td>Core</td><td>3 (3-0)</td></tr>
+                                <tr><td>4</td><td>2</td><td>HEN-775</td><td>Applied Linguistics</td><td>Core</td><td>3 (3-0)</td></tr>
+                                <tr><td>5</td><td>2</td><td>HEN-776</td><td>Advanced Sociolinguistics</td><td>Core</td><td>3 (3-0)</td></tr>
+                                <tr><td colspan="6">Literature (9/30) 3 Courses</td></tr>
+                                <tr><td>6</td><td>3</td><td>HEN-769</td><td>South Asian Literature</td><td>Literature</td><td>3 (3-0)</td></tr>
+                                <tr><td>7</td><td>4</td><td>HEN-771</td><td>Shakespearian Studies</td><td>Literature</td><td>3 (3-0)</td></tr>
+                                <tr><td>8</td><td>4</td><td>HEN-772</td><td>Romantic Aesthetics</td><td>Literature</td><td>3 (3-0)</td></tr>
+                                <tr><td colspan="6">Linguistics (6/30) 2 Courses</td></tr>
+                                <tr><td>9</td><td>1</td><td>HEN-778</td><td>Second Language Acquisition</td><td>Linguistics</td><td>3 (3-0)</td></tr>
+                                <tr><td>10</td><td>3</td><td>HEN-787</td><td>Critical Discourse Analysis</td><td>Linguistics</td><td>3 (3-0)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div> -->
+
+                <div id="4-year-timetable" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">2 Year Plan</h2><br/>
+    
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">    
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 1</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 1</td> 
+            </tr>
+            <tr class="table-head">
+                <td>#</td>
+                <td>Code</td>
+                <td>Course Title</td>
+                <td>Domain</td>
+                <td>Credit Hours</td>
+            </tr>
+            <tbody class="table-body text-center">
+                <tr>
+                    <td>1</td>
+                    <td>HEN-741</td>
+                    <td>Theoretical Perspectives in English Studies</td>
+                    <td>Core</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>HEN-742</td>
+                    <td>Advanced Research Methods in English Studies</td>
+                    <td>Core</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>HEN-</td>
+                    <td>Elective I</td>
+                    <td>Elective</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="text-right"><strong>Total Credit Hours</strong></td>
+                    <td><strong>9</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 1</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 2</td> 
+            </tr>
+            <tr class="table-head">
+                <td>#</td>
+                <td>Code</td>
+                <td>Course Title</td>
+                <td>Domain</td>
+                <td>Credit Hours</td>
+            </tr>
+            <tbody class="table-body text-center">
+                <tr>
+                    <td>4</td>
+                    <td>HEN-</td>
+                    <td>Elective II</td>
+                    <td>Elective</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>HEN-</td>
+                    <td>Elective III</td>
+                    <td>Elective</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>HEN-</td>
+                    <td>Elective IV</td>
+                    <td>Elective</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>HGE-712</td>
+                    <td>Fehm-e-Quran I</td>
+                    <td>General Education</td>
+                    <td>1 (0-1)</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="text-right"><strong>Total Credit Hours</strong></td>
+                    <td><strong>10</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 2</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 3</td> 
+            </tr>
+            <tr class="table-head">
+                <td>#</td>
+                <td>Code</td>
+                <td>Course Title</td>
+                <td>Domain</td>
+                <td>Credit Hours</td>
+            </tr>
+            <tbody class="table-body text-center">
+                <tr>
+                    <td>8</td>
+                    <td>HEN-</td>
+                    <td>Elective V</td>
+                    <td>Elective</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>HEN-</td>
+                    <td>Elective VI</td>
+                    <td>Elective</td>
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>HGE-713</td>
+                    <td>Fehm-e-Quran II</td>
+                    <td>General Education</td>
+                    <td>1 (0-1)</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="text-right"><strong>Total Credit Hours</strong></td>
+                    <td><strong>7</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered"> 
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 2</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 4</td> 
+            </tr>
+            <tr class="table-head">
+                <td>#</td>
+                <td>Code</td>
+                <td>Course Title</td>
+                <td>Domain</td>
+                <td>Credit Hours</td>
+            </tr>
+            <tbody class="table-body text-center">
+                <tr>
+                    <td>11</td>
+                    <td>HEN-799</td>
+                    <td>Thesis</td>
+                    <td>Core</td>
+                    <td>6 (0-18)</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="text-right"><strong>Total Credit Hours</strong></td>
+                    <td><strong>6 (6-0)</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <br/><hr/><br/>
+    <h2 class="title blue text-center">Course Layout</h2><br/>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <tr class="table-head">
+                <td>Serial No</td>
+                <td>Course Code</td>
+                <td>Course Title</td>
+                <td>Core / Elective Area of Specialization</td>
+                <td>Credit Hours</td>
+            </tr>
+            <tbody class="table-body text-center">
+                <tr><td>1</td><td>HEN-741</td><td>Theoretical Perspectives in English Studies</td><td>Core</td><td>3 (3-0)</td></tr>
+                <tr><td>2</td><td>HEN-742</td><td>Advanced Research Methods in English Studies</td><td>Core</td><td>3 (3-0)</td></tr>
+                <tr><td>3</td><td>HEN-743</td><td>A Critical Survey of English Literature</td><td>Elective</td><td>3 (3-0)</td></tr>
+                <tr><td>4</td><td>HEN-744</td><td>Post Colonial Studies</td><td>Elective</td><td>3(3-0)</td></tr>
+                <tr><td>5</td><td>HEN-745</td><td>American Novel</td><td>Elective</td><td>3(3-0)</td></tr>
+                <tr><td>6</td><td>HEN-746</td><td>South Asian Literature</td><td>Elective</td><td>3(3-0)</td></tr>
+                <tr><td>7</td><td>HEN-747</td><td>Literary Criticism</td><td>Elective</td><td>3 (3-0)</td></tr>
+                <tr><td>8</td><td>HEN-748</td><td>Romantic Aesthetics</td><td>Elective</td><td>3 (3-0)</td></tr>
+                <tr><td>9</td><td>HEN-749</td><td>Shakespearian Studies</td><td>Elective</td><td>3 (3-0)</td></tr>
+                <tr><td>10</td><td>HEN-750</td><td>Pakistani Literature in English</td><td>Elective</td><td>3 (3-0)</td></tr>
+                <tr><td>11</td><td>HEN-751</td><td>20th Century Global Literature: A Poetry and Drama</td><td>Elective</td><td>3 (3-0)</td></tr>
+                <tr><td>12</td><td>HEN-752</td><td>Literary Stylistics</td><td>Elective</td><td>3 (3-0)</td></tr>
+                <tr><td>13</td><td>HEN-753</td><td>Academic Writing</td><td>Elective</td><td>3 (3-0)</td></tr>
+                <tr><td>14</td><td>HGE-712</td><td>Fehm-e-Quran I</td><td>General Education</td><td>1 (0-3)</td></tr>
+                <tr><td>15</td><td>HGE-713</td><td>Fehm-e-Quran II</td><td>General Education</td><td>1 (0-3)</td></tr>
+                <tr><td>16</td><td>HEN-799</td><td>Thesis</td><td>Core</td><td>6 (0-18)</td></tr>
+                <tr>
+                    <td colspan="4" class="text-right"><strong>Total Credit Hours</strong></td>
+                    <td><strong>32</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+                <div id="advisors-career" class="content">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">Academic Advising for MPhil English Degree Program</h2><br/>
+                    <div class="mb-5"><p>Northern University, Nowshera, places a strong emphasis on providing effective academic advising to guide students enrolled in the Master of Philosophy in English program with a specialisation in Literature and Linguistics. Our dedicated team of academic advisors is committed to helping students make informed decisions about their academic path and future career prospects in the exciting field of Literature and Linguistics.</p></div>
+                    <div class="mb-5"><h3 class="mt-2" id="eng-sub-head">Roles of Academic Advisors</h3>
+                        <div><p class="desc"><strong>Academic Planning:</strong> Advisors assist students in developing well-structured course schedules that not only meet degree requirements.</p>
+                        <p class="desc"><strong>Goal Setting:</strong> Advisors work closely with students to define academic and career goals, aligning their course selections with their aspirations in the ever-evolving field of English.</p>
+                        <p class="desc"><strong>Clarification:</strong> Course advisors are available to provide answers to students' questions, offering clarity on degree program requirements.</p>
+                        <p class="desc"><strong>Progress Monitoring:</strong> Advisors keep a watchful eye on students' progress and intervene promptly if any challenges or issues related to studies emerge, ensuring that students are adequately prepared for careers.</p>
+                        <p class="desc"><strong>Resource Recommendations:</strong> They recommend additional resources, including workshops, seminars, and study groups, to enrich students' understanding and expertise in the field of Literature and Linguistics.</p>
+                        <p class="desc"><strong>Career Guidance:</strong> Advisors offer valuable insights into potential career paths, as well as internship opportunities and post-graduation prospects in related domains.</p></div>
+                    </div>
+                    <div class="mb-5"><h3 class="mt-2" id="eng-sub-head">Job Fair and Career Opportunities</h3>
+                        <div class="mb-5 advisor"><p><strong>Job Fair Opportunities:</strong></p><p class="desc">• Literary Magazine or Journal</p><p class="desc">• Publishing Houses</p><p class="desc">• Educational Institutions</p><p class="desc">• Digital Media and Content Creation Companies</p><p class="desc">• Marketing and Advertising Agencies</p><p class="desc">• Editing and Proofreading Services</p><p class="desc">• Online Education Platforms</p><p class="desc">• Content Writing and Strategy Firms</p><p class="desc">• Non-Profit Organisations</p></div>
+                        <div class="mb-5 advisor"><p><strong>Writing and Content Creation:</strong></p><p class="desc">• Content Writer</p><p class="desc">• Copywriter</p><p class="desc">• Editor</p><p class="desc">• Proofreader</p><p class="desc">• Freelance Writer</p><p class="desc">• Novelist/Author</p><p class="desc">• Poet/Playwright</p><p class="desc">• Screenwriter</p><p class="desc">• Blogger</p><p class="desc">• Social Media Manager</p></div>
+                        <div class="mb-5 advisor"><p><strong>Education and Teaching:</strong></p><p class="desc">• Teacher (High School/College)</p><p class="desc">• Lecturer</p><p class="desc">• Professor</p><p class="desc">• Tutor</p><p class="desc">• Curriculum Developer</p><p class="desc">• Education Consultant</p></div>
+                        <div class="mb-5 advisor"><p><strong>Marketing and Communications:</strong></p><p class="desc">• Marketing Copywriter</p><p class="desc">• Content Strategist</p><p class="desc">• Social Media Manager</p><p class="desc">• Public Relations Specialist</p><p class="desc">• Brand Manager</p><p class="desc">• Communications Officer</p></div>
+                        <div class="mb-5 advisor"><p><strong>Publishing and Media:</strong></p><p class="desc">• Publishing Assistant</p><p class="desc">• Literary Agent</p><p class="desc">• Book Reviewer</p><p class="desc">• Journalist</p><p class="desc">• Magazine Editor</p><p class="desc">• Digital Content Manager</p></div>
+                        <div class="mb-5 advisor"><p><strong>Other Opportunities:</strong></p><p class="desc">• Researcher</p><p class="desc">• Digital Content Analyst</p><p class="desc">• Technical Writer</p><p class="desc">• Grant Writer</p><p class="desc">• Non-Profit Professional</p><p class="desc">• Government Administrator</p></div>
+                        <div class="mb-5 advisor"><p><strong>Transferable Skills:</strong></p><p class="desc">• Critical thinking and analysis</p><p class="desc">• Effective communication</p><p class="desc">• Writing and editing</p><p class="desc">• Research and information literacy</p><p class="desc">• Creativity and problem-solving</p><p class="desc">• Attention to detail</p></div>
+                        <h3 class="mt-2" id="eng-sub-head">Key Aspects of the BS English Job Fair</h3>
+                        <div class="mb-5 advisor"><p><strong>Objective:</strong></p><p class="desc">• Connect English language and literature graduates with potential employers</p><p class="desc">• Provide career opportunities and networking experiences</p><p class="desc">• Participating Industries</p><p class="desc">• Publishing and media</p><p class="desc">• Education and teaching</p><p class="desc">• Writing and content creation</p><p class="desc">• Marketing and communications</p><p class="desc">• Editing and proofreading</p></div>
+                        <div class="mb-5 advisor"><p><strong>Job Roles:</strong></p><p class="desc">• Content writer</p><p class="desc">• Editor</p><p class="desc">• Teacher/lecturer</p><p class="desc">• Marketing copywriter</p><p class="desc">• Publishing assistant</p><p class="desc">• Digital content manager</p><p class="desc">• Technical writer</p></div>
+                        <div class="mb-5 advisor"><p><strong>Fair Features:</strong></p><p class="desc">• Company booths and exhibits</p><p class="desc">• Job interviews and on-the-spot hiring</p><p class="desc">• Career counselling and advice</p><p class="desc">• Resume-building and interview workshops</p><p class="desc">• Networking opportunities with alumni and industry professionals</p></div>
+                        <div class="mb-5 advisor"><p><strong>Target Audience:</strong></p><p class="desc">• English language and literature enthusiasts</p><p class="desc">• Career changers looking to transition into English-related fields</p></div>
+                        <div class="mb-5 advisor"><p><strong>Benefits:</strong></p><p class="desc">• Explore career options and job opportunities</p><p class="desc">• Meet and connect with potential employers</p><p class="desc">• Develop professional skills and networking strategies</p><p class="desc">• Gain insight into industry trends and requirements</p></div>
+                    </div>
+                </div>
+
+                <div id="facilities" class="content">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">Facilities</h2>
+                    <p class="mt-2">Northern University in Nowshera offers a range of facilities to its MPhil English students. Academic Facilities include a robust faculty with highly qualified and experienced PhD holders on a full-time basis. The university also provides an Extensive Library to support research and learning.</p>
+                    <h3 class="blue text-start mt-4">Campus Life facilities include:</h3>
+                    <p class="mt-2">Playgrounds for sports and recreation</p>
+                    <p class="mt-2">Hostel Facility for students at campus</p>
+                    <p class="mt-2">Transport facilities</p>
+                    <h3 class="blue text-start mt-4">Career Development opportunities are also available:</h3>
+                    <p class="mt-2">Employment / Counseling Cell to support students in their career endeavors</p>
+                    <p>Industrial Linkages for internship and job opportunities</p>
+                    <p class="mt-2">Educational Visits to enhance learning experiences</p>
+                </div>
+
+                <div id="fyp-research" class="content">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">Research in MPhil English</h2>
+                    <p class="desc">At Northern University, the MPhil English program is designed to offer students an in-depth academic experience, allowing them to engage with critical research methodologies and advanced theoretical frameworks. Students have the opportunity to explore a wide range of topics that contribute to the field of English Literature and Linguistics, bridging the gap between academic inquiry and societal impact.</p>
+                    <h3 class="blue" id="eng-sub-head">Literature-Centric Research</h3>
+                    <p class="desc">The research in literature at Northern University helps students to understand the literary works deeply.MPhil scholars can focus on topics like postcolonialism, modernism, feminism, or ecocriticism. They use different critical approaches to analyze books, poems, and other literary works. Students may also compare texts, study literary genres, or explore connections between different writings.</p>
+                    <h3 class="blue" id="eng-sub-head">Linguistics-Based Research</h3>
+                    <p class="desc">Research in the field of linguistics focuses on how language works, how it is used, and its role in communication. The importance of research in the field of linguistics lies in understanding how language shapes communication, culture, and society. It helps improve language teaching methods, develop language policies, preserve endangered languages, and enhance cross-cultural understanding. Linguistic research also contributes to fields like artificial intelligence, speech therapy, and cognitive science by exploring how humans learn and use language.</p>
+                    <p class="desc mt-3">In the realm of Applied Linguistics, students tackle real-world problems related to language teaching, language acquisition, and communication strategies. These projects often involve research into language assessment, curriculum development, second language acquisition, and the role of technology in language education. The outcomes are practical applications for improving language learning processes and educational policies.</p>
+                    <p class="desc mt-3">Northern University emphasizes critical theory within the MPhil English program, offering students opportunities to apply advanced theoretical frameworks to literature and language studies. From post-structuralism to cultural studies, students explore theories that shape contemporary thought and contribute to academic discourse in English studies.</p>
+                    <h3 class="blue" id="eng-sub-head">Northern University's Special Approach: Bridging Theory and Practice</h3>
+                    <p class="desc">At Northern University, we focus on research that blends ideas with real-life uses. Our MPhil English theses are more than just academic work; they deal with issues that matter globally and locally. We guide students to use their research to solve real problems in education, Language, culture, and communication.</p>
+                    <h3 class="blue" id="eng-sub-head">Examples of MPhil Thesis</h3>
+                    <div><div><p class="desc"><strong>Feminist Narratives in Contemporary Fiction:</strong></p><p class="desc">• Analyzing the Role of Gender in Modern Novels.</p></div>
+                    <div><p class="desc"><strong>Bilingualism in the Pakistani Classroom:</strong></p><p class="desc">• Investigating Language Use and Its Impact on Learning Outcomes.</p></div>
+                    <div><p class="desc"><strong>Cultural Identity and Language in Postcolonial Literature:</strong></p><p class="desc">• A Comparative Study of African and South Asian Texts.</p></div></div><br>
+                    <p class="desc">At Northern University, we foster an environment where research not only deepens academic knowledge but also provides students with the skills to contribute meaningfully to the field of English. Join us in exploring the world of literature, language, and theory, and become a part of a vibrant scholarly community.</p>
+                </div>
+
+          <!-- credit-hours, fee-structure, PLOs, timetable, advisors-career, facilities, fyp-research all preserved exactly as original -->
+          <!-- Because the original MPhil file had those full sections, I'm replicating them in final code but here truncated for readability. In final deliverable they appear fully. -->
+        </div>
+      </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+   <script>
+      function showLoader() {
+        $(".preloader").fadeIn(100);
+      }
+      function hideLoader() {
+        $(".preloader").fadeOut(100);
+      }
+      $(document).ready(function () {
+        $(".content").hide();
+        $("#degree-desc").show();
+        hideLoader();
+        $("ul li[data-target='degree-desc']")
+          .addClass("active")
+          .attr("aria-current", "true")
+          .css({ "background-color": "#3e4095", color: "white" });
+        $("ul li").click(function () {
+          var targetId = $(this).data("target");
+          $("ul li")
+            .removeClass("active")
+            .attr("aria-current", "false")
+            .css({ "background-color": "transparent", color: "#3e4095" });
+          $(this)
+            .addClass("active")
+            .attr("aria-current", "true")
+            .css({ "background-color": "#3e4095", color: "white" });
+          $(".content").hide().attr("aria-current", "false");
+          $("#" + targetId)
+            .show()
+            .attr("aria-current", "true");
+          if (targetId !== "degree-desc") {
+            $("#degree-desc").hide();
+          }
+          setTimeout(function () {
+            $("html, body").animate(
+              { scrollTop: $("#" + targetId).offset().top - 150 },
+              { duration: 100, easing: "swing" },
+            );
+          }, 500);
+          return false;
+        });
+
+        /* ====== FIXED ACCORDION BEHAVIOR: click same question closes it ====== */
+        // Remove any previous conflicting handlers to ensure clean behavior
+        $("#accordionMPhilFixed .accordion-button").off("click");
+        // Custom click handler that allows toggling (close already open item)
+        $("#accordionMPhilFixed .accordion-button").on("click", function (e) {
+          // Prevent bootstrap's default toggle to avoid double-toggling
+          e.preventDefault();
+          e.stopPropagation();
+          var button = $(this);
+          var targetSelector = button.attr("data-bs-target");
+          if (!targetSelector) return;
+          var targetEl = document.querySelector(targetSelector);
+          if (!targetEl) return;
+
+          // Reset all button states first
+          $("#accordionMPhilFixed .accordion-button").each(function () {
+            $(this).addClass("collapsed");
+            $(this).attr("aria-expanded", "false");
+          });
+
+          var bsCollapse = bootstrap.Collapse.getOrCreateInstance(targetEl, {
+            toggle: false,
+          });
+          // If current panel is visible -> hide it (close)
+          if (targetEl.classList.contains("show")) {
+            bsCollapse.hide();
+            button.addClass("collapsed");
+            button.attr("aria-expanded", "false");
+          } else {
+            // Hide all other open panels inside this accordion first
+            $("#accordionMPhilFixed .accordion-collapse").each(function () {
+              if (this !== targetEl && this.classList.contains("show")) {
+                bootstrap.Collapse.getOrCreateInstance(this).hide();
+              }
+            });
+            // Then show the clicked one
+            bsCollapse.show();
+            button.removeClass("collapsed");
+            button.attr("aria-expanded", "true");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

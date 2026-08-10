@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+
+
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        h4 {
+            margin-top: 20px;
+            color: #555;
+        }
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        .blue {
+          color: #3e4095 !important;
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+        }
+
+
+        @media (min-width: 768px) and (max-width: 991px){
+
+            #eng-container {
+                line-height: 1.6;
+                max-width: 700px;
+                margin: 0 auto;
+                padding: 30px;
+                background-color: white;
+                width: 93% !important;
+            }
+            
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            .content {
+              margin-bottom: -150px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+
+            #main-head {
+                font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 14px !important;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-bottom: -150px;
+              /* margin-left: -46px;
+              width: 308px; */
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .fixed-navbar {
+              border-bottom: 2px solid #3e4095;
+              position: fixed;
+              top: 0;
+              left: 0;
+              background-color: white;
+              padding: 10px 20px;
+              z-index: 1000;
+              margin-top: -30px;
+              margin-left: -30px;
+              width: 115% !important;
+            }
+            
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            #admin-sub-head {
+              font-size: 20px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+            }
+
+            .apply-para {
+              margin-left: -70px;
+            }
+
+            .apply-para-2 {
+              margin-top: 45px;
+            }
+
+            #admision-form {
+                margin-left: -70px;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            #text-center{
+                text-align: center;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width:  100%;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width:  100%;
+              margin-bottom: -150px;
+            }
+
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+        }   
+        .nav .active{
+  background-color: transparent !important;
+ }
+        
+        @media (max-width: 400px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+                #eng-container {
+                    width: 95% !important;
+                }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 100%;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 330px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 380px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 17px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 100%px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 318px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width:  100%) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 16px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 100%;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -11px;
+              width: 310px;
+              margin-bottom: -150px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+        } 
+
+
+        @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width:  100%) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .carreer li{
+            list-style-type: disc !important;
+            color: #333333 !important;
+        }
+
+        .carreer-2 li{
+            list-style-type: disc !important;
+            color: #333333 !important;
+            margin-left: 20px;
+        }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+</head>
+<body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <img src="assets1/images/ds image.webp" alt="Students engaging in academic activities - ADP English program at Northern University">
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                      
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">4 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="accreditation">Accreditation</li>
+                        <!-- <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li> -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+       <div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content">
+        <div class="empty"></div>
+                <h1 class="title" id="main-head">Degree Description</h1>
+                 <p class="desc">
+            The Bachelor of Science in Computer Science (Software Engineering)
+            is a four-year program that provides an in-depth and structured
+            study of software development and engineering practices, focusing on
+            designing reliable and efficient software systems.
+          </p>
+          <p class="desc">
+            This degree prepares graduates to build, maintain, and manage
+            high-quality software solutions in real-world environments. The
+            program covers core areas such as programming, software design,
+            software testing, database systems, and project management, along
+            with foundational subjects like mathematics and computer systems.
+          </p>
+          <p class="desc">
+            Students will develop the skills to analyze user requirements,
+            design software architectures, implement applications, and ensure
+            quality through testing and maintenance, enabling them to work
+            effectively in the software industry.
+          </p>
+                <br/>
+        <div class="accordion" id="faqAccordionSE">
+            <!-- Question 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOneSE">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseOneSE">
+                        What is the main focus of the BSCS(Software Engineering) program?
+                    </button>
+                </h2>
+                <div id="collapseOneSE" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        The program focuses on a structured study of software development and engineering practices to design reliable and efficient systems.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwoSE">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseTwoSE">
+                        What are the core subjects taught in this program?
+                    </button>
+                </h2>
+                <div id="collapseTwoSE" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Core areas include programming, software design, software testing, database systems, project management, and mathematics.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThreeSE">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseThreeSE">
+                        How does this degree prepare students for the industry?
+                    </button>
+                </h2>
+                <div id="collapseThreeSE" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        It prepares graduates to build, maintain, and manage high-quality software solutions in real-world professional environments.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourSE">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseFourSE">
+                        What technical skills will I acquire?
+                    </button>
+                </h2>
+                <div id="collapseFourSE" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Students develop skills in analyzing user requirements, designing architectures, and implementing complex applications.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFiveSE">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseFiveSE">
+                        Is software maintenance part of the curriculum?
+                    </button>
+                </h2>
+                <div id="collapseFiveSE" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Yes, the program covers the entire lifecycle, including implementing applications and ensuring quality through testing and maintenance.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+            <div class="container my-5">
+                <!-- <div id="hod-message" class="content mt-3 bottom">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">HoD Message</h2><br />
+
+                    <p class="desc">Message From the Head, Department of English Northern University</p>
+            
+                    <div>
+                        <p class="desc">The Department of English at Northern University warmly welcomes students who are passionate about English linguistics, and literature. Our graduate and undergraduate programs are designed to provide a rich blend of creativity, critical thinking, and academic excellence. We aim to develop students' analytical skills, intellectual curiosity, and language proficiency while fostering a deep appreciation for English literature and linguistics.
+                        </p>
+                        <p class="desc">Our curriculum offers a balance between literature and linguistics, encouraging students to explore diverse traditions and perspectives. Through interactive teaching methods, quizzes, assignments, projects, and research, we ensure an engaging learning experience. Additionally, our department hosts various clubs and activities, providing student’s opportunities to showcase their talents, express their ideas, and refine their skills. The students’ creative talents are also identified and enhanced through personal guidance, research and English Club activities. Discussion forums, debates and presentations are organized as part of the club activities to give the students a platform to express their ideas and project their talents and skills. 
+                        </p>
+                         <p class="desc">We are committed to guiding and supporting our students to achieve both academic and personal success. If you are passionate about the study of English, we would be delighted to have you join us!
+                        </p><br>
+
+                        <p><strong class="blue fs-5">Maratab Ali</strong>
+                        <p class="desc">Assistant Professor, Head Department of English Northern University</p>
+                    </div>
+                </div> -->
+           <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Eligibility criteria icon - Admission requirements at Northern University" style="padding: 0px;">
+                                <div>
+                                    <h3 class="fs-5">Eligibility Criteria</h3>
+                                  <p class="desc">(Minimum 50% Marks in intermediate is required according to HEC) </p>
+                                    <div class="custom-list">
+                                        <p class="desc">FSC (Pre-Engineering, Pre-Medical), DAE, and ICS with Mathematics.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission procedure icon - Step-by-step admission process at Northern University" style="padding: 0px;" onerror="this.src='assets/img/icon/ADMISSION-FORM.svg';">
+                                <div>
+                                    <h3 class="fs-5">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc">•	Picture</p>
+                                                        <p class="desc">•	CNIC/B-Form</p>
+                                                        <p class="desc">•	Matric Result Card</p>
+                                                        <p class="desc">•	Intermediate Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue">2. Campus Visit</p>
+                                            <p class="desc">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Selection process icon - Final selection criteria for university admission" style="padding: 0px;" onerror="this.src='assets/img/icon/Merit-List.svg';">
+                                <div>
+                                    <h3 class="fs-5">Selection</h3>
+                                  <p class="desc">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+            
+            
+            
+ <div id="credit-hours" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Degree Requirements</h2>
+           <p class="desc" style="text-align: center;">
+            BSCS(Software Engineering) Program has 45 courses to earn 132 credit hours.
+            </p>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                        <tr class="table-head">
+                            <td>Areas</td>
+                            <td>Credit Hours</td>
+                            <td>Courses</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>Computing Core  </td>
+                            <td>46</td>
+                            <td>14</td>
+                        </tr>
+                        <tr>
+                            <td>Domain Core </td>
+                            <td>18</td>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <td>Domain Elective </td>
+                            <td>21</td>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <td>Mathematics & Supporting Courses </td>
+                            <td>12</td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>Elective Supporting Courses </td>
+                            <td>3</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>General Education Requirement </td>
+                            <td>32</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Total</strong></td>
+                            <td><strong>132</strong></td>
+                            <td><strong>45</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+         </div>
+
+
+
+
+<div class="container my-5">
+    <div id="hod-message" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">HoD Message</h1><br />
+
+        <p class="desc">Message From the Head, Department of Computer Science (Software Engineering)</p>
+
+        <div>
+            <p class="desc">
+                Welcome to the Department of Computer Science at Northern University Nowshera. In an era where software defines the modern world, our <strong>BSCS (Software Engineering)</strong> program is dedicated to producing professionals who can design, develop, and maintain complex systems with precision and innovation.
+            </p>
+            
+            <p class="desc">
+                Our curriculum is meticulously crafted to bridge the gap between academic theory and the rapidly changing software industry. By focusing on the full software development lifecycle—from requirements engineering and architecture to testing and deployment—we ensure our graduates are equipped to handle the demands of global tech markets.
+            </p>
+            
+            <p class="desc">
+                We believe in learning by doing. Our students are encouraged to engage in hands-on coding, collaborative projects, and research that solves real-world problems. With a strong emphasis on professional internships and industry-standard practices, we prepare our students to lead in the field of Software Engineering.
+            </p>
+            
+            <p class="desc">
+                I warmly invite you to join our academic community, where you can transform your passion for technology into a rewarding professional career in Software Engineering.
+            </p><br>
+
+            <p><strong class="blue fs-5">Muhammad Athar</strong></p>
+            <p class="desc">HoD, Department of Computer Science<br>Northern University Nowshera</p>
+        </div>
+    </div>
+</div>
+<div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <!-- <p class="desc" style="color: #3e4095;">BS Computer Science Program</p> -->
+
+    <!-- Responsive Table Wrapper -->
+    <div class="table-responsive">
+        <table class="table table-bordered main-table">
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Semester</th>
+                    <th>Academic Term</th>
+                    <th>Tuition Fee</th>
+                    <th>Admission Fee</th>
+                    <th>Extracurricular Fee</th>
+                    <th>Total Payable</th>
+                </tr>
+            </thead>
+            <tbody>
+              <tr>
+    <td rowspan="2" class="text-center align-middle">BSCS(Software Engineering)</td>
+    <td>1st Semester</td>
+    <td>Fall 2026</td>
+    <td>35,000</td>
+    <td>11,000</td>
+    <td>1000</td>
+    <td>47,000</td>
+</tr>
+     <tr>
+                    <td>2nd Semester</td>
+              <td style="white-space: normal; line-height: 1.4;">
+                 
+  Spring 2026<br>
+  
+</td>
+                    <td>38,500</td>
+                    <td>-</td>
+                    <td>1000</td>
+                    <td>39,500</td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+                <!-- <li>First semester includes one-time admission fee</li> -->
+                <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>
+                <!-- <li>Other charges include extracurricular activities fee</li> -->
+            </ul>
+        </p>
+    </div>
+</div>
+
+
+
+<div id="accreditation" class="content mt-3 bottom">
+    
+    <div>
+        <h2 class="title blue" id="main-head">Accreditation</h2>
+        
+        <p class="desc">
+                         The <strong>BSCS program </strong> is accredited by the <strong>National Computing Education Accreditation Council (NCEAC) </strong>.
+
+        </p>
+       <div class="mt-3 text-center">
+    <img src="assets/img/NCEAC.webp" alt="NCEAC Logo" style="max-width: 150px;">
+</div>
+    </div>
+</div>
+<div id="PLOs" class="content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Learning Outcomes</h2><br />
+
+            <p class="desc">Students will be able to:</p>
+                   
+                    <div>
+                        <p class="desc">• Gain strong programming skills to write efficient and reliable code in multiple languages.</p>
+                        <p class="desc">• Design, analyze, and implement algorithms to solve complex computing problems.</p>
+                        <p class="desc">• Develop, test, and maintain software applications that meet user needs.</p>
+                        <p class="desc">• Organize and manage data effectively through data structures.</p>
+                        <p class="desc">• Create, manage, and use databases for storing and retrieving information.</p>
+                        <p class="desc">• Understand how computer networks work and how to build and manage them.</p>
+                        <p class="desc">• Gain knowledge about cybersecurity to protect systems from threats and attacks.</p>
+                        <p class="desc">• Enhance critical thinking and problem-solving through textual analysis.</p>
+                        <p class="desc">• Build interactive websites and mobile apps.</p>
+                        <p class="desc">• Apply machine learning techniques to real-world problems.</p>
+                        <p class="desc">• Prepare for careers in teaching, publishing, or media.</p>
+                        <p class="desc">• Work effectively in teams on technical projects.</p>
+                        <p class="desc">• Plan, execute, and complete projects within set deadlines and budgets.</p>
+                        <p class="desc">• Communicate technical ideas clearly through written reports and presentations</p>
+                    </div>
+         </div>              
+            </ul>
+        </p>
+    </div>
+</div>
+
+         <div id="PLOs" class="content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Learning Outcomes</h2><br />
+            <p class="desc">The Associate Degree (AD) in English typically focuses on foundational skills in language, literature, and communication. The learning outcomes may include:
+            </p>
+            <br>                    
+                        <p class="desc"><strong>1. Language Proficiency: </strong> Develop strong reading, writing, speaking, and listening skills in English.</p>
+                        <p class="desc"><strong>2. Critical Thinking:  </strong> Analyze and interpret texts critically, identifying themes, arguments, and rhetorical strategies.</p>
+                        <p class="desc"><strong>3. Literary Knowledge:  </strong> Gain an understanding of key literary periods, genres, and major authors.</p>
+                        <p class="desc"><strong>4. Academic Writing:  </strong> Learn to write clear, well-structured essays and research papers with proper citations.</p>
+                        <p class="desc"><strong>5. Communication Skills: </strong>  Improve verbal and written communication for academic, professional, and creative purposes.</p>
+                        <p class="desc"><strong>6. Grammar & Linguistics:  </strong> Understand grammar, syntax, and basic linguistic concepts.</p>
+                        <p class="desc"><strong>7. Research Skills:  </strong> Develop the ability to conduct research and evaluate sources effectively.</p>
+                        <p class="desc"><strong>8. Cultural Awareness:  </strong> Recognize the role of literature and language in shaping cultural and social perspectives.</p>
+                        <p class="desc"><strong>9. Creativity & Expression:  </strong> Enhance creative and analytical expression through writing and discussion.</p>
+                        <p class="desc"><strong>10. Professional Preparedness:  </strong> Build skills applicable to teaching, media, content writing, and other career paths.</p>
+         </div>
+
+        <div id="4-year-timetable" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title blue" id="main-head">4 Year Plan</h1><br/>
+            <div id="4-year-plan-container">
+
+            </div>
+        </div>
+
+
+   <div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Academic Advising for BSCS(Software Engineering) Program</h2><br/>
+            <div class="mb-5">
+                <p>At Northern University,  we are dedicated to providing personalized academic advising to support students in the Bachelor of Science in Computer Science (Software Engineering)   program. Our mission is to guide students in achieving academic success and preparing for dynamic careers in the ever-evolving field of Computer Science.</p>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="mt-2">Roles of Academic Advisors</h3>
+                <p class="mb-4">Our academic advisors play a pivotal role in shaping the educational journey of our students:</p>
+                <div>
+                   <p class="desc"><strong>Course Planning:</strong> Advisors assist students in developing well-structured course schedules, ensuring timely completion of degree requirements while focusing on their interests in computer science.</p>
+
+                    <p class="desc"><strong>Goal Setting:</strong> Advisors help students establish clear academic and career objectives, aligning their coursework and extracurricular activities with their ambitions in this advancing field.</p>
+                    <p class="desc"><strong>Program Clarification: </strong> Advisors explain the curriculum, degree requirements, and academic policies, addressing students’ questions to ensure clarity and confidence in their academic path.</p>
+                    
+                    <p class="desc"><strong>Tracking Progress: </strong>Advisors monitor students' progress, addressing challenges proactively to keep them on track toward successful program completion.</p>
+
+                    <p class="desc"><strong>Resource Guidance: </strong> Advisors recommend workshops, tutorials, and study opportunities to strengthen students’ expertise in various computer science domains.</p>
+                    <p class="desc"><strong>Career Advising:   </strong> Advisors guide students in exploring career paths, securing internships, and preparing for life beyond academia.</p>
+                </div>
+            </div>
+
+
+            <div class="mb-5">
+                <h3 class="mt-2">Job Fair and Career Opportunities</h3>
+                <p class="mb-4">As students near graduation, Northern University hosts an Annual Job Fair to connect students with industry leaders and provide pathways to rewarding careers.</p>
+
+                <p class="mb-4">Key Features of the BSCS Job Fair:</p>
+                <div class="mb-5">
+                    <p class="desc"><strong>Industry Collaboration: </strong> Partnering with leading tech companies, Northern University offers job opportunities in fields like software development, data analysis, system architecture, and IT consulting.</p>
+
+                    <p class="desc"><strong>Interview Preparation: </strong> Students benefit from specialized sessions that focus on programming, algorithm design, and ethical considerations, ensuring they excel in technical interviews.</p>
+
+                    <p class="desc"><strong>Professional Networking: </strong> The job fair facilitates direct engagement with industry professionals, offering insights into the tech job market and building connections for future opportunities.</p>
+                    
+                    <p class="desc"><strong>Job Placement Support: </strong>Many students secure employment offers during the fair. Our career services team provides continued assistance even after graduation, ensuring a smooth transition into the workforce.</p>
+                </div>
+            </div>
+        </div>
+
+        
+
+
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h2 class="title blue">Facilities</h2>
+                <p class="mt-2">Northern University provides state-of-the-art facilities designed to foster a productive and engaging learning environment. With cutting-edge infrastructure and modern resources, the university supports students in achieving academic excellence and driving innovation.</p>
+
+                <h3 class="mt-4 fs-5">Campus Facilities</h3>
+                <p class="mt-2">The campus is equipped with spacious lecture halls and classrooms designed to create an interactive and comfortable learning experience. These spaces feature the latest audio-visual equipment, ensuring students benefit from high-quality instruction and the tools needed for effective discussions and presentations.</p>
+                 
+
+                <h3 class="mt-4 fs-5">Computer Labs</h3>
+                <p class="mt-2">Northern University boasts five computer labs, including four for teaching and one dedicated to research. These labs are equipped with powerful Intel multi-core systems, offering students access to advanced technology for programming, software development, data analysis, and other computing needs.</p>
+
+                <h3 class="mt-4 fs-5">Network Connectivity</h3>
+                <p class="mt-2">All facilities are interconnected through a fast and reliable network infrastructure. With high-speed Ethernet connections, students can collaborate efficiently, access online resources, and conduct research seamlessly.</p>
+        </div>
+
+    
+       <div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue">Final Year Projects & Research</h2>
+
+            <p class="desc">
+                Northern University’s Software Engineering program emphasizes the engineering of robust, scalable, and maintainable software systems through a rigorous application of the Software Development Life Cycle.
+            </p>
+
+            <h3 style="color: #3e4095; text-align: center;">Types of Projects</h3>
+            
+                <li><p class="desc"><strong>1. Product-Oriented Projects:</strong> Designing and deploying end-to-end software products that solve specific industrial or consumer needs.</p></li>
+                <li><p class="desc"><strong>2. Process-Oriented Research:</strong> Investigating software methodologies, such as Agile optimization, automated testing frameworks, and software quality metrics.</p></li>
+            
+
+            <h3 style="color: #3e4095; text-align: center;">Key Tracks</h3>
+            
+                <li><p class="desc"><strong>1. Enterprise Software Architectures:</strong> Building large-scale distributed systems using Microservices, Cloud-native architectures, and Service-Oriented Architecture (SOA).</p></li>
+                <li><p class="desc"><strong>2. Quality Assurance & Automated Testing:</strong> Developing frameworks for unit, integration, and stress testing to ensure software reliability and security.</p></li>
+                <li><p class="desc"><strong>3. DevOps & CI/CD Pipelines:</strong> Implementing automation in software deployment, containerization (Docker/Kubernetes), and infrastructure as code.</p></li>
+                <li><p class="desc"><strong>4. Human-Computer Interaction (HCI) & UX:</strong> Researching and designing user-centric interfaces based on cognitive psychology and usability engineering.</p></li>
+            
+
+            <h3 style="color: #3e4095; text-align: center;">Examples of FYPs</h3>
+            
+                <li><p class="desc"><strong>1. Microservices-Based E-Commerce Ecosystem:</strong> A scalable platform utilizing containerization and automated load balancing.</p></li>
+                <li><p class="desc"><strong>2. Automated Bug Tracking & Prediction Tool:</strong> A software management utility that uses historical data to identify potential points of failure in codebases.</p></li>
+                <li><p class="desc"><strong>3. Cross-Platform ERP System:</strong> A comprehensive Enterprise Resource Planning tool designed for multi-tenant cloud environments.</p></li>
+            
+        </div>
+</div>
+</div>
+
+    <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': 'transparent',
+                'color': 'white'
+            });
+    
+            // Delay before smooth scroll to the degree-desc content on page load
+            // setTimeout(function() {
+            //     $('html, body').animate({
+            //         scrollTop: $("#degree-desc").offset().top
+            //     }, {
+            //         duration: 300, // Adjusted duration
+            //         easing: 'swing'
+            //     });
+            // }, 500); // 500 milliseconds delay
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent !important',
+                    'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': 'transparent',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+       let currentOpenItem = null;
+            document.querySelectorAll('#faqAccordionSE .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Reset all buttons and panels first
+                    document.querySelectorAll('#faqAccordionSE .accordion-button').forEach(btn => {
+                        btn.classList.add('collapsed');
+                        btn.setAttribute('aria-expanded', 'false');
+                    });
+                    document.querySelectorAll('#faqAccordionSE .accordion-collapse').forEach(item => {
+                        item.classList.remove('show');
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        });
+    </script> -->
+
+
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+
+        function renderFourYearPlan() 
+{
+    // 1. Semester-wise structured main courses (Semesters 1-8)
+              const plan = [
+                {
+                    year: 'Year 1',
+                    semester: 'Semester 1',
+                    semNum: 1,
+                    total: '18',
+                    courses: [
+                        {sn: 1, code: 'ECS-111', pre: '-', title: 'QR-I (Discrete Structures)', domain: 'GER', credits: '3 (3-0)'},
+                        {sn: 2, code: 'HEN-111', pre: '-', title: 'Functional English', domain: 'GER', credits: '3 (3-0)'},
+                        {sn: 3, code: 'ECS-101', pre: '-', title: 'Application of Information & Communication Technologies', domain: 'GER', credits: '3 (2-3)'},
+                        {sn: 4, code: 'AMG-302', pre: '-', title: 'Social Sciences (Introduction to Management)', domain: 'GER', credits: '2 (2-0)'},
+                        {sn: 5, code: 'ECS-121', pre: '-', title: 'Programming Fundamentals', domain: 'Core', credits: '4 (3-3)'},
+                        {sn: 6, code: 'SMT-111', pre: '-', title: 'IDS-I (Calculus and Analytic Geometry)', domain: 'IDS', credits: '3 (3-0)'},
+                        {sn: 7, code: 'SMT-100', pre: '-', title: 'Pre-Calculus-I', domain: 'DEF', credits: '3 (3-0)'}
+                    ]
+                },
+                {
+                    semester: 'Semester 2',
+                    semNum: 2,
+                    total: '17',
+                    courses: [
+                        {sn: 1, code: 'SMT-221', pre: '-', title: 'QR-II (Probability & Statistics)', domain: 'GER', credits: '3 (3-0)'},
+                        {sn: 2, code: 'HPS-112', pre: '-', title: 'Pakistan Studies', domain: 'GER', credits: '2 (2-0)'},
+                        {sn: 3, code: 'HGE-212', pre: '-', title: 'Fehm-e-Quran-I', domain: 'GER', credits: '1 (0-3)'},
+                        {sn: 4, code: 'ECS-122', pre: 'ECS-121', title: 'Object Oriented Programming', domain: 'Core', credits: '4 (3-3)'},
+                        {sn: 5, code: 'ECS-151', pre: '-', title: 'Digital Logic Design', domain: 'Core', credits: '4 (3-3)'},
+                        {sn: 6, code: 'ECS-254', pre: '-', title: 'Natural Science (Applied Physics)', domain: 'GER', credits: '3 (2-3)'},
+                        {sn: 7, code: 'SMT-101', pre: '-', title: 'Pre-Calculus-II', domain: 'DEF', credits: '3 (3-0)'}
+                    ]
+                },
+                {
+                    year: 'Year 2',
+                    semester: 'Semester 3',
+                    semNum: 3,
+                    total: '18',
+                    courses: [
+                        {sn: 1, code: 'HEN-212', pre: 'HEN-111', title: 'Expository Writing', domain: 'GER', credits: '3 (3-0)'},
+                        {sn: 2, code: 'HGE-211', pre: '-', title: 'Islamic Studies / Ethics', domain: 'GER', credits: '2 (2-0)'},
+                        {sn: 3, code: 'HGE-212', pre: '-', title: 'Fehm-e-Quran-II', domain: 'GER', credits: '1 (0-3)'},
+                        {sn: 4, code: 'ECS-213', pre: 'ECS-122', title: 'Data Structures', domain: 'Core', credits: '4 (3-3)'},
+                        {sn: 5, code: 'ECS-141', pre: '-', title: 'Database Systems', domain: 'Core', credits: '4 (3-3)'},
+                        {sn: 6, code: 'ECS-356', pre: '-', title: 'Operating Systems', domain: 'Core', credits: '4 (3-3)'}
+                    ]
+                },
+                {
+                    semester: 'Semester 4',
+                    semNum: 4,
+                    total: '18',
+                    courses: [
+                        {sn: 1, code: 'HGE-422', pre: '-', title: 'Civics and Community Engagement', domain: 'GER', credits: '2 (2-0)'},
+                        {sn: 2, code: 'SMT-113', pre: 'SMT-111', title: 'IDS-II (Linear Algebra)', domain: 'IDS', credits: '3 (3-0)'},
+                        {sn: 3, code: 'HGE-421', pre: '-', title: 'Ideology and Constitution of Pakistan', domain: 'GER', credits: '2 (2-0)'},
+                        {sn: 4, code: 'HGE-423', pre: '-', title: 'Entrepreneurship', domain: 'GER', credits: '2 (2-0)'},
+                        {sn: 5, code: 'ECS-231', pre: '-', title: 'Software Engineering', domain: 'Core', credits: '3 (3-0)'},
+                        {sn: 6, code: 'ECS-252', pre: 'ECS-151', title: 'Computer Organization & Architecture', domain: 'Core', credits: '3 (2-3)'},
+                        {sn: 7, code: 'ECS-212', pre: '-', title: 'Theory of Automata', domain: 'Core', credits: '3 (3-0)'}
+                    ]
+                },
+                {
+                    year: 'Year 3',
+                    semester: 'Semester 5',
+                    semNum: 5,
+                    total: '18',
+                    courses: [
+                        {sn: 1, code: 'ECS-253', pre: '-', title: 'Computer Networks', domain: 'Core', credits: '3 (2-3)'},
+                        {sn: 2, code: 'ECS-261', pre: '-', title: 'Information Security', domain: 'Core', credits: '3 (2-3)'},
+                        {sn: 3, code: 'ECS-271', pre: '-', title: 'Artificial Intelligence', domain: 'Core', credits: '3 (2-3)'},
+                        {sn: 4, code: 'ECS-418', pre: 'ECS-213', title: 'Analysis of Algorithms', domain: 'Core', credits: '3 (3-0)'},
+                        {sn: 5, code: '-', pre: '-', title: 'IDS-III', domain: 'IDS', credits: '3 (3-0)'},
+                        {sn: 6, code: '-', pre: '-', title: 'IDS-IV', domain: 'IDS', credits: '3 (3-0)'}
+                    ]
+                },
+                {
+                    semester: 'Semester 6',
+                    semNum: 6,
+                    total: '15',
+                    courses: [
+                        {sn: 1, code: 'ECS-351', pre: '-', title: 'Cloud Computing', domain: 'Core', credits: '3 (2-3)'},
+                        {sn: 2, code: 'HGE-431', pre: '-', title: 'Arts & Humanities (Professional Practices)', domain: 'GER', credits: '2 (2-0)'},
+                        {sn: 3, code: 'ECS-XXX', pre: '-', title: 'Software Engineering Elective - I', domain: 'Elective', credits: '3'},
+                        {sn: 4, code: 'ECS-XXX', pre: '-', title: 'Software Engineering Elective - II', domain: 'Elective', credits: '3'},
+                        {sn: 5, code: 'ECS-XXX', pre: '-', title: 'Software Engineering Elective - III', domain: 'Elective', credits: '3'},
+                        {sn: 6, code: 'ECS-XXX', pre: '-', title: 'Software Engineering Elective - IV', domain: 'Elective', credits: '3'}
+                    ]
+                },
+                {
+                    year: 'Year 4',
+                    semester: 'Semester 7',
+                    semNum: 7,
+                    total: '17',
+                    courses: [
+                        {sn: 1, code: 'ECS-498', pre: '-', title: 'Final Year Project - I', domain: 'Capstone Project', credits: '2 (0-6)'},
+                        {sn: 2, code: 'ECS-XXX', pre: '-', title: 'Software Engineering Elective - V', domain: 'Elective', credits: '3'},
+                        {sn: 3, code: 'ECS-XXX', pre: '-', title: 'Software Engineering Elective - VI', domain: 'Elective', credits: '3'},
+                        {sn: 4, code: 'ECS-XXX', pre: '-', title: 'Software Engineering Elective - VII', domain: 'Elective', credits: '3'},
+                        {sn: 5, code: 'ECS-XXX', pre: '-', title: 'Software Engineering Elective - VIII', domain: 'Elective', credits: '3'},
+                        {sn: 6, code: 'ECS-496', pre: '-', title: 'Professional Certification', domain: 'Certification', credits: '3 (0-9)'}
+                    ]
+                },
+                {
+                    semester: 'Semester 8',
+                    semNum: 8,
+                    total: '7',
+                    courses: [
+                        {sn: 1, code: 'ECS-499', pre: 'ECS-498', title: 'Final Year Project - II', domain: 'Capstone Project', credits: '4 (0-12)'},
+                        {sn: 2, code: 'ECS-497', pre: '-', title: 'Field Experience', domain: 'Field Experience', credits: '3 (0-9)'}
+                    ]
+                }
+            ];
+
+    // 2. Separate List for Software Engineering Specialization Electives
+    const seElectives = [
+        {sn: 1, code: 'ECS-301', pre: '-', title: 'Software Requirement Engineering', domain: 'Elective', credits: '3 (3-0)'},
+        {sn: 2, code: 'ECS-302', pre: '-', title: 'Software Project Management', domain: 'Elective', credits: '3 (3-0)'},
+        {sn: 3, code: 'ECS-432', pre: '-', title: 'Software Testing & Quality Assurance', domain: 'Elective', credits: '3 (2-3)'},
+        {sn: 4, code: 'ECS-304', pre: '-', title: 'DevOps Principles and Practices', domain: 'Elective', credits: '3 (2-3)'},
+        {sn: 5, code: 'ECS-305', pre: '-', title: 'Software Re-Engineering', domain: 'Elective', credits: '3 (2-3)'},
+        {sn: 6, code: 'ECS-306', pre: '-', title: 'Software Design and Architecture', domain: 'Elective', credits: '3 (3-0)'},
+        {sn: 7, code: 'ECS-356', pre: '-', title: 'Parallel and Distributed Computing', domain: 'Elective', credits: '3 (2-3)'},
+        {sn: 8, code: 'ECS-308', pre: '-', title: 'Software Construction and Development', domain: 'Elective', credits: '3 (2-3)'},
+        {sn: 9, code: 'ECS-314', pre: '-', title: 'HCI & Computer Graphics', domain: 'Elective', credits: '3 (2-3)'},
+        {sn: 10, code: 'ECS-310', pre: '-', title: 'Formal Methods and Design', domain: 'Elective', credits: '3 (3-0)'},
+        {sn: 11, code: 'ECS-311', pre: '-', title: 'Cross-platform Application Development', domain: 'Elective', credits: '3 (3-0)'},
+        {sn: 12, code: 'ECS-312', pre: '-', title: 'Advanced Topics in Software Engineering', domain: 'Elective', credits: '3 (2-3)'},
+        {sn: 13, code: 'ECS-262', pre: '-', title: 'Machine Learning', domain: 'Elective', credits: '3 (2-3)'},
+        {sn: 14, code: 'ECS-314', pre: '-', title: 'Internet of Things and It’s Applications', domain: 'Elective', credits: '3 (2-3)'},
+        {sn: 15, code: 'ECS-315', pre: '-', title: 'Green Software Engineering', domain: 'Elective', credits: '3 (3-0)'}
+    ];
+
+    let html = '';
+
+    // Loop 1: Rendering Main 4-Year Plan (Semester Wise)
+    plan.forEach(item => {
+        html += '<div class="table-responsive">';
+        html += '<table class="table table-striped table-bordered text-center">';
+        
+        if (item.year) {
+            html += '<tr><td style="border: none;" colspan="7" class="text-center semester font-weight-bold">' + item.year + '</td></tr>';
+        }
+        
+        html += '<tr><td style="border: none;" colspan="7" class="text-center semester"><strong>' + item.semester + '</strong></td></tr>';
+        html += '<tr class="table-head font-weight-bold"><td>#</td><td>Sem #</td><td>Code</td><td>Pre-Reqs</td><td>Course Title</td><td>Domain</td><td>Cr Hr</td></tr>';
+        html += '<tbody class="table-body">';
+        
+        item.courses.forEach(course => {
+            html += '<tr>' +
+                '<td>' + course.sn + '</td>' +
+                '<td>' + item.semNum + '</td>' +
+                '<td>' + course.code + '</td>' +
+                '<td>' + course.pre + '</td>' +
+                '<td class="text-start">' + course.title + '</td>' +
+                '<td>' + course.domain + '</td>' +
+                '<td>' + course.credits + '</td>' +
+                '</tr>';
+        });
+        
+        html += '<tr><td colspan="6" class="text-end"></td><td><strong>Total = ' + item.total + '</strong></td></tr>';
+        html += '</tbody></table></div>';
+    });
+
+    // Loop 2: Rendering Specialization Electives - Software Engineering
+    html += '<div class="table-responsive">';
+    html += '<table class="table table-striped table-bordered text-center">';
+    html += '<tr><td colspan="7" class="text-start font-weight-bold"><b>Software Engineering</b></td></tr>';
+    html += '<tr class="table-head font-weight-bold"><td>#</td><td>Sem #</td><td>Code</td><td>Pre-Reqs</td><td>Course Title</td><td>Domain</td><td>Cr Hr</td></tr>';
+    html += '<tbody class="table-body">';
+
+    seElectives.forEach(course => {
+        html += '<tr>' +
+            '<td>' + course.sn + '</td>' +
+            '<td>-</td>' + // Sem # column output is empty/dash as it is listed standalone
+            '<td>' + course.code + '</td>' +
+            '<td>' + course.pre + '</td>' +
+            '<td class="text-start">' + course.title + '</td>' +
+            '<td>' + course.domain + '</td>' +
+            '<td>' + course.credits + '</td>' +
+            '</tr>';
+    });
+
+    html += '</tbody></table></div>';
+
+    // Output to Container
+    $('#4-year-plan-container').html(html);
+}
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            renderFourYearPlan();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': 'transparent',
+                'color': 'white'
+            });
+    
+            // Delay before smooth scroll to the degree-desc content on page load
+            // setTimeout(function() {
+            //     $('html, body').animate({
+            //         scrollTop: $("#degree-desc").offset().top
+            //     }, {
+            //         duration: 300, // Adjusted duration
+            //         easing: 'swing'
+            //     });
+            // }, 500); // 500 milliseconds delay
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent !important',
+                    'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': 'transparent',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+       let currentOpenItem = null;
+            document.querySelectorAll('#faqAccordionSE .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Reset all buttons and panels first
+                    document.querySelectorAll('#faqAccordionSE .accordion-button').forEach(btn => {
+                        btn.classList.add('collapsed');
+                        btn.setAttribute('aria-expanded', 'false');
+                    });
+                    document.querySelectorAll('#faqAccordionSE .accordion-collapse').forEach(item => {
+                        item.classList.remove('show');
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        });
+    </script>
+    
+</html>

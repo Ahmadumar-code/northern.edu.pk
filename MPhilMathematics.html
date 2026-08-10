@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            text-align: center;
+        } */
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2,
+        h3 {
+            text-align: center;
+            color: #333;
+        }
+
+        h4 {
+            margin-top: 20px;
+            color: #555;
+        }
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+        
+        .hec-hat-icon {
+        width: 50px;
+        height: auto;
+      }
+      .hec-hat-image img {
+        max-width: 380px;
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;}
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        .blue {
+          color: #3e4095 !important;
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+        }
+
+
+        @media (min-width: 768px) and (max-width: 991px){
+
+            #eng-container {
+                line-height: 1.6;
+                max-width: 700px;
+                margin: 0 auto;
+                padding: 30px;
+                background-color: white;
+            }
+            
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            .content {
+              margin-bottom: -150px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+
+            #main-head {
+                font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 14px !important;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-bottom: -150px;
+              /* margin-left: -46px;
+              width: 308px; */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .fixed-navbar {
+              border-bottom: 2px solid #3e4095;
+              position: fixed;
+              top: 0;
+              left: 0;
+              background-color: white;
+              padding: 10px 20px;
+              z-index: 1000;
+              margin-top: -30px;
+              margin-left: -30px;
+              width: 115% !important;
+            }
+            
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            #admin-sub-head {
+              font-size: 20px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+            }
+
+            .apply-para {
+              margin-left: -70px;
+            }
+
+            .apply-para-2 {
+              margin-top: 45px;
+            }
+
+            #admision-form {
+                margin-left: -70px;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            #text-center{
+                text-align: center;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width:  100%;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width:  100%;
+              margin-bottom: -150px;
+            }
+
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+        }   
+        
+        
+        @media (max-width: 400px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 335px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 330px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 380px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 17px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 327px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 318px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width:  100%) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 16px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 312px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -11px;
+              width: 310px;
+              margin-bottom: -150px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+        } 
+
+        @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width:  100%) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .carreer li{
+            list-style-type: disc !important;
+        }
+
+        .carreer-2 li{
+            list-style-type: disc !important;
+            margin-left: 20px;
+        }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+</head>
+<body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                
+                <img src="assets1/images/MPhil_Maths.webp" alt="MPhil Mathematics program - Advanced research in mathematical sciences at Northern University">
+
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">2 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">Thesis & Research</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    <div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Degree Description</h1>
+        <p class="desc">
+            The MPhil in Mathematics at Northern University, Nowshera is a rigorous, research-intensive program designed to advance knowledge in both theoretical and applied mathematics. This two-year program provides graduate students with a platform to deepen their understanding of complex mathematical concepts and techniques, fostering skills in critical analysis, high-level problem-solving, and innovative research. Students are trained to address both classical and contemporary problems across various mathematical fields, including pure mathematics, applied mathematics, computational mathematics, and mathematical modeling.
+        </p>
+        <p class="desc">
+            The curriculum covers core courses alongside specialized electives, allowing students to tailor their education to their academic and professional goals. Northern University is committed to providing a supportive environment for learning and discovery, offering access to advanced resources, research facilities, and guidance from experienced faculty. Graduates of the MPhil in Mathematics program are well-prepared for careers in academia, research, finance, data science, engineering, and technology, with the ability to make meaningful contributions to both scientific knowledge and practical applications.
+        </p>
+        <br/>
+
+        <div class="accordion" id="accordionMPhilMath">
+            
+            <!-- Question 1 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingOneMMath">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseOneMMath" aria-expanded="false" aria-controls="collapseOneMMath">
+                        What career paths can I pursue after an MPhil in Mathematics?
+                    </button>
+                </div>
+                <div id="collapseOneMMath" class="accordion-collapse collapse" aria-labelledby="headingOneMMath"
+                    >
+                    <div class="accordion-body">    
+                        <p class="desc">Graduates are exceptionally well-prepared for high-level careers in academia, professional research organizations, finance, and data science. The program also opens doors to advanced roles in engineering and technology sectors where innovative problem-solving is essential.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingTwoMMath">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseTwoMMath" aria-expanded="false" aria-controls="collapseTwoMMath">
+                        How long is the program and what does it focus on?
+                    </button>
+                </div>
+                <div id="collapseTwoMMath" class="accordion-collapse collapse" aria-labelledby="headingTwoMMath"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">This is a two-year research-intensive program. It focuses on deepening the understanding of complex mathematical concepts across pure, applied, and computational mathematics, while fostering innovative research skills.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingThreeMMath">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseThreeMMath" aria-expanded="false" aria-controls="collapseThreeMMath">
+                        Can I specialize in a specific area of Mathematics?
+                    </button>
+                </div>
+                <div id="collapseThreeMMath" class="accordion-collapse collapse" aria-labelledby="headingThreeMMath"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">Yes, the curriculum includes specialized electives alongside core courses. This allows students to tailor their academic journey according to their specific professional goals and research interests.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingFourMMath">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseFourMMath" aria-expanded="false" aria-controls="collapseFourMMath">
+                        What kind of research support does Northern University provide?
+                    </button>
+                </div>
+                <div id="collapseFourMMath" class="accordion-collapse collapse" aria-labelledby="headingFourMMath"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">Northern University provides a highly supportive environment with access to advanced resources, modern research facilities, and personalized mentorship from experienced faculty members.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="accordion-item">
+                <div class="accordion-header" id="headingFiveMMath">
+                    <button class="accordion-button collapsed" type="button" 
+                        data-bs-target="#collapseFiveMMath" aria-expanded="false" aria-controls="collapseFiveMMath">
+                        Does this program prepare students for a PhD?
+                    </button>
+                </div>
+                <div id="collapseFiveMMath" class="accordion-collapse collapse" aria-labelledby="headingFiveMMath"
+                    >
+                    <div class="accordion-body">
+                        <p class="desc">Absolutely. The MPhil is designed to develop the high-level critical analysis and research capabilities necessary for students who wish to pursue a PhD and make significant contributions to scientific knowledge.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+            <div class="container my-5">
+                <div id="hod-message" class="content" class="content mt-3 bottom">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">HoD Message</h2><br />
+
+                    <p class="desc">Welcome to the Department of Mathematics at Northern University</p>
+            
+                    <!-- <h3 style="font-size: 20px; text-align: left;color: #3e4095;" class="title">Demonstrate a robust command of diverse
+                        programming languages</h3> -->
+                    <div>
+                        <p class="desc">Where innovation meets inspiration, the Department of Mathematics at Northern University is committed to excellence in education, groundbreaking research, and fostering intellectual curiosity. Whether you're just beginning your mathematical journey or pursuing advanced studies, our programs are designed to challenge, inspire, and prepare you for success in a rapidly evolving world.
+                        </p><br>
+
+                        <p class="desc"><strong class="blue">Why Choose Mathematics at Northern University?</strong></p>
+
+                        <ul class="carreer">
+                            <li><p class="desc">Our programs combine rigorous theoretical foundations with practical, real-world applications.  With a blend of cutting-edge courses and hands-on learning, we equip students with the analytical and problem-solving    skills needed in diverse industries.</p></li>
+
+                            <li><p class="desc">Our faculty are internationally recognized for their contributions to mathematics, engaging in  pioneering research across fields like pure and applied mathematics, statistics, and computational mathematics.
+                            </p></li>
+
+                            <li><p class="desc">Provide plate-form through signing MOUs with leading degree awarding institutes of HEC recognized   institutions.</p></li>
+
+                            <li><p class="desc">Our students and research scholars contributed in numerous international exchange programs,    prestigious internships, and global conferences.</p></li>
+                        </ul>
+                         <br>
+
+
+                        <p class="desc"><strong class="blue">Research Areas of Excellence</strong></p>
+                        <p class="desc">Our department is know as a hub for innovative research, bridging theories and their applications. Key areas of expertise include:</p>
+
+                        <ul class="carreer">
+                            <li><p class="desc">Algebra, Number Theory, and Topology</p></li>
+                            <li> <p class="desc">Geometry and Mathematical Modeling</p></li>
+                            <li><p class="desc">Computational Mathematics and Data Science</p></li>
+                            <li><p class="desc">Applied Mathematics in Engineering and Machine Learning</p></li>
+                            <li><p class="desc">Machine Learning and Cyber Security </p></li>
+                            <li><p class="desc">Fluid Mechanics</p></li>
+                            <li> <p class="desc">Thermodynamics</p></li>
+                        </ul>
+                        <br>
+
+            
+                        <p class="desc"><strong class="blue">Student-Centered Opportunities</strong></p>
+                        <p class="desc">At Northern University, we go beyond the classroom to empower our students. Our vibrant community offers opportunities to, compete in national and international mathematics competitions, collaborate on impactful research projects, and Pursue internships and career paths in academia, technology, finance, and beyond.</p><br>
+
+
+                        <p class="desc"><strong class="blue">Join Our Dynamic Community</strong></p>
+                        <p class="desc">Discover a world of possibilities with the Department of Mathematics at Northern University! Whether you're a future student, researcher, or collaborator, we provide a platform for personal and professional growth. With a passion for innovation and excellence, we’re here to help you shape your future in mathematics.</p>
+                        <p class="desc">Explore our programs, connect with our faculty, and join a legacy of mathematical excellence. Your journey begins here.</p>
+                    </div>
+                </div>
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue" id="main-head">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Eligibility criteria icon - Admission requirements at Northern University">
+                                <div>
+                                     <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                                    <p class="desc apply-para apply-para-2">Applicants seeking admission to the MPhil Mathematics program at Northern University must meet the following requirements:</p>
+
+                                    <div class="custom-list">
+
+                                      <p class="desc apply-para apply-para-2"><strong class="blue">1.	Educational Background: </strong> Applicants should hold a Bachelor’s or Master’s degree in Mathematics or a closely related field (e.g., Applied Mathematics, Physics, Engineering) from a recognized institution.</p>
+
+                                      <p class="desc apply-para"><strong class="blue">2.	Minimum Academic Performance: </strong>A minimum of 50% marks, or a 2.0 CGPA in the previous degree program is required for admission consideration.</p>
+                                                                            <p class="desc apply-para"><strong class="blue"></strong>Passing marks in NTS/GAT/University Exam.</p>
+
+                                    </div>    
+                                </div>
+                            </div>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission procedure icon - Step-by-step admission process at Northern University">
+                                <div>
+                                    <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <h4 class="desc fw-bolder blue" id="apply-head">1. Online</h4>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc apply-para">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                        <p class="desc apply-para">•	Bachelors Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <h4 class="fw-bolder desc blue" id="apply-head">2. Campus Visit</h4>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Selection process icon - Final selection criteria for university admission">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Selection</h3>
+                                  <p class="desc apply-para apply-para-2">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                            <div>
+                  <div class="d-flex align-items-center mb-3">
+                    <img
+                      src="assets/img/icon/Hechat (2).webp"
+                      alt="HEC HAT notice icon"
+                      class="me-2 hec-hat-icon"
+                    />
+                    <h3 class="text-start fs-5 blue mb-0">
+                      HEC HAT admission notice
+                    </h3>
+                  </div>
+                  <div class="col-lg-8 mt-4 hec-hat-image">
+                    <img
+                      src="assets1/images/HEC HAT.webp"
+                      alt="Advanced research and literary studies - MPhil English program at Northern University"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+                        </div>
+                    </div>
+                </div>
+            
+         <div id="credit-hours" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Degree Requirements (Credit Hours)</h2>
+            <p class="desc mt-2">Nomenclature of the program: MPhil Mathematics</p>
+             <div>
+              <p  class="desc">i.	Minimum Duration: 02 Years</p>
+              <p class="desc">ii. Minimum No. of Semesters:	04</p>
+             </div>
+             <div class="table-responsive">
+            <table class="table table-bordered main-table">
+                <thead>
+                    <tr class="table-colored-row">
+                        <th class="table-col">Course work</th>
+                        <th class="table-col">Min No. of Courses</th>
+                        <th class="table-col">Min No. Credit Hours</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td class="table-col">i.	Core Courses (from list attached)</td>
+                        <td class="table-col">04</td>
+                        <td class="table-col">12</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">ii.	Elective Courses (from list attached)</td>
+                        <td class="table-col">04</td>
+                        <td class="table-col">12</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">2.	MPhil Thesis</td>
+                        <td class="table-col">01</td>
+                        <td class="table-col">06</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">3.	Total No. of Courses: 8</td>
+                        <td class="table-col"></td>
+                        <td class="table-col"></td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">4.	Total No. of Credit Hours: 30</td>
+                        <td class="table-col"></td>
+                        <td class="table-col"></td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+         </div>
+
+
+
+
+
+
+
+<div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <!-- <p class="desc" style="color: #3e4095;">MPhil Mathematics Program</p> -->
+
+    <!-- Responsive Table Wrapper -->
+    <div class="table-responsive">
+        <table class="table table-bordered main-table">
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Semester</th>
+                    <th>Academic Term</th>
+                    <th>Tuition Fee</th>
+                    <th>Admission Fee</th>
+                    <th>Extracurricular Fees</th>
+                    <th>Total Payable</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                   <td rowspan="2" class="text-center align-middle">MPhil Maths</td>
+                    <td>1st Semester</td>
+                    <td>Fall 2026</td>
+                    <td>66,000</td>
+                    <td>16,000</td>
+                    <td>1000</td>
+                    <td>83,000</td>
+                </tr>
+                <tr>
+                    <td>2nd-4th Semesters</td>
+                    <td>Spring 2026<br>
+                        Fall 2025<br>
+                        Spring 2025<br></td>
+                    <td>66,000</td>
+                    <td>-</td>
+                    <td>1000</td>
+                    <td>67,000</td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+                <!-- <li>First semester includes one-time admission fee</li> -->
+                <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>
+                <!-- <li>Other charges include extracurricular activities fee</li>
+                -->
+            </ul>
+        </p>
+    </div>
+</div>
+
+         <div id="PLOs" class="content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Learning Outcomes</h2><br />
+            <div>
+                
+                    <p class="desc">Upon completion of the MPhil Mathematics program, graduates will be able to:</p>
+                        <div>
+                            <p class="desc mt-4"><strong class="blue">Master Complex Mathematical Concepts: </strong></p>
+                            <p class="desc"> Demonstrate a deep understanding of advanced topics in pure and applied mathematics, including algebra, topology, functional analysis, and mathematical physics.</p>
+                        </div>
+
+                        <div>
+                            <p class="desc mt-4"><strong class="blue">Conduct Independent Research:  </strong></p> 
+                            <p class="desc">Design, conduct, and analyze original research projects that contribute to the mathematical field, demonstrating the ability to work independently with minimal supervision.</p>
+                        </div>
+                        
+                        <div>
+                            <p class="desc mt-4"><strong class="blue">Apply Mathematical Methods to Practical Problems:  </strong></p>
+                            <p class="desc"> Use mathematical techniques to solve real-world problems, particularly in fields such as engineering, finance, computer science, and data science.</p>
+                        </div>
+
+                        <div>
+                            <p class="desc mt-4"><strong class="blue">Critically Analyses Mathematical Literature:  </strong></p> 
+                            <p class="desc">Assess and synthesize mathematical research papers, identify research gaps, and apply relevant methodologies to their research.</p>
+                        </div>
+
+                        <div>
+                            <p class="desc mt-4"><strong class="blue">Demonstrate Proficiency in Mathematical Tools and Software:  </strong></p> 
+                            <p class="desc">Effectively utilize mathematical software and computational tools, such as MATLAB, Python, R, and Mathematica, for research and data analysis.</p>
+                        </div>
+
+                        <div>
+                            <p class="desc mt-4"><strong class="blue">Communicate Research Findings Effectively:  </strong></p>
+                            <p class="desc"> Present research findings clearly and professionally, both in written reports and oral presentations, adhering to academic and publication standards</p>
+                        </div>
+
+                        <div>
+                            <p class="desc mt-4"><strong class="blue">Adhere to Ethical Standards in Research  </strong></p>
+                            <p class="desc"> Practice academic integrity and uphold ethical standards in all aspects of research, from data collection and analysis to publication and collaboration.</p>
+                        </div>
+
+                        <p class="desc">The MPhil Mathematics program’s emphasis on these outcomes ensures that graduates possess the necessary skills to contribute to mathematical sciences and pursue advanced research or professional opportunities in various fields.</p>
+                               
+            </div>
+         </div>
+
+
+
+         <div id="4-year-timetable" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">2 Year Plan</h2><br/>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="6" class="text-center semester">First Year</td> 
+                        </tr>
+                        <tr>
+                            <td id="colspan" colspan="3" style="border: none;" class="text-center semester">First Semester</td> 
+                            <td id="colspan" colspan="3" style="border: none;" class="text-center semester">Second Semester</td>                           
+                        </tr> 
+                        <tr class="table-head">
+                            <td>Sr.#</td>
+                            <td>Course Title</td>
+                            <td>Credit Hrs.</td>
+                            <td>Sr.#</td>
+                            <td>Course Title</td>
+                            <td>Credit Hrs.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1.</td>
+                            <td>Core – 1</td>
+                            <td>3</td>
+                            <td>1.</td>
+                            <td>Core – 3</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>2.</td>
+                            <td>Core – 2</td>
+                            <td>3</td>
+                            <td>2.</td>
+                            <td>Core – 4</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>3.</td>
+                            <td>Elective – 1</td>
+                            <td>3</td>
+                            <td>3.</td>
+                            <td>Elective – 3</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>4.</td>
+                            <td>Elective – 2</td>
+                            <td>3</td>
+                            <td>4.</td>
+                            <td>Elective – 4</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Total</strong></td>
+                            <td></td>
+                            <td><strong>12</strong></td>
+                            <td></td>
+                            <td></td>
+                            <td><strong>12</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                        <tr class="table-head">
+                          <td id="colspan" colspan="6" class="text-center semester text-white">Second Year</td> 
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>MS Thesis</td>
+                            <td>6 Credit Hours</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="desc">List of core courses and optional courses are given below from the domains of Pure Mathematics and Applied Mathematics for the MS Mathematics program. University may add more courses to the list of core courses and elective courses, keeping in view the available human resources, with approval of Board of Studies of university as HEC guidelines.</p>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered"> 
+                  <tr class="table-head">
+                    <td>Sr.#</td>
+                    <td>Course Code</td>
+                    <td>Course Title</td>
+                    <td>Credit Hrs.</td>
+                  </tr>
+                        
+                    <tbody class="table-body text-center">
+                      <tr class="table-head">
+                          <td id="colspan" colspan="5" class="text-center semester">Core Course</td> 
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>SMT- 801</td>
+                            <td>Optimization Theory</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>SMT- 802</td>
+                            <td>Mathematical Techniques for Boundary Value Problems</td>
+                            <td>3(3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>SMT- 803</td>
+                            <td>Advanced Partial Differential Equations</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>SMT- 804</td>
+                            <td>Basics of the Theory of Fluids</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>SMT- 805</td>
+                            <td>Fixed Point Theory and Applications</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>SMT- 806</td>
+                            <td>Algebraic Topology</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>SMT- 807</td>
+                            <td>Advanced Functional Analysis</td>
+                            <td>3(3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>SMT- 808</td>
+                            <td>Applied Statistical Learning</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>SMT- 825</td>
+                            <td>MS Thesis (in 3rd  and 4th Semesters)</td>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <td id="colspan" colspan="5" class="text-center semester">Elective Courses (Pure Mathematics)</td>                           
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>SMT- 809</td>
+                            <td>Semigroup Theory</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>SMT- 810</td>
+                            <td>Lie Algebras</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>13</td>
+                            <td>SMT- 811</td>
+                            <td>Advanced Complex Analysis</td>
+                            <td>3(3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>14</td>
+                            <td>SMT- 812</td>
+                            <td>Advanced Topology</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>15</td>
+                            <td>SMT- 813</td>
+                            <td>Advanced Mathematical Analysis</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>16</td>
+                            <td>SMT- 814</td>
+                            <td>Measure Theory</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>17</td>
+                            <td>SMT- 815</td>
+                            <td>Field Extensions & Galois Theory</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>18</td>
+                            <td>SMT- 816</td>
+                            <td>Fuzzy Logic and Algebra</td>
+                            <td>3(3-0)</td>
+                        </tr>
+                        <tr>
+                            <td id="colspan" colspan="5" class="text-center semester">Elective Courses (Applied Mathematics)</td>                           
+                        </tr>
+                        <tr>
+                            <td>19</td>
+                            <td>SMT- 817</td>
+                            <td>Advanced Numerical Analysis</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>20</td>
+                            <td>SMT- 818</td>
+                            <td>Numerical Solution of Ordinary Differential Equations</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>21</td>
+                            <td>SMT- 819</td>
+                            <td>Numerical Solution of Partial Differential Equations</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>22</td>
+                            <td>SMT- 820</td>
+                            <td>Mathematical Analysis of Heat Transfer</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>23</td>
+                            <td>SMT- 821</td>
+                            <td>Non-Newtonian Fluid Mechanics</td>
+                            <td>3(3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>24</td>
+                            <td>SMT- 822</td>
+                            <td>Mathematical Models in Biomathematics</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>25</td>
+                            <td>SMT- 823</td>
+                            <td>Advanced Integral Equations</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                        <tr>
+                            <td>26</td>
+                            <td>SMT- 824</td>
+                            <td>Perturbation Methods</td>
+                            <td>3(3-0) </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+
+       
+        <div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Career Opportunities</h2><br/>
+            <div class="mb-5">
+              <p class="mb-4">Graduates of the MPhil Mathematics program are well-equipped to pursue diverse career paths across academia, research, industry, and government. Common career opportunities include:</p>
+              <div>
+                <div class="mt-4">
+                  <h3>Academia and Research:</h3>
+                  <p class="desc"> Graduates can pursue roles as lecturers, researchers, or professors in universities and research institutions, contributing to advancements in mathematical theory and applications.</p>
+                </div>
+
+                <div class="mt-4">
+                  <h3>Data Science and Analytics:</h3> 
+                  <p class="desc">With strong analytical and quantitative skills, graduates can work as data scientists, statisticians, or data analysts in industries like finance, healthcare, and technology, where they analyze data to derive insights and guide decision-making.</p>
+                </div>
+
+                <div class="mt-4">
+                    <h3>Quantitative Finance and Risk Analysis:</h3>
+                    <p class="desc">Mathematics graduates often find positions in quantitative finance, where they use mathematical modeling, probability, and statistics to assess financial risks and make investment decisions for banks, insurance companies, and investment firms.</p>
+                </div>
+
+                <div class="mt-4">
+                    <h3>Engineering and Technology:</h3>
+                    <p class="desc">Graduates with expertise in applied mathematics can contribute to technology and engineering firms, working in areas such as cryptography, artificial intelligence, machine learning, and algorithm development.</p>
+                </div>
+                
+                <div class="mt-4">
+                    <h3>Government and Public Policy:</h3>
+                    <p class="desc">Mathematics graduates can play vital roles in government agencies and think tanks, where they use quantitative analysis to address public policy challenges, such as healthcare, environmental management, and infrastructure planning.</p>
+                </div>
+
+                <div class="mt-4">
+                    <h3>Scientific and Medical Research:</h3>
+                    <p class="desc"> In scientific research, mathematicians contribute to fields such as physics, biology, and medical research, where they develop mathematical models to simulate and study complex systems.</p>
+                </div>
+              </div>   
+
+              <p class="mb-4">The diverse career paths available to MPhil Mathematics graduates reflect the program’s emphasis on both theoretical knowledge and practical applications, ensuring that graduates are well-prepared to make significant contributions across sectors.</p>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="mt-2 text-start ps-3 text-center">Academic Advising and Mentorship</h3>
+                <p class="mb-4">Northern University is committed to providing strong academic advising and mentorship to MPhil Mathematics students:</p>
+                <div>
+                    <div class="mt-4">
+                        <h3>Individualised Academic Support:</h3>
+                        <p class="desc">Each student is assigned a dedicated academic advisor who helps them navigate course selections, plan research projects, and explore academic and career development opportunities.</p>
+                    </div>
+
+                    <div class="mt-4">
+                        <h3>Research Guidance and Supervision:</p>
+                        <p class="desc"> Faculty members provide expert guidance throughout the research process, from topic selection to methodology and analysis, ensuring students are well-supported in their scholarly work.</p>
+                    </div>
+
+                    <div class="mt-4">
+                        <h3>Career and Professional Development:</h3>
+                        <p class="desc">Advisors work closely with students to explore career options, prepare for post-graduation opportunities, and build networks within academic and industry settings.</p>
+                    </div>
+
+                    <div class="mt-4">
+                        <h3>Resources and Workshops:</h3>
+                        <p class="desc">Northern University organizes workshops, seminars, and guest lectures, giving students access to resources, insights, and mentorship from leading figures in the field of mathematics.</p>
+                    </div>
+                </div>
+
+                <p class="mb-4">This robust support system helps students achieve their academic goals, excel in research, and make a smooth transition to professional or doctoral pursuits.</p>
+            </div>
+        </div>
+
+        <!--<div id="facilities" class="content mt-3 bottom">-->
+        <!--    <div class="empty"></div>-->
+        <!--        <h2 class="title blue" id="main-head">Facilities</h2>-->
+        <!--    <p class="mt-2">Northern University provides MPhil Mathematics students with access to state-of-the-art resources and facilities:</p>-->
+        
+        <!--    <h3 class="desc mt-4"><strong class="blue">Research Labs and Computing Facilities:</strong> </h3>-->
+        <!--    <p class="mt-2">Fully equipped labs with high-performance computing resources allow students to engage in simulations, data analysis, and mathematical modeling.</p>-->
+        
+        <!--    <h3 class=" desc mt-4"><strong class blue>Library and Online Journals:</strong> </h3>-->
+        <!--    <p class="mt-2">A well-stocked library provides access to an extensive collection of academic journals, research papers, and books in mathematics, supporting students in their research and coursework.</p>-->
+        
+        <!--    <h3 class=" desc mt-4"><strong class="blue">Funding and Financial Assistance:</strong> </h3>-->
+        <!--    <p class="mt-2">Scholarships, fellowships, and research grants are available for eligible students, ensuring that financial considerations do not hinder academic pursuits.</p>-->
+
+        <!--    <h3 class=" desc mt-4"><strong class="blue">Professional Development Resources:</strong> </h3>-->
+        <!--    <p class="mt-2">Career counseling, interview preparation, and resume-building workshops help students prepare for future employment and academic opportunities.</p>-->
+
+        <!--    <p class="mt-2">These facilities and resources ensure that students in the MPhil Mathematics program have the tools they need for comprehensive learning and research excellence.</p>-->
+        <!--</div>-->
+        
+        
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h2 class="title blue" id="main-head">Facilities</h2><br>
+            <p class="mt-2 desc">Northern University provides MPhil Mathematics students with access to state-of-the-art resources and facilities:</p>
+
+            <p class="desc mt-4"><strong class="blue">Research Labs and Computing Facilities: </strong></p>
+            <p class="desc">Fully equipped labs with high-performance computing resources allow students to engage in simulations, data analysis, and mathematical modeling.</p>
+
+            <p class="desc mt-4"><strong class="blue">Library and Online Journals: </strong></p>
+            <p class="desc">A well-stocked library provides access to an extensive collection of academic journals, research papers, and books in mathematics, supporting students in their research and coursework.</p>
+
+            <p class="desc mt-4"><strong class="blue">Funding and Financial Assistance: </strong></p>
+            <p class="desc">Scholarships, fellowships, and research grants are available for eligible students, ensuring that financial considerations do not hinder academic pursuits.</p>
+
+            <p class="desc mt-4"><strong class="blue">Professional Development Resources: </strong></p>
+            <p class="desc">Career counseling, interview preparation, and resume-building workshops help students prepare for future employment and academic opportunities.</p>
+
+           
+            <p class="desc">These facilities and resources ensure that students in the MPhil Mathematics program have the tools they need for comprehensive learning and research excellence.</p>
+        </div>
+
+
+
+
+        <div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Thesis or Research</h2>
+
+            <p class="mb-5 desc">
+                The Thesis and Research component of the MPhil in Mathematics is the pinnacle of the program, offering students the chance to engage in original research that contributes to the field of mathematics. This critical stage of the program involves several key aspects:
+            </p>
+
+            <div>
+                <div class="mt-4">            
+                    <h3 class="blue text-start">Research Topic Selection and Proposal Development:</h3>
+                    <p class="desc">In consultation with their advisors, students select a thesis topic based on their interests and current research trends in mathematics. They then develop a detailed research proposal that outlines their objectives, methodology, and anticipated contributions to the field.</p>
+                </div>
+                <div class="mt-4">
+                    <h3 class="blue text-start">Methodology and Data Collection:</h3>
+                    <p class="desc">Students apply advanced mathematical methods and research techniques to explore their chosen topic. Depending on their area of focus, students may use theoretical analysis, mathematical modeling, simulations, or experimental data collection as part of their methodology.</p>
+                </div>
+                <div class="mt-4">
+                    <h3 class="blue text-start">Thesis Writing and Documentation:</h3>
+                    <p class="desc">The thesis process involves extensive writing, where students document their research journey, explain their methodologies, and present findings clearly and concisely. This process includes continuous feedback and revisions in collaboration with faculty advisors.</p>
+                </div>
+                <div class="mt-4">
+                    <h3 class="blue text-start">Oral Defense and Presentation:</h3>
+                    <p class="desc"> Upon completion of their thesis, students present and defend their research before a panel of faculty members and peers. The defense assesses their understanding of the topic, ability to articulate findings, and contributions to mathematical knowledge.</p>
+                </div>
+                <div class="mt-4">
+                    <h3 class="blue text-start">Publication and Research Contributions:</h3>
+                    <p class="desc"> High-quality theses are encouraged for publication in peer-reviewed academic journals. This opportunity helps students establish themselves in the academic community and share their contributions with a wider audience.</p>
+                </div>
+            </divul>
+            <br/>
+
+             <p class="mb-5 desc">
+                The thesis and research component of the MPhil Mathematics program is designed to empower students to conduct innovative research, build expertise in a specialized area, and lay the foundation for future academic or industry roles.
+            </p>
+        </div>
+</div>
+</div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+   <script>
+  (function(){
+    const acc = document.getElementById('nuAccordion');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+      if(expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    }
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      const btn = item.querySelector('.nu-acc-button');
+      const panel = item.querySelector('.nu-acc-panel');
+
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other !== item){
+            other.setAttribute('aria-expanded','false');
+            const b = other.querySelector('.nu-acc-button');
+            const p = other.querySelector('.nu-acc-panel');
+            b.setAttribute('aria-expanded','false');
+            setMaxHeight(p,false);
+          }
+        });
+      }
+
+      item.setAttribute('aria-expanded', String(!isOpen));
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      setMaxHeight(panel, !isOpen);
+    }
+
+    // Init
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const panel = item.querySelector('.nu-acc-panel');
+      setMaxHeight(panel, false);
+      // Enable keyboard: Enter/Space
+      const btn = item.querySelector('.nu-acc-button');
+      btn.addEventListener('click', ()=>toggleItem(item));
+      btn.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          toggleItem(item);
+        }
+      });
+    });
+
+    // Optional: open from hash (#nu-panel-3)
+    const hash = location.hash && document.querySelector(location.hash);
+    if(hash && hash.classList.contains('nu-acc-panel')){
+      const item = hash.closest('.nu-acc-item');
+      toggleItem(item);
+      setTimeout(()=>hash.scrollIntoView({behavior:'smooth', block:'start'}), 100);
+    }
+
+    // Recalculate height if content size changes (e.g., fonts/images)
+    window.addEventListener('resize', ()=>{
+      acc.querySelectorAll('.nu-acc-item[aria-expanded="true"] .nu-acc-panel').forEach(p=>{
+        setMaxHeight(p,true);
+      });
+    });
+  })();
+</script>
+ <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#3e4095',
+                'color': 'white'
+            });
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                    'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#3e4095',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+            
+          let currentOpenItem = null;
+            document.querySelectorAll('#accordionMPhilMath .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Reset all accordion buttons and panels
+                    document.querySelectorAll('#accordionMPhilMath .accordion-button').forEach(btn => {
+                        btn.classList.add('collapsed');
+                        btn.setAttribute('aria-expanded', 'false');
+                    });
+                    document.querySelectorAll('#accordionMPhilMath .accordion-collapse').forEach(item => {
+                        item.classList.remove('show');
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+                    });
+    </script>
+    
+</body>
+
+</html>

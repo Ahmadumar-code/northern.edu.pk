@@ -1,0 +1,1639 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        h4 {
+            text-align: center;
+        }
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2,
+        h3 {
+            text-align: center;
+            color: #333;
+        }
+
+        h4 {
+            margin-top: 20px;
+            color: #555;
+        }
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+        }
+
+        @media (max-width: 448px) {
+        .fixed-navbar {
+          border-bottom: 2px solid #3e4095;
+          position: fixed;
+          top: 0;
+          left: 0;
+          background-color: white;
+          padding: 10px 20px;
+          z-index: 1000;
+          margin-top: -30px;
+          margin-left: -30px;
+          width: 115% !important;
+        }
+    }
+
+
+    @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width:  100%) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+</head>
+<body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+
+    <div class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <!--<h3>Software Engineering</h3>-->
+                <img src="assets1/images/nur.webp" alt="BS Computer Science (BSCS) program - Learn programming, AI, and software development at Northern University">
+
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <!-- <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li> -->
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">4 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="accreditation">Accreditation</li>
+                          <li class="list-group-item" id="program-list" type="button" data-target="Teaching-hospital">Teaching Hospital</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+       
+           
+
+      <div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content">
+        <div class="empty"></div>
+        <h1 class="title" style="font-size: 36px;">Degree Description</h1>
+                <p class="desc">The Bachelor of Science in Nursing (BSN) at Northern University, Nowshera is a 
+                    comprehensive four-year undergraduate degree program designed to equip students with essential 
+                    knowledge, clinical competencies, and professional values needed for a successful nursing career. 
+                    This program integrates a strong foundation in nursing science, behavioral and social sciences, and 
+                    humanities with extensive hands-on clinical training across diverse healthcare settings.</p> 
+
+                <p class="desc">Graduates of the BSN program will be prepared to provide safe, ethical,
+                     and evidence-based patient-centered care, advocate for health promotion and disease prevention, 
+                     and lead improvements in healthcare delivery. The curriculum is aligned with national standards 
+                     set by the Pakistan Nursing Council (PNC) and Higher Education Commission (HEC), while also 
+                     incorporating global best practices to enable our graduates to pursue licensure and practice 
+                     both within Pakistan and internationally.</p> 
+        
+        <br/>
+        <div class="accordion" id="faqAccordionNursing">
+            <!-- Question 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOneNursing">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseOneNursing">
+                        What is the main goal of the BSN program?
+                    </button>
+                </h2>
+                <div id="collapseOneNursing" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        The program aims to equip students with the essential knowledge, clinical competencies, and professional values needed for a successful nursing career.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwoNursing">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseTwoNursing">
+                        What areas of study are integrated into the nursing curriculum?
+                    </button>
+                </h2>
+                <div id="collapseTwoNursing" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        It integrates a strong foundation in nursing science, behavioral and social sciences, and humanities with extensive clinical training.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThreeNursing">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseThreeNursing">
+                        How are graduates prepared for patient care?
+                    </button>
+                </h2>
+                <div id="collapseThreeNursing" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Graduates are trained to provide safe, ethical, and evidence-based patient-centered care, focusing on health promotion and disease prevention.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourNursing">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseFourNursing">
+                        Is the program affiliated with the Pakistan Nursing Council (PNC)?
+                    </button>
+                </h2>
+                <div id="collapseFourNursing" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Yes, the curriculum is fully aligned with national standards set by the PNC and the Higher Education Commission (HEC).
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFiveNursing">
+                    <button class="accordion-button collapsed" type="button"  data-bs-target="#collapseFiveNursing">
+                        Are there opportunities to practice abroad after this degree?
+                    </button>
+                </h2>
+                <div id="collapseFiveNursing" class="accordion-collapse collapse" >
+                    <div class="accordion-body">
+                        Yes, the incorporation of global best practices allows graduates to pursue licensure and professional practice internationally.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container my-5">
+    <div id="hod-message" class="content mt-3 bottom">
+        <div class="empty"></div>
+        <h2 class="title blue" id="main-head">HoD Message</h2><br />
+
+        <!-- YEH CIRCLE IMAGE SECTION ADD KAREIN -->
+        <div class="text-center mb-4">
+            <img src="assets/img/faculty/nursing1.webp" alt="Head of Department - Nursing Department Northern University" 
+                 class="rounded-circle shadow" style="width: 200px; height: 200px; object-fit: cover; border: 4px solid #3e4095;">
+        </div>
+
+        <p class="desc text-center"><strong>Message From the Head, Department of Nursing Northern University</strong></p>
+
+        <div>
+            <p class="desc">As the Head of the Department of Nursing at Northern University, Nowshera, it is my privilege to welcome you to a department that is committed to academic excellence, professional integrity, and compassionate service.
+            </p>
+            <p class="desc">Our BS Nursing program is meticulously designed to nurture not only clinical proficiency but also the ethical and humanistic values that define nursing as a noble profession. We take pride in our experienced faculty, modern laboratories, and strong clinical affiliations, which together create a dynamic environment for student learning and growth.
+            </p>
+            <p class="desc">At Northern University, we aim to produce graduates who are competent, confident, and committed to making a positive impact on individuals, families, and communities. We foster critical thinking, leadership, and research skills that prepare our students to meet the challenges of modern healthcare systems in Pakistan and beyond.
+            </p>
+            <p class="desc">I warmly invite you to become part of our academic family and begin a meaningful journey in one of the most rewarding and respected professions in the world.
+            </p><br>
+
+            <div class="text-center">
+                <p><strong class="blue fs-5">Sana Ullah</strong></p>
+                <p class="desc">Head Department of Nursing, Northern University</p>
+            </div>
+        </div>
+    </div>
+</div>            <div class="container my-5">
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue" id="main-head">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Eligibility criteria icon - Admission requirements at Northern University">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                                  <p class="desc apply-para apply-para-2">The applicant pursuing admission in BS Nursing must: </p>
+                                    <div class="custom-list">
+                                        <p class="desc apply-para">a.	Complete HSSC/A-levels/Equivalent (12 years of schooling) in Pre-Medical Group with minimum of 50% marks</p>
+                                        <p class="desc apply-para">b.	Age Limit: 14 - 35 years</p>
+                                        <p class="desc apply-para">c.	Northern University conducts a GAT/Entry Test before admission.</p>
+
+                                        <p class="desc apply-para">d.	Later, the admission committee will do scrutiny of the document and will have an interview with candidates. If the committee is satisfied that the applicant’s knowledge of the primary area is sufficient for admission in BS Nursing, admission will be granted.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission procedure icon - Step-by-step admission process at Northern University">
+                                <div>
+                                    <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue" id="apply-head">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc apply-para">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue" id="apply-head">2. Campus Visit</p>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Selection process icon - Final selection criteria for university admission">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Selection</h3>
+                                  <p class="desc apply-para apply-para-2">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-lg-12 mt-3 bottom">
+    <div id="Teaching-hospital" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Teaching Hospital</h1>
+
+        <!-- Hospital Logo -->
+        <div class="text-center mb-3">
+            <img src="assets/img/all-img/image.webp" alt="Qazi Hussain Ahmad Medical Complex Logo" style="max-width: 200px;">
+        </div>
+
+        <!-- Hospital Name -->
+        <h2 class="title blue text-center">Qazi Hussain Ahmad Medical Complex (QHAMC), Nowshera</h2>
+
+        <!-- Hospital Images -->
+        <div class="row mt-4 mb-4">
+            <div class="col-md-6">
+                <img src="assets/img/all-img/building.webp" alt="QHAMC Building" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-6">
+                <img src="assets/img/all-img/facility.webp" alt="QHAMC Clinical Facilities" class="img-fluid rounded shadow">
+            </div>
+        </div>
+
+        <p class="desc"> <strong>Qazi Hussain Ahmad Medical Complex (QHAMC)</strong> is a modern tertiary care hospital located in Nowshera, Khyber Pakhtunkhwa. It serves as the primary clinical training site for BS Nursing students from the <strong>Department of Nursing</strong> at Northern University. The hospital is well-equipped with advanced medical facilities, state-of-the-art diagnostic labs, and specialized departments, providing an ideal environment for nursing students to gain practical, real-world experience. </p> <p class="desc"> QHAMC offers a wide range of healthcare services across departments including Medical, Surgical, Pediatrics, Obstetrics & Gynecology, Orthopedics, ENT, ICU, Emergency, and Community Health. With a capacity of over 500 beds and a highly trained healthcare team, the hospital ensures that nursing students are exposed to diverse clinical scenarios essential for their professional development. </p> <p class="desc"> During their clinical rotations, BS Nursing students engage in direct patient care under the guidance of experienced nurses and doctors. They learn essential nursing skills such as patient assessment, medication administration, infection control, documentation, and ethical care practices. This hands-on training strengthens their clinical competence, builds confidence, and prepares them to become skilled, compassionate, and community-oriented nursing professionals. </p>
+    </div>
+</div>
+
+                               <div id="accreditation" class="content mt-3 bottom">
+    
+    <div>
+        <h2 class="title blue" id="main-head">Accreditation</h2>
+        
+        <p class="desc">
+            The <strong>BS Nursing</strong> program is accredited by the <strong>Pakistan Nursing & Midwifery Council (PNMC)</strong>.
+        </p>
+       <div class="mt-3 text-center">
+    <img src="assets/img/PNMC.webp" alt="AHPC Logo" style="max-width: 150px;">
+</div>
+    </div>
+</div>
+       
+
+         <div id="credit-hours" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title">Degree Requirements</h1>
+           <p class="desc" style="text-align: center;">
+            <!-- BSCS Program has 45 courses to earn 132 credit hours. -->
+            </p>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                        <!-- <tr>
+                            <div style="text-align: center;">
+                                <h5 class="table-col" style="color: #3e4095; margin-top: 0;">Computing Core (46/130) 14 Courses</h5>
+                           
+                            </div>
+                               
+                        </tr> -->
+                        <tr class="table-head">
+                            <td>Areas</td>
+                            <td>Courses</td>
+                            <td>Credit Hours</td>
+                            
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>General (GE) </td>
+                            <td>13</td>
+                            <td>32</td>
+                        </tr>
+                        <tr>
+                            <td>General (GE-NS) </td>
+                            <td>1</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td>General (GE-AH) </td>
+                            <td>1</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td>Major </td>
+                            <td>23</td>
+                            <td>82</td>
+                        </tr>
+                        <tr>
+                            <td>Interdisciplinary Courses (ID) </td>
+                            <td>6</td>
+                            <td>15</td>
+                        </tr>
+                        <tr>
+                            <td>Clinical Practicum (CP) </td>
+                            <td>1</td>
+                            <td>4</td>
+                        </tr>
+                       <tr>
+                        <td colspan="3">Bachelor of Science in Nursing-BSN-137 Credit Hours (45 Courses)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+         </div>
+
+<div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <!-- <p class="desc" style="color: #3e4095;">BS Nursing Program</p> -->
+
+    <!-- Responsive Table Wrapper -->
+    <div class="table-responsive">
+        <table class="table table-bordered main-table">
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Semester</th>
+                    <th>Academic Term</th>
+                    <th>Tuition Fee</th>
+                    <th>Admission Fee</th>
+                    <th>Extracurricular Fees</th>
+                    <th>Total Payable</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                  <td rowspan="4" style="vertical-align: middle; text-align: center;">BS Nursing</td>
+                   <td>1st Semester</td>
+                   <td>Fall 2026</td>
+                   <td>111,000</td>
+                   <td>35,000</td>
+                   <td>1000</td>
+                   <td>147,000</td>
+                </tr>
+                 
+                <tr>
+                      
+                    <td>3rd Semester</td>
+                    <td>Fall 2025</td>
+                    <td>109,000</td>
+                    <td>-</td>
+                    <td>1000</td>
+                    <td>110,000</td>
+                </tr>
+                   <td>4th Semester</td>
+                    <td>Spring 2025</td>
+                    <td>99,000</td>
+                    <td>-</td>
+                    <td>1000</td>
+                    <td>100,000</td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+              
+                <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>
+             
+              
+              
+            </ul>
+        </p>
+    </div>
+</div>
+
+         <div id="fee-structure-content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title" id="main-head">Fee Structure</h1>
+            <p class="desc" style="color: #3e4095;">Fees Payable at the Time of Admission:</p>
+        
+            <!-- Responsive Table Wrapper -->
+            <div class="table-responsive">
+                <table class="table table-bordered main-table">
+                    <tbody>
+                        <tr class="table-row">
+                            <td class="table-col"><strong>Admission Fee (one-time payable)</strong></td>
+                            <td class="table-col"><strong>10,000/-</strong></td>
+                        </tr>
+                        <tr class="table-row">
+                            <td class="table-col"><strong>Tuition Fee Per Semester</strong></td>
+                            <td class="table-col"><strong>30,250/-</strong></td>
+                        </tr>
+                        <tr class="table-row">
+                            <td class="table-col"><strong>Total</strong></td>
+                            <td class="table-col"><strong>40,250/-</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+         <div id="PLOs" class="content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title">Learning Outcomes</h1><br />
+
+            <p class="desc">Students will be able to:</p>
+                    <!-- <h3 style="font-size: 20px; text-align: left;color: #3e4095;" class="title">Demonstrate a robust command of diverse
+                        programming languages</h3> -->
+                    <div>
+                        <p class="desc">• Gain strong programming skills to write efficient and reliable code in multiple languages.</p>
+                        <p class="desc">• Design, analyze, and implement algorithms to solve complex computing problems.</p>
+                        <p class="desc">• Develop, test, and maintain software applications that meet user needs.</p>
+                        <p class="desc">• Organize and manage data effectively through data structures.</p>
+                        <p class="desc">• Create, manage, and use databases for storing and retrieving information.</p>
+                        <p class="desc">• Understand how computer networks work and how to build and manage them.</p>
+                        <p class="desc">• Gain knowledge about cybersecurity to protect systems from threats and attacks.</p>
+                        <p class="desc">• Enhance critical thinking and problem-solving through textual analysis.</p>
+                        <p class="desc">• Build interactive websites and mobile apps.</p>
+                        <p class="desc">• Apply machine learning techniques to real-world problems.</p>
+                        <p class="desc">• Prepare for careers in teaching, publishing, or media.</p>
+                        <p class="desc">• Work effectively in teams on technical projects.</p>
+                        <p class="desc">• Plan, execute, and complete projects within set deadlines and budgets.</p>
+                        <p class="desc">• Communicate technical ideas clearly through written reports and presentations</p>
+                    </div>
+         </div>
+
+
+
+         <div id="4-year-timetable" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">4 Year Plan</h2><br/>
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover table-striped">
+                  
+               <tr>
+                 <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 1</td> 
+               </tr>
+               <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 1</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.</td>
+                    <td>Course</td>
+                    <td>Course Code</td>
+                    <td>Theory</td>
+                    <td>Clinical</td>
+                    <td>Skills/Lab</td>
+                    <td>Credits</td>
+                </tr>
+                <tbody class="text-center table-body">
+                    <tr>
+                        <td>1</td>
+                        <td>Microbiology</td>
+                        <td>SNR-101</td>
+                        <td>1.5</td>
+                        <td>-</td>
+                        <td>0.5</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Biochemistry</td>
+                        <td>SNR-102</td>
+                        <td>1.5</td>
+                        <td>-</td>
+                        <td>0.5</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Functional English</td>
+                        <td>HEN-111</td>
+                        <td>3</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Fundamentals of Nursing–I</td>
+                        <td>SNR-103</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>1</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Anatomy & Physiology-I</td>
+                        <td>SNR-104</td>
+                        <td>2.5</td>
+                        <td>-</td>
+                        <td>0.5</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Applied Information and Communication Technology</td>
+                        <td>ECS-101</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>1</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td id="colspan" colspan="7">Total Credits = (16)</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover table-striped">
+              
+               <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 2</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.</td>
+                    <td>Course</td>
+                    <td>Course Code</td>
+                    <td>Theory</td>
+                    <td>Clinical</td>
+                    <td>Skills/Lab</td>
+                    <td>Credits</td>
+                </tr>
+                <tbody class="text-center table-body">
+                    <tr>
+                        <td>1</td>
+                        <td>Fundamentals of Nursing-II</td>
+                        <td>SNR-105</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                       <td>Communication Skills</td>
+                        <td>HEN-215</td>
+                        <td>3</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Anatomy & Physiology-II</td>
+                        <td>SNR-106</td>
+                        <td>2.5</td>
+                        <td>-</td>
+                        <td>0.5</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                         <td>Applied Nutrition</td>
+                        <td>SNR-107</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                         <td>Theoretical Basis of Nursing</td>
+                        <td>SNR-108</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                   
+                    <tr>
+                        <td>6</td>
+                        <td>Islamic Studies / Ethics</td>
+                        <td>HGE-211</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                        <tr>
+                        <td>7</td>
+                        <td>Ideology and Constitution of Pakistan</td>
+                        <td>HGE-421</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td id="colspan" colspan="7">Total Credits = (18)</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover table-striped">
+                  
+               <tr>
+                 <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 2</td> 
+               </tr>
+               <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 3</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.</td>
+                    <td>Course</td>
+                    <td>Course Code</td>
+                    <td>Theory</td>
+                    <td>Clinical</td>
+                    <td>Skills/Lab</td>
+                    <td>Credits</td>
+                </tr>
+                <tbody class="text-center table-body">
+                    <tr>
+                        <td>1</td>
+                        <td>Introduction to Statistics (QR I)</td>
+                        <td>SMT-116</td>
+                        <td>3</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Clinical Pharmacology and  Drug Administration–I</td>
+                        <td>SNR-201</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Medical Surgical Nursing–I (Field Experience)</td>
+                        <td>SNR-202</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>1</td>
+                        <td>7</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Health Assessment-I</td>
+                        <td>SNR-203</td>
+                        <td>1</td>
+                        <td>-</td>
+                        <td>1</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Pathophysiology-I</td>
+                        <td>SNR-204</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>1</td>
+                        <td>3</td>
+                    </tr>
+                   
+                   
+                    <tr>
+                        <td id="colspan" colspan="7">Total Credits = (17)</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover table-striped">
+                  
+               <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 4</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.</td>
+                    <td>Course</td>
+                    <td>Course Code</td>
+                    <td>Theory</td>
+                    <td>Clinical</td>
+                    <td>Skills/Lab</td>
+                    <td>Credits</td>
+                </tr>
+                <tbody class="text-center table-body">
+                    <tr>
+                        <td>1</td>
+                        <td>Applied Psychology</td>
+                        <td>SPY-250</td>
+                        <td>3</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Medical Surgical Nursing-II</td>
+                        <td>SNR-205</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>1</td>
+                        <td>7</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Health Assessment-II</td>
+                        <td>SNR-206</td>
+                        <td>1</td>
+                        <td>-</td>
+                        <td>1</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Pathophysiology-II</td>
+                        <td>SNR-207</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Clinical Pharmacology and Drug Administration-II</td>
+                        <td>SNR-208</td>
+                       <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Professional Ethics for Nurses</td>
+                        <td>SNR-209</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                 
+                    <tr>
+                        <td id="colspan" colspan="7">Total Credits = (18)</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover table-striped">
+                  
+               <tr>
+                 <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 3</td> 
+               </tr>
+               <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 5</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.</td>
+                    <td>Course</td>
+                    <td>Course Code</td>
+                    <td>Theory</td>
+                    <td>Clinical</td>
+                    <td>Skills/Lab</td>
+                    <td>Credits</td>
+                </tr>
+                <tbody class="text-center table-body">
+                    <tr>
+                        <td>1</td>
+                        <td>Civics and Community Engagement</td>
+                        <td>HGE-422</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Paediatric Health Nursing</td>
+                        <td>SNR-301</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>1</td>
+                        <td>7</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Maternal, Neonatal and Child Health Nursing</td>
+                        <td>SNR-302</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Epidemiology</td>
+                        <td>SNR-303</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Infectious Diseases</td>
+                        <td>SNR-304</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Pakistan Studies</td>
+                        <td>HPS-112</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td id="colspan" colspan="7">Total Credits = (18)</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover table-striped">
+               
+               <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 6</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.</td>
+                    <td>Course</td>
+                    <td>Course Code</td>
+                    <td>Theory</td>
+                    <td>Clinical</td>
+                    <td>Skills/Lab</td>
+                    <td>Credits</td>
+                </tr>
+                <tbody class="text-center table-body">
+                    <tr>
+                        <td>1</td>
+                        <td>Principles of Teaching & Learning</td>
+                        <td>HED-305</td>
+                        <td>3</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Public Health Nursing</td>
+                        <td>SNR-306</td>
+                        <td>2</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Mental Health Nursing</td>
+                        <td>SNR-307</td>
+                        <td>3</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Introduction to Biostatistics (QR II)</td>
+                        <td>SMT-117</td>
+                        <td>3</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Culture, Health & Society</td>
+                        <td>SNR-309</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                
+                    <tr>
+                        <td id="colspan" colspan="7">Total Credits = (18)</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover table-striped">
+                  
+               <tr>
+                 <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 4</td> 
+               </tr>
+               <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 7</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.</td>
+                    <td>Course</td>
+                    <td>Course Code</td>
+                    <td>Theory</td>
+                    <td>Clinical</td>
+                    <td>Skills/Lab</td>
+                    <td>Credits</td>
+                </tr>
+                <tbody class="text-center table-body">
+                    <tr>
+                        <td>1</td>
+                        <td>Leadership & Management</td>
+                        <td>SNR-401</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Critical Care Nursing</td>
+                        <td>SNR-402</td>
+                        <td>2</td>
+                        <td>4</td>
+                        <td>1</td>
+                        <td>7</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Introduction to Nursing Research</td>
+                        <td>SNR-403</td>
+                        <td>3</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Entrepreneurship</td>
+                        <td>SNR-404</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Elective-I</td>
+                        <td>SNR-404</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                  
+                   
+                    <tr>
+                        <td id="colspan" colspan="7">Total Credits = (17)</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover table-striped">
+               
+               <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 8</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>Sr.</td>
+                    <td>Course</td>
+                    <td>Course Code</td>
+                    <td>Theory</td>
+                    <td>Clinical</td>
+                    <td>Skills/Lab</td>
+                    <td>Credits</td>
+                </tr>
+                <tbody class="text-center table-body">
+                    <tr>
+                        <td>1</td>
+                        <td>Geriatric Nursing</td>
+                        <td>SAM-405</td>
+                        <td>1.5</td>
+                        <td>1.5</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Trends and Issues in Health Care</td>
+                        <td>SNR-406</td>
+                        <td>2</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Expository Writing</td>
+                        <td>HEN-212</td>
+                        <td>3</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Elective-II</td>
+                        <td>SNR-407</td>
+                        <td>-</td>
+                        <td>4</td>
+                        <td>-</td>
+                        <td>4</td>
+                    </tr>
+                  
+                    <tr>
+                        <td id="colspan" colspan="7">Total Credits = (15)</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+        </div>
+
+
+
+
+       
+        <div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title">Academic Advising for BS Nursing Program</h1><br/>
+            
+
+            <div class="mb-5">
+                <h3 class="mt-2">Academic Advising</h3>
+                <p class="mb-4">Each nursing student is assigned a dedicated academic advisor from the department faculty. The advisor's role includes:</p>
+                <div>
+                   <p  class="desc">• Assisting in academic planning and course selection.</p>
+
+                    <p class="desc">• Guiding clinical placement and professional development.</p>
+                    <p class="desc">• Supporting students in managing academic difficulties.</p>
+                    
+                    <p class="desc">• Mentoring students on research and career aspirations.</p>
+
+                    <p class="desc">• Serving as a primary contact for academic and administrative issues.</p>
+                  
+                </div>
+            </div>
+
+
+            <div class="mb-5">
+                <h3 class="mt-2">Career Opportunities After BSN</h3>
+                <p class="mb-4">Graduates of the BSN program from Northern University, Nowshera will be well-positioned for a variety of roles, including:</p>
+
+                
+                <div class="mb-5">
+                    <p class="desc"><strong>Registered Nurse (RN)</strong> in public and private hospitals (medical, surgical, ICU, ER, OT, pediatrics, OB/GYN).</p>
+
+                    <p class="desc"><strong>Community Health Nurse</strong> in public health programs, NGOs, and outreach clinics.</p>
+
+                    <p class="desc"><strong>School Health Nurse</strong> in educational and preventive care settings.</p>
+                    
+                    <p class="desc"><strong>Clinical Nurse Specialist</strong> after post-basic training or certification.</p>
+
+                    <p class="desc"><strong>Nursing Educator / Instructor</strong> in nursing colleges and universities.</p>
+
+                    <p class="desc"><strong>Research Assistant / Coordinator</strong> in health projects or academic institutions.</p>
+
+                    <p class="desc"><strong>Healthcare Administrator</strong> in hospital quality management or nursing leadership (with advanced education).</p>
+
+                    <p class="desc"><strong>International Opportunities</strong> in countries like the UK, USA, Canada, Australia, and Gulf States (after passing relevant licensing exams).</p>
+
+                    <p class="desc"><strong>Higher Education</strong> including MSN, MPH, or PhD programs for specialization and academic advancement.</p>
+
+
+
+                </div>
+
+                <p class="mb-4">The department also offers career counseling sessions, workshops, and mock interviews to help students transition confidently into the workforce.</p>
+
+            </div>
+        </div>
+
+
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h1 class="title">Facilities</h1>
+                <p class="mt-2">The Department of Nursing at Northern University, Nowshera provides a student-centered learning environment equipped with modern resources:</p>
+
+                <h5 class="mt-4">Nursing Skills Lab</h5>
+                <p class="mt-2">Fully equipped with high and low-fidelity manikins, hospital beds, IV trainers, injection arms, and clinical simulation kits.</p>
+                 
+
+                <h5 class="mt-4">Anatomy & Physiology Lab</h5>
+                <p class="mt-2">Features human anatomical models, skeletons, and charts to support understanding of human body structure and function.</p>
+
+                <h5 class="mt-4">Science Labs</h5>
+                <p class="mt-2">Well-equipped microbiology and biochemistry labs for foundational sciences essential to nursing practice.</p>
+
+                <h5 class="mt-4">Computer Lab & E-Library</h5>
+                <p class="mt-2">Internet-enabled access to nursing e-resources, journals, and software for academic research and virtual simulations.</p>
+
+                <h5 class="mt-4">Classrooms & Lecture Halls</h5>
+                <p class="mt-2">Multimedia-equipped learning spaces designed for interactive lectures, group work, and digital presentations.</p>
+
+                <h5 class="mt-4">Affiliated Clinical Sites</h5>
+                <p class="mt-2">Clinical rotations take place at Qazi Hussain Ahmad Medical Complex Nowshera, a partnered hospital in medical, surgical, pediatric, psychiatric, obstetric, and community health areas.</p>
+
+                <h5 class="mt-4">Auditorium / Seminar Rooms</h5>
+                <p class="mt-2">Facilities for academic seminars, guest lectures, symposiums, and research presentations.</p>
+
+                <h5 class="mt-4">Student Common Room & Cafeteria</h5>
+                <p class="mt-2">Comfortable on-campus amenities for study, rest, and recreation.</p>
+
+                <h5 class="mt-4">Transportation (If applicable)</h5>
+                <p class="mt-2">Transportation may be provided for students attending clinical rotations in off-campus facilities.</p>
+        </div>
+
+        <div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h1 class="title">Final Year Projects & Research</h1>
+            <p class="desc">
+                   Research is an essential component of our BSN curriculum at Northern University. In the final year, students conduct a supervised Final Year Project (FYP) which enables them to:
+            </p>
+            
+            <div>
+              <p  class="desc">•    Identify and explore relevant clinical or community-based nursing issues.</p>
+              <p  class="desc">•	Develop a research proposal with clear objectives and methodology.</p>
+              <p  class="desc">•	Collect and analyze data using appropriate research tools.</p>
+              <p  class="desc">•	Interpret results and suggest evidence-based recommendations.</p> 
+              <p  class="desc">•	Present their findings in written and oral formats during academic conferences or departmental events.</p>   
+            </div>
+            <br>
+            <p class="desc">
+                   Faculty members are engaged in various research domains including:
+            </p>
+            <div>
+              <p  class="desc">•  Maternal and Child Health</p>
+              <p  class="desc">•  Community Health Nursing</p>
+              <p  class="desc">•  Mental Health and Psychiatric Nursing</p>
+              <p  class="desc">•  Nursing Education and Leadership</p> 
+                 
+            </div>
+
+            <p class="desc">
+                   Students may also participate in faculty-led research and present their work at national and international forums.
+            </p>
+            
+            
+        </div>
+</div>
+</div>
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+   <script>
+  (function(){
+    const acc = document.getElementById('nuAccordion');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+      if(expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    }
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      const btn = item.querySelector('.nu-acc-button');
+      const panel = item.querySelector('.nu-acc-panel');
+
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other !== item){
+            other.setAttribute('aria-expanded','false');
+            const b = other.querySelector('.nu-acc-button');
+            const p = other.querySelector('.nu-acc-panel');
+            b.setAttribute('aria-expanded','false');
+            setMaxHeight(p,false);
+          }
+        });
+      }
+
+      item.setAttribute('aria-expanded', String(!isOpen));
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      setMaxHeight(panel, !isOpen);
+    }
+
+    // Init
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const panel = item.querySelector('.nu-acc-panel');
+      setMaxHeight(panel, false);
+      // Enable keyboard: Enter/Space
+      const btn = item.querySelector('.nu-acc-button');
+      btn.addEventListener('click', ()=>toggleItem(item));
+      btn.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          toggleItem(item);
+        }
+      });
+    });
+
+    // Optional: open from hash (#nu-panel-3)
+    const hash = location.hash && document.querySelector(location.hash);
+    if(hash && hash.classList.contains('nu-acc-panel')){
+      const item = hash.closest('.nu-acc-item');
+      toggleItem(item);
+      setTimeout(()=>hash.scrollIntoView({behavior:'smooth', block:'start'}), 100);
+    }
+
+    // Recalculate height if content size changes (e.g., fonts/images)
+    window.addEventListener('resize', ()=>{
+      acc.querySelectorAll('.nu-acc-item[aria-expanded="true"] .nu-acc-panel').forEach(p=>{
+        setMaxHeight(p,true);
+      });
+    });
+  })();
+</script>
+ <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#3e4095',
+                'color': 'white'
+            });
+    
+            // Delay before smooth scroll to the degree-desc content on page load
+            // setTimeout(function() {
+            //     $('html, body').animate({
+            //         scrollTop: $("#degree-desc").offset().top
+            //     }, {
+            //         duration: 300, // Adjusted duration
+            //         easing: 'swing'
+            //     });
+            // }, 500); // 500 milliseconds delay
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                    'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#3e4095',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+            
+       let currentOpenItem = null;
+            document.querySelectorAll('#faqAccordionNursing .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Reset all buttons and panels first
+                    document.querySelectorAll('#faqAccordionNursing .accordion-button').forEach(btn => {
+                        btn.classList.add('collapsed');
+                        btn.setAttribute('aria-expanded', 'false');
+                    });
+                    document.querySelectorAll('#faqAccordionNursing .accordion-collapse').forEach(item => {
+                        item.classList.remove('show');
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        });
+    </script>
+    
+    
+    
+
+    
+
+</html>

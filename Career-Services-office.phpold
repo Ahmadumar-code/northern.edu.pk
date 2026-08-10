@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+
+    <meta name="description" content="Career Services at Northern University">
+    <title>Career Services | Northern University</title>
+
+    <link rel=icon href="assets/img/about/Whitelogo.webp" sizes="30x30" type="image/png">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+
+    <style>
+        .list-group-item.active {
+            border-color: transparent;
+        }
+
+        .list-group-item {
+            cursor: pointer;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .content h2,
+        .content h4 {
+            text-align: center;
+            color: #3E4095;
+        }
+
+        .content p {
+            text-align: justify;
+            color: black;
+            margin-top: 1em;
+            font-size: 16px;
+        }
+
+        .info-table-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        #program-list {
+            border-bottom: 2px solid #3E4095 !important;
+            padding: 10px !important;
+            margin-bottom: 10px !important;
+            font-size: large !important;
+            font-weight: 600 !important;
+        }
+
+        #program-list.active {
+            color: #fff !important;
+            background-color: #3E4095 !important;
+        }
+
+        .image-container.linkages img {
+            width: 100%;
+            max-height: 560px;
+            height: auto;
+            object-fit: contain;
+            display: block;
+            border-radius: 10px;
+        }
+
+        .info-table {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px 14px;
+            /* bottom: #3E4095; */
+            /* border-bottom-width: 2px;
+            border-bottom-style: solid; */
+        }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            border-top: 6px solid #3E4095;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        #program-list {
+            border-bottom: 2px solid #3E4095;
+            padding: 10px;
+            margin-bottom: 10px;
+            font-size: large;
+
+        }
+
+        .activity-images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            align-items: stretch;
+            margin-top: 20px;
+        }
+
+        .activity-images>div {
+            overflow: hidden;
+            height: 560px;
+            width: 100%;
+        }
+
+        .activity-images img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="fixed-navbar1">
+        <?php include 'navbar.php'; ?>
+    </div>
+
+    <div class="section best-deal career">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-heading services"><br>
+                        <center>
+                            <h3>Career Services</h3>
+                        </center>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade show active" role="tabpanel">
+                <div class="row">
+                    <div class="col-lg-8 mt-4">
+                        <div class="image-container linkages">
+                            <img src="assets1/images/careerss.webp" alt="img">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 mt-4">
+                        <div class="info-table programs-info-table">
+                            <ul class="info-table-list">
+                                <li class="list-group-item" id="program-list" data-target="intro">Introduction</li>
+                                <li class="list-group-item" id="program-list" data-target="mission">Mission</li>
+                                <li class="list-group-item" id="program-list" data-target="vision">Vision</li>
+                                <li class="list-group-item" id="program-list" data-target="activities">Activities</li>
+                                <li class="list-group-item" id="program-list" data-target="moUs">MoUs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INTRODUCTION Content -->
+                <div id="intro" class="content col-lg-12">
+                    <h2>Introduction</h2>
+                    <p>The Career Services and Job Placement Office at Northern University Nowshera, KPK is dedicated to empowering students with professional skills, industry exposure, and career guidance necessary to succeed in today's competitive world. The office serves as a bridge between academia and industry by providing career counseling, internship opportunities, job placement support, and professional development programs that enhance students' employability and personal growth. With a strong focus on innovation, leadership, and lifelong learning, the office aims to prepare graduates to become confident professionals and responsible contributors to society. Special emphasis is placed on the empowerment of female students by creating equal opportunities, promoting career confidence, and encouraging their active participation in professional and leadership roles across diverse sectors.</p>
+                </div>
+
+                <!-- MISSION Content  -->
+                <div id="mission" class="content col-lg-12">
+                    <h2><strong>Mission</strong></h2>
+                    <p>The mission of the Career Services and Job Placement Office at Northern University Nowshera, KPK is to support and guide students in achieving their academic and professional aspirations through quality career counseling, industry engagement, skill development, internships, and employment opportunities. The office is dedicated to fostering a culture of professionalism, innovation, and continuous learning that enables students to become competent, ethical, and career-ready graduates. It also strives to promote inclusivity and equal career opportunities by empowering female students with the confidence, resources, and professional exposure needed to excel as future leaders and contributors to society.</p>
+                </div>
+
+                <!-- VISION Content -->
+                <div id="vision" class="content col-lg-12">
+                    <h2><strong>Vision</strong></h2>
+                    <p>The Career Services and Job Placement Office at Northern University Nowshera, KPK is committed to empowering students with the professional skills, industry exposure, and career guidance necessary to succeed in today's competitive world. The office serves as a bridge between academia and industry by providing career counseling, internship opportunities, job placement support, and professional development programs that enhance students' employability and personal growth. With a strong focus on innovation, leadership, and lifelong learning, the office aims to prepare graduates to become confident professionals and responsible contributors to society. Special emphasis is placed on the empowerment of female students by creating equal opportunities, promoting career confidence, and encouraging their active participation in professional and leadership roles across diverse sectors.</p>
+                </div>
+
+                <!-- ACTIVITIES Content  -->
+                <div id="activities" class="content col-lg-12">
+                    <center>
+                        <h2><strong>DLSEI Coursera Event for BS Students</strong></h2>
+                    </center>
+                    <p>Career Services Office organised a session for BS students on Coursera under DLSEI Cohort 3.0, an initiative by the Higher Education Commission (Pakistan), offering free access to premium courses and internationally recognised certifications.</p>
+                    <div class="activity-images">
+                        <div>
+                            <img src="assets1/images/DLSEI/activities.webp" alt="Activities 1">
+                        </div>
+                        <div>
+                            <img src="assets1/images/DLSEI/activities1.webp" alt="Activities 2">
+                        </div>
+                    </div>
+
+                    <center>
+                        <h2 style="margin-top: 90px;"><strong>DLSEI Coursera Event for Graduates Students</strong></h2>
+                    </center>
+
+                    <p>Career Services Office organised a seminar for MPhil & PhD students on Coursera under DLSEI Cohort 3.0, an initiative by the Higher Education Commission (Pakistan). The program offers free access to premium courses and internationally recognised certifications to strengthen academic and professional profiles.</p>
+                    <div class="activity-images">
+                        <div>
+                            <img src="assets1/images/DLSEI/DLSEI12.webp" alt="Activities 1">
+                        </div>
+                        <div>
+                            <img src="assets1/images/DLSEI/DLSEI16.webp" alt="Activities 2">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MoUs Content  -->
+                <div id="moUs" class="content col-lg-12">
+                    <h2><strong>MoUs signing with Skills Sphere</strong></h2>
+                    <div class="activity-images">
+                        <div>
+                            <img src="assets1/images/DLSEI/skill.webp" alt="MoU 1">
+                        </div>
+                        <div>
+                            <img src="assets1/images/DLSEI/skills.webp" alt="MoU 2">
+                        </div>
+                    </div>
+
+                    <h2 style="margin-top: 30px;"><strong>MoUs signing with Fonzo Technologies</strong></h2>
+                    <div class="activity-images">
+                        <div>
+                            <img src="assets1/images/DLSEI/Fonzo.webp" alt="MoU 1">
+                        </div>
+                        <div>
+                            <img src="assets1/images/DLSEI/Fonzo1.webp" alt="MoU 2">
+                        </div>
+                    </div>
+
+                    <h2 style="margin-top: 30px;"><strong>MoUs signing with Software Synergy Solution</strong></h2>
+                    <div class="activity-images">
+                        <div>
+                            <img src="assets1/images/DLSEI/SSS.webp" alt="MoU 1">
+                        </div>
+                        <div>
+                            <img src="assets1/images/DLSEI/SSS1.webp" alt="MoU 2">
+                        </div>
+                    </div>
+                    <h2 style="margin-top: 30px;"><strong>MoUs signing with ScholarBee</strong></h2>
+                    <div class="activity-images">
+                        <div>
+                            <img src="assets1/images/DLSEI/Scholar.webp" alt="MoU 1">
+                        </div>
+                        <div>
+                            <img src="assets1/images/DLSEI/Scholar1.webp" alt="MoU 2">
+                        </div>
+                    </div>
+                    <h2 style="margin-top: 30px;"><strong>MoUs signing with WebPro</strong></h2>
+                    <div class="activity-images">
+                        <div>
+                            <img src="assets1/images/DLSEI/webpro.webp" alt="MoU 1">
+                        </div>
+                        <div>
+                            <img src="assets1/images/DLSEI/webpro1.webp" alt="MoU 2">
+                        </div>
+                    </div>
+
+                    <h2 style="margin-top: 30px;"><strong>MoUs signing with Guideway Software</strong></h2>
+                    <div class="activity-images">
+                        <div>
+                            <img src="assets1/images/DLSEI/guide.webp" alt="MoU 1">
+                        </div>
+                        <div>
+                            <img src="assets1/images/DLSEI/guide1.webp" alt="MoU 2">
+                        </div>
+
+                    </div>
+                    <h2 style="margin-top: 30px;"><strong>MoUs signing with Pie Tech</strong></h2>
+                    <div class="activity-images">
+                        <div>
+                            <img src="assets1/images/DLSEI/pietech.webp" alt="MoU 1">
+                        </div>
+                        <div>
+                            <img src="assets1/images/DLSEI/pietech1.webp" alt="MoU 2">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <?php include 'footer.php'; ?>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+
+        $(document).ready(function() {
+            hideLoader();
+
+            // Hide all content initially
+            $(".content").hide();
+
+            // Show initial content (intro) by default
+            $("#intro").show();
+
+            // Activate the list item corresponding to #intro by default
+            $("ul li[data-target='intro']").addClass('active').css({
+                'background-color': '#3E4095',
+                'color': 'white'
+            });
+
+            // Smooth scroll to intro on page load
+            setTimeout(function() {
+                $('html, body').animate({
+                    scrollTop: $("#intro").offset().top - 100
+                }, 500);
+            }, 300);
+
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+
+                // Remove active class from all list items
+                $("ul li").removeClass('active').css({
+                    'background-color': 'transparent',
+                    'color': '#3E4095'
+                });
+
+                // Activate the clicked list item
+                $(this).addClass('active').css({
+                    'background-color': '#3E4095',
+                    'color': 'white'
+                });
+
+                // Hide all content
+                $(".content").hide();
+
+                // Show the selected content
+                $("#" + targetId).show();
+
+                // Smooth scroll to the selected content
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top - 100
+                    }, 500);
+                }, 100);
+
+                return false;
+            });
+        });
+    </script>
+</body>
+
+</html>

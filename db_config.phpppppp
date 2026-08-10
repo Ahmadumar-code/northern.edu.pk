@@ -1,0 +1,229 @@
+<?php
+// Database configuration
+define('DB_HOST', 'localhost');
+define('DB_USER', 'root'); // Change to your database username
+define('DB_PASS', ''); // Change to your database password
+define('DB_NAME', 'northern_university');
+
+// Create connection
+$conn = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
+
+// Check connection
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+// Set charset
+$conn->set_charset("utf8mb4");
+
+// Function to sanitize input
+function sanitize_input($data)
+{
+    global $conn;
+    $data = trim($data);
+    $data = stripslashes($data);
+    $data = htmlspecialchars($data);
+    return $conn->real_escape_string($data);
+}
+
+// Function to get all departments
+function get_departments()
+{
+    global $conn;
+    $sql = "SELECT * FROM departments ORDER BY display_order ASC";
+    $result = $conn->query($sql);
+    return $result;
+}
+
+// Function to get team members by department
+function get_team_members_by_department($department_id = null)
+{
+    global $conn;
+    if ($department_id) {
+        $sql = "SELECT * FROM team_members WHERE department_id = ? AND is_active = 1 ORDER BY display_order ASC";
+        $stmt = $conn->prepare($sql);
+        $stmt->bind_param("i", $department_id);
+        $stmt->execute();
+        return $stmt->get_result();
+    } else {
+        $sql = "SELECT tm.*, d.name as department_name 
+                FROM team_members tm 
+                LEFT JOIN departments d ON tm.department_id = d.id 
+                WHERE tm.is_active = 1 
+                ORDER BY d.display_order ASC, tm.display_order ASC";
+        return $conn->query($sql);
+    }
+}
+
+// Function to get single team member
+function get_team_member($id)
+{
+    global $conn;
+    $sql = "SELECT tm.*, d.name as department_name 
+            FROM team_members tm 
+            LEFT JOIN departments d ON tm.department_id = d.id 
+            WHERE tm.id = ?";
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param("i", $id);
+    $stmt->execute();
+    return $stmt->get_result()->fetch_assoc();
+}
+
+// Function to get education
+function get_education($member_id)
+{
+    global $conn;
+    $sql = "SELECT * FROM education WHERE member_id = ? ORDER BY display_order ASC";
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param("i", $member_id);
+    $stmt->execute();
+    return $stmt->get_result();
+}
+
+// Function to get work experience
+function get_work_experience($member_id)
+{
+    global $conn;
+    $sql = "SELECT * FROM work_experience WHERE member_id = ? ORDER BY display_order ASC";
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param("i", $member_id);
+    $stmt->execute();
+    return $stmt->get_result();
+}
+
+// Function to get research keywords
+function get_research_keywords($member_id)
+{
+    global $conn;
+    $sql = "SELECT keyword FROM research_keywords WHERE member_id = ?";
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param("i", $member_id);
+    $stmt->execute();
+    return $stmt->get_result();
+}
+
+// Function to get publications
+function get_publications($member_id)
+{
+    global $conn;
+    $sql = "SELECT * FROM publications WHERE member_id = ? ORDER BY display_order ASC";
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param("i", $member_id);
+    $stmt->execute();
+    return $stmt->get_result();
+}
+
+// Function to get social links
+function get_social_links($member_id)
+{
+    global $conn;
+    $sql = "SELECT * FROM social_links WHERE member_id = ?";
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param("i", $member_id);
+    $stmt->execute();
+    return $stmt->get_result();
+}
+
+// Function to get awards
+function get_awards($member_id)
+{
+    global $conn;
+    $sql = "SELECT * FROM awards WHERE member_id = ? ORDER BY display_order ASC";
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param("i", $member_id);
+    $stmt->execute();
+    return $stmt->get_result();
+}
+
+// Function to insert team member
+function insert_team_member($data)
+{
+    global $conn;
+
+    $sql = "INSERT INTO team_members (
+        full_name, position, department_id, email, phone, 
+        office_location, image_path, pronouns, availability, 
+        bio, research_interests, teaching_interests, 
+        specialization, hec_status, experience_years, 
+        supervision_count, publications_count, display_order
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
+
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param(
+        "ssissssssssssdiii",
+        $data['full_name'],
+        $data['position'],
+        $data['department_id'],
+        $data['email'],
+        $data['phone'],
+        $data['office_location'],
+        $data['image_path'],
+        $data['pronouns'],
+        $data['availability'],
+        $data['bio'],
+        $data['research_interests'],
+        $data['teaching_interests'],
+        $data['specialization'],
+        $data['hec_status'],
+        $data['experience_years'],
+        $data['supervision_count'],
+        $data['publications_count'],
+        $data['display_order']
+    );
+
+    if ($stmt->execute()) {
+        return $conn->insert_id;
+    }
+    return false;
+}
+
+// Function to update team member
+function update_team_member($id, $data)
+{
+    global $conn;
+
+    $sql = "UPDATE team_members SET 
+        full_name = ?, position = ?, department_id = ?, email = ?, 
+        phone = ?, office_location = ?, image_path = ?, pronouns = ?, 
+        availability = ?, bio = ?, research_interests = ?, 
+        teaching_interests = ?, specialization = ?, hec_status = ?, 
+        experience_years = ?, supervision_count = ?, publications_count = ?, 
+        display_order = ?, updated_at = CURRENT_TIMESTAMP 
+        WHERE id = ?";
+
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param(
+        "ssissssssssssdiii",
+        $data['full_name'],
+        $data['position'],
+        $data['department_id'],
+        $data['email'],
+        $data['phone'],
+        $data['office_location'],
+        $data['image_path'],
+        $data['pronouns'],
+        $data['availability'],
+        $data['bio'],
+        $data['research_interests'],
+        $data['teaching_interests'],
+        $data['specialization'],
+        $data['hec_status'],
+        $data['experience_years'],
+        $data['supervision_count'],
+        $data['publications_count'],
+        $data['display_order'],
+        $id
+    );
+
+    return $stmt->execute();
+}
+
+// Function to delete team member
+function delete_team_member($id)
+{
+    global $conn;
+    $sql = "DELETE FROM team_members WHERE id = ?";
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param("i", $id);
+    return $stmt->execute();
+}

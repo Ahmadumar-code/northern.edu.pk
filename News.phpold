@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- Required meta tags -->
+  <meta charset="UTF-8">
+<meta name="language" content="English">
+  <meta name="description" content="Stay updated with the latest announcements, academic news, and campus events at Northern University.">
+<meta name="keywords" content="NU News, University Announcements, Campus Events, Latest Updates, Northern University Newsroom">
+<title>News & Updates | Northern University</title>
+
+<meta property="og:site_name" content="Northern University">
+<meta property="og:title" content="News & Events | Northern University">
+<meta property="og:description" content="Get the latest news and important updates from Northern University.">
+<meta property="og:image" content="https://www.northern.edu.pk/assets/img/all-img/logo.webp">
+<!-- <meta property="og:url" content="https://www.northern.edu.pk/news"> -->
+<meta property="og:type" content="website">
+
+
+  <link rel=icon href="assets/img/about/Whitelogo.webp" sizes="30x30" type="image/png">
+  <link rel=apple-touch-icon href="assets/img/all-img/logo.webp" />
+
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/animate.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <style>
+    @keyframes float {
+      0% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+
+      100% {
+        transform: translateY(0);
+      }
+    }
+
+    .whatsapp-icon {
+      position: fixed;
+      right: 20px;
+      /* Adjusted for right side */
+      bottom: 20px;
+      /* Keep the same for vertical positioning */
+
+      border-radius: 50%;
+      padding: 10px;
+      z-index: 1000;
+      /* Ensure it is on top of other content */
+      transition: transform 0.3s ease, background-color 0.3s ease;
+      /* Transition for hover effect */
+      animation: float 3s ease-in-out infinite;
+      /* Floating animation */
+    }
+
+    .whatsapp-icon img {
+      width: 60px;
+      /* Adjust the icon size as needed */
+      height: auto;
+      transition: transform 0.3s ease;
+      /* Transition for hover effect */
+    }
+
+    /* Hover effect */
+    .whatsapp-icon:hover {
+      transform: scale(1.2);
+      /* Scale the icon slightly on hover */
+      /* Optional: Change background color on hover */
+    }
+
+    .whatsapp-icon:hover img {
+      transform: scale(1.2);
+      /* Flip horizontally and zoom in to 120% size on hover */
+    }
+
+    .news-item {
+      margin-bottom: 20px;
+      flex: 1 1 calc(33.33% - 20px);
+      /* Three items per row */
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .news-item .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .card-img-top {
+      width: auto;
+      height: 400px !important;
+      /* Fixed height for images */
+      object-fit: cover;
+      /* Ensure images cover the area */
+    }
+
+    .card-img-top3 {
+      width: auto;
+      height: 550px !important;
+      object-fit: cover;
+    }
+
+    .card-img-top4 {
+      width: auto;
+      height: 630px !important;
+      object-fit: cover;
+    }
+
+
+    .card-body {
+      flex: 1;
+      /* Allow the card body to fill the available space */
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-text.summary {
+      flex: 1;
+      /* Allow summary text to take up available space */
+    }
+
+    .card-text.details {
+      display: none;
+      /* Hide the details text initially */
+    }
+
+    .card-text.details.expanded {
+      display: block;
+      /* Show the details text when expanded */
+    }
+
+    .btn-style {
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .btn-style:hover {
+      text-decoration: none;
+      /* Remove underline on hover */
+      color: white;
+      /* Change text color to white */
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+      .card-img-top {
+        width: auto;
+        height: auto !important;
+        /* Fixed height for images */
+        object-fit: cover;
+        /* Ensure images cover the area */
+      }
+
+      .card-img-top3 {
+        width: auto;
+        height: auto !important;
+        /* Fixed height for images */
+        object-fit: cover;
+        /* Ensure images cover the area */
+      }
+
+      .card-img-top4 {
+        width: auto;
+        height: auto !important;
+        /* Fixed height for images */
+        object-fit: cover;
+        /* Ensure images cover the area */
+      }
+
+
+
+      .news-item {
+        flex: 1 1 calc(50% - 20px);
+        /* Two items per row on medium screens */
+      }
+    }
+
+    @media (min-width: 768px) and (max-width: 991px) {
+      .fixed-navbar {
+        border-bottom: 2px solid #3e4095;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: white;
+        padding: 10px 20px;
+        z-index: 1000;
+        margin-top: -30px;
+        margin-left: -30px;
+        width: 115% !important;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .news-item {
+        flex: 1 1 100%;
+        /* One item per row on small screens */
+      }
+    }
+
+    @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width:  100%) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      /* Center the last news item */
+    }
+
+    .white-icon {
+      color: white;
+    }
+
+
+    .enhanced-logo img {
+      width: 150px;
+      height: auto;
+    }
+
+    .apply-now-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 20px;
+      font-size: 16px;
+      white-space: nowrap;
+      min-width: 120px;
+      height: 40px;
+      line-height: 1;
+    }
+
+    @media (max-width: 768px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 50px !important;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .footer-area {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+      }
+
+      .custom-container-footer {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+      }
+
+      .widget_about .details {
+        text-align: center !important;
+      }
+
+      .widget_nav_menu {
+        text-align: center !important;
+      }
+
+      .widget_contact {
+        text-align: center !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .fixed-navbar {
+        border-bottom: 2px solid #3e4095;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: white;
+        padding: 10px 20px;
+        z-index: 1000;
+        margin-top: -30px;
+        margin-left: -30px;
+        width: 115% !important;
+      }
+    }
+
+    .fixed-navbar {
+      border-bottom: 2px solid #3e4095;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background-color: white;
+
+      padding: 10px 20px;
+      z-index: 1000;
+    }
+
+    .preloader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      /* Ensure it's above other content */
+    }
+
+    .preloader .loader {
+      border: 6px solid #f3f3f3;
+      /* Light grey */
+      border-top: 6px solid #3e4095;
+      /* Blue */
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      // Function to get URL parameters
+      function getUrlParameter(name) {
+        name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+        var regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+        var results = regex.exec(location.search);
+        return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+      }
+
+      // Get the 'Article' parameter from the URL
+      var articleNumber = getUrlParameter('Article');
+
+      // If articleNumber is found and is a valid number
+      if (articleNumber && !isNaN(articleNumber)) {
+        var articleIndex = parseInt(articleNumber, 10);
+
+        // Construct the ID for the corresponding div
+        var targetDiv = document.getElementById('content-' + articleIndex);
+
+        // If the target div exists, scroll to it
+        if (targetDiv) {
+          // Calculate the exact position to scroll to, considering any offset
+          var offsetTop = targetDiv.getBoundingClientRect().top + window.pageYOffset - 100; // Adjust -100 as needed
+
+          // Scroll to the exact position
+          window.scrollTo({
+            top: offsetTop,
+            behavior: 'smooth'
+          });
+        }
+      }
+    });
+  </script>
+</head>
+
+<body class="container-fluid">
+
+  <div class="preloader">
+    <div class="loader"></div>
+  </div>
+  <div class="fixed-navbar1">
+    <?php include 'navbar.php'; ?>
+  </div>
+
+  <div class="breadcrumb-area bg-cover" style="background-image: url('./assets/img/bg/9.png'); margin-top:10px;">
+    <div class="container">
+      <div class="breadcrumb-inner text-center" style="margin-top: -50px;">
+        <h1 class="page-title fs-1 blue">News</h1>
+        <ul class="page-list">
+          <li><a href="index.php">Home</a></li>
+          <li><a href="news.php">News</a> </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <main style="margin-top: 50px; margin-bottom:-100px">
+    <div class="container">
+      <div style="display: flex; align-items: center; justify-content: center; margin-bottom: 20px; margin-top: -20px;">
+        <h2 style="color: #3e4095; font-size: 2rem;">Latest News</h2>
+      </div>
+      <!-- <div class="row">
+        <div class="news-item col-md-12" id="content-1">
+          <div class="card news-card-body" style="padding: 10px;">
+            <img src="assets/img/14aug.jpg" class="card-img-top" alt="img" style="height: 200px; object-fit: cover;" />
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h4 class="text-center">Admissions open </h4>
+              </div>
+              <h5 class="card-title" style="font-size: 1.2rem;">Accreditation with NCEAC</h5>
+              <h5 class="card-title" style="font-size: 0.9rem;">Convocation Ceremony April 2019</h5>
+              <p class="card-text summary" style="font-size: 1.0rem;">
+                On April 6, 2019, the university's Main Campus hosted the inaugural convocation of Northern University,
+                Nowshera. The convocation ceremony was attended by General (R) Sawar Khan, President of Northern
+                University, and General (R) Ehsan ul Haq, Chief Guest.
+              </p>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                The PhD, MPhil, Postgraduate, and Undergraduate students received 270
+                degrees in total, as well as 37 medals (Gold, Bronze, and Silver).
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+                Speaking at the event, the Chief Guest congratulated the graduating students on their outstanding
+                success and praised Northern University for giving the graduates exceptional knowledge and skills in
+                their respective fields, which will enable them to lead a fulfilling life professionally. On this
+                occasion, the Northern University president also addressed. Additionally, he offered his congratulations
+                to all graduates and exhorted them to actively contribute to the development and prosperity of the
+                nation."Our plan for Northern University envisaged launching this project with our modest resources and
+                letting it grow gradually following the example of great universities like Aligarh Muslim University and
+                other eminent seats of learning all over the World," he said in his speech to the convocation. And we
+                have faithfully followed this strategy.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+                University and other eminent seats of learning all over the World," he said in his speech to the
+                convocation. And we have faithfully followed this strategy.
+                Earlier, in his welcoming speech, Prof. Dr. Abdul Majeed, rector of Northern University, welcomed
+                everyone and thanked the eminent visitors for attending the convocation. He emphasised Northern
+                University's efforts to give its students the best possible learning environment, equitable opportunity,
+                and highly qualified professors. He emphasised that our graduates had seen and experienced the essence
+                of social duty, and he prayed and hoped that the graduates will take this feeling of social
+                responsibility with them wherever they may go.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+                The commencement event saw the esteemed presence of multiple educators, officials, industry leaders,
+                entrepreneurs, as well as the parents of the graduating students.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+                Established in the year 2002, Northern University operates as a philanthropic and nonprofit institution.
+                Its primary mission is to foster the development of a fair, compassionate, inclusive, and
+                environmentally responsible society. The University is dedicated to delivering a diverse array of
+                educational programs and conducting comprehensive research spanning various subject areas.
+              </p>
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="1">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+  <!-- News Item New-->
+
+  <div class="row mb-4">
+        <div class="news-item col-md-12" id="content-4">
+          <div class="card news-card-body" style="padding: 10px;">
+            <img src="assets/img/all-img/AHPC.jpeg" class="card-img-top4" alt="img"
+              style="height: 200px; object-fit: cover;" />
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h4 class="text-center">AHPC Visit</h4>
+              </div>
+              <p class="card-text summary" style="font-size: 1.0rem;">
+              <strong>AHPC Delegation Visits Northern University for Allied Health Sciences Accreditation</strong><br>
+              
+
+              </p>
+              <!-- <p class="card-text details" style="font-size: 1.0rem;"> -->
+                <!-- Full text content here -->
+                <!-- 18th April 2025
+              </p> -->
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+               
+            Northern University, Nowshera had the honor of hosting a delegation from the Allied Health Professionals Council (AHPC) on Tuesday, 6th May 2025, for a “zero visit,” an essential stage in the accreditation process for Allied Health Sciences degree programs. This visit represents a pivotal moment for the university as it strives to align its programs with national standards of academic excellence and professional practice.
+The visit focused on the evaluation of four key undergraduate programs:
+1.	BS Medical Laboratory Technology (MLT)
+2.	BS Radiology
+3.	BS Surgical Technology
+4.	BS Anesthesia Technology
+The visiting AHPC delegation included Dr. Aman Ullah (Principal RCAHS), Mr. Hilal Jan, and Mr. Nazir Taj from the Health Department, Government of Khyber Pakhtunkhwa. They were warmly received by Mr. Taha Sawar (Pro-Rector and Member Board of Trustees), Ms. Mehik Ikram (Head of Department, Allied Health Sciences), Dr. Syed Tahir Ali Shah (Registrar), Mr. Khurram Shahzad (Deputy Registrar), and Mr. Muhammad Ihsan (Additional Registrar).
+During the proceedings, the delegation was given a comprehensive overview of Northern University’s mission, vision, and its contributions to higher education since its establishment in 2002. A key highlight of the presentation was the Department of Allied Health Sciences, which holds the unique distinction of being the first university-level allied health department in the districts of Nowshera, Mardan, Swabi, and Attock. This pioneering role underscores the university’s dedication to expanding healthcare education and services in underserved regions.
+Addressing the gathering, Dr. Aman Ullah reaffirmed AHPC’s commitment to upholding the highest academic and professional benchmarks in Allied Health Education across Pakistan. He highlighted the importance of institutional preparedness, advanced laboratory facilities, and student protection policies as the foundation for accreditation.
+He also commended the efforts of Northern University in building strong academic infrastructure and expressed optimism about the future of its Allied Health programs.
+The AHPC delegation toured classrooms, laboratories, and support facilities, carefully reviewing the teaching environment, equipment, and student services. Their constructive feedback and recommendations provided valuable guidance to further strengthen the department’s readiness for accreditation and future growth.
+Northern University views this visit as more than an evaluation—it is a collaborative step towards achieving recognized excellence in Allied Health Education. The university’s leadership remains committed to continuous improvement, ensuring that students not only receive high-quality education but also benefit from accredited programs that enhance their employability and professional recognition nationwide and abroad.
+Expressing gratitude on behalf of the institution, Mr. Taha Sawar, Pro-Rector Northern University, remarked:
+This visit by the AHPC is a milestone for Northern University. It reflects our dedication to maintaining academic excellence, strengthening healthcare education, and ensuring that our students are equipped with the skills and recognition they deserve at both national and international levels. We are thankful to the AHPC team for their valuable guidance and look forward to building on this partnership for the betterment of our students and the region.
+Northern University extends its sincere thanks to the AHPC delegation for their time, support, and encouragement. The visit marks a significant milestone in the university’s pursuit of accreditation and reinforces its mission to serve as a hub of innovation, quality, and service in allied health sciences education for the region and beyond.
+    
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+             The visit focused on four key programs:<br>
+             •  BS Medical Laboratory Technology (MLT)<br>
+             •  BS Radiology<br>
+             •  BS Surgical Technology<br>
+             •  BS Anesthesia Technology<br>
+
+
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+              The visiting delegation included Dr Aman Ullah, Principal RCAHS, Mr Hilal Jan, 
+              and Mr Nazir Taj from the Health Department Khyber Pakhtunkhwa. They were warmly welcomed by 
+              Mr Taha Sawar (Pro-Rector and Member Board of Trustees), Ms Mehik Ikram (Head of Department, Allied Health), 
+              Dr Syed Tahir Ali Shah (Registrar), Mr Khurram Shahzad (Deputy Registrar), and Mr Muhammad Ihsan 
+              (Additional Registrar).
+
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+             The delegation was given a detailed introduction to Northern University’s mission, vision, and 
+             contribution to the region since its establishment in 2002. A special highlight was the Allied Health
+              Sciences Department, which holds the distinction of being the first university-level allied health 
+              department in the districts of Nowshera, Mardan, Swabi, and Attock.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+             Dr Aman Ullah shared valuable insights during the visit, highlighting AHPC’s commitment to maintaining 
+             high academic and professional standards in allied health education across Pakistan. He also spoke about
+              the importance of institutional readiness, proper facilities, and student protection as core requirements 
+              for program accreditation.
+              </p>
+               <p class="card-text details" style="font-size: 1.0rem;">
+            The AHPC team was taken on a tour of the university’s academic infrastructure, laboratories, and 
+            support systems. They also provided helpful feedback and suggestions to further improve the department’s 
+            readiness.
+              </p>
+               <p class="card-text details" style="font-size: 1.0rem;">
+           Northern University sincerely thanks the AHPC delegation for their time, guidance, and support. 
+           This visit marks a significant milestone in the university’s journey to offering accredited, 
+           high-quality allied health education to students from across the region.
+              </p>
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="2">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- <div class="row mb-4">
+        <div class="news-item col-md-12" id="content-4">
+          <div class="card news-card-body" style="padding: 10px;">
+          
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h4 class="text-center">BS Nursing Launch</h4>
+              </div>
+              <p class="card-text summary" style="font-size: 1.0rem;">
+              <strong>Northern University has launched its new Bachelor of Science in Nursing (BSN) degree, 
+                offering a great opportunity to students from Nowshera, Mardan, Swabi, and Attock. It is the only 
+                university in these districts offering nursing education at the university level
+
+              </p>
+            
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+               
+            To support practical training, the university has signed an MOU with Qazi Hussain Ahmed Medical 
+            Complex, one of the best hospitals in Khyber Pakhtunkhwa. This will allow nursing students to gain real 
+            experience in a hospital setting.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+             The university has labs for nursing students, including an Anatomy Lab, Skill Lab, and Science Lab. 
+             Lab equipment has been arranged from Peshawar and Lahore to ensure quality learning.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+              The campus is also supported by solar energy, helping to create an eco-friendly environment. 
+              Along with academics, students have access to sports grounds and a transport facility for ease of travel.
+
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+          Pro-Rector Mr Taha Sawar has played an important role in supporting the launch of this degree program and 
+          in improving academic standards across the university.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+              The BSN department is led by Mr Sana Ullah, a senior Head of Department, who brings strong 
+              experience and guidance for the students.
+              </p>
+               <p class="card-text details" style="font-size: 1.0rem;">
+              This new degree program is part of Northern University’s goal to offer good quality education at a 
+              low cost within Nowshera city, helping students grow without having to leave their home district.
+              </p>
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="2">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+
+
+
+
+  <!-- News Item 1 NU UK Pak Synergy Project -->
+  <div class="row mb-4">
+        <div class="news-item col-md-12" id="content-4">
+          <div class="card news-card-body" style="padding: 10px;">
+            <!-- <img src="assets/img/all-img/HECVisit.webp" class="card-img-top4" alt="img"
+              style="height: 200px; object-fit: cover;" /> -->
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h4 class="text-center">Northern University UK-Pak Synergy Project</h4>
+              </div>
+              <p class="card-text summary" style="font-size: 1.0rem;">
+              <strong>Northern University Forges Academic Alliance Through UK-Pak Synergy Project</strong><br>
+              18th April 2025
+
+              </p>
+            
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+               
+              Northern University has made history as the first institution in Khyber Pakhtunkhwa to establish 
+              this strategic international academic partnership through its participation in the<strong> UK-Pak Synergy 
+              Project.</strong> Spearheaded by the <strong> British Council,</strong> this collaborative initiative establishes formal ties between higher education institutions
+               in the United Kingdom and Pakistan, with Northern University positioned as a key participant. This 
+               partnership will focus on three key areas: research collaboration, remote PhD opportunities, and 
+               women's empowerment initiatives.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+              The research component will allow faculty members to work with UK counterparts on joint projects,
+               with special emphasis on science, technology, and social sciences. PhD candidates will benefit 
+               from innovative remote supervision options, making British academic expertise more accessible. 
+               The women's empowerment program will create scholarships and leadership training specifically for
+                female researchers.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+              <strong>Pro-Rector Mr. Taha Sawar</strong> commented on the university's involvement: <br>
+              "It gives me immense pleasure to collaborate on this important project.
+               We are committed to advancing meaningful academic linkages and creating impactful opportunities 
+               for faculty and students alike."
+
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+              The university administration has designated Mr. Khalid Mehmood Zaman, Assistant Professor, 
+              as the official focal person for all project-related matters. In this capacity, he will coordinate
+               activities between the participating institutions and oversee the implementation of agreed initiatives.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+              The UK-Pak Synergy Project brings together selected universities from both countries. 
+              The goal is to share knowledge, improve teaching methods, and conduct important research.
+              </p>
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="2">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+
+  <div class="row mb-4">
+        <div class="news-item col-md-12" id="content-3">
+          <div class="card news-card-body" style="padding: 10px;">
+            <img src="assets/img/all-img/Startup.webp" class="card-img-top" alt="92Startups and DawnFest Startup Competition held at Northern University promoting entrepreneurship"
+              style="height: 200px; object-fit: cover;" />
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h3 class="text-center">92Startups & DawnFest Startup Competition</h3>
+              </div>
+              <p class="card-text summary" style="font-size: 1.0rem;">
+              Igniting Innovation in Nowshera –<Strong> A Game-Changing Startup Competition!</Strong>
+              <Strong> On February 18, 2025, Northern University, in collaboration with 92Startups, successfully
+               hosted Nowshera’s largest startup pitching competition.</Strong> This transformative event provided
+                a dynamic platform for aspiring <Strong> entrepreneurs, connecting them with investors, industry experts,
+                 and startup mentors</Strong> to showcase groundbreaking business ideas.</p>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                <!-- Full text content here -->
+                With strong support from <Strong> Trustee and Pro-Rector Taha Sawar</Strong>, 
+                the competition aimed to foster entrepreneurial talent, offering startups the 
+                opportunity to compete for mentorship, incubation, and investment. Participants 
+                demonstrated exceptional creativity and business acumen, setting a new precedent
+                 for startup growth in the region. <br/><br/>
+
+                 The event featured a renowned panel of judges with extensive industry experience:
+              </p>
+
+              <ul class="card-text details" style="color: #192335;">
+                <li><Strong> Umer Hadeed</Strong> – CEO, The Collective/Ali Xeeshan Theatre Studio</li>
+                <li><Strong> Muhammad Nabeel</Strong> – Co-founder & CTO, Healthwire</li>
+                <li><Strong> Imran Cheema</Strong> – Serial Entrepreneur & CEO, Zemotify</li>
+                <li><Strong>  Rukhsh Ali</Strong> – Product Lifecycle & Growth Manager, Cridio Studio</li>
+                <li><Strong> Ahmad Raza Cheema</Strong> – Director of Product Innovation & Strategy, CubeWP</li>
+              
+              </ul>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                <!-- Full text content here -->
+                This landmark competition marks a significant milestone in Nowshera’s startup ecosystem, 
+                driving innovation, leadership, and entrepreneurial success.
+              </p>
+
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="3">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+  <div class="row mb-4">
+        <div class="news-item col-md-12" id="content-2">
+          <div class="card news-card-body" style="padding: 10px;">
+            <img src="assets/img/all-img/AC meeting.webp" class="card-img-top4" alt="13th Academic Council Meeting at Northern University discussing academic developments"
+              style="height: 200px; object-fit: cover;" />
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h3 class="text-center">13th Academic Council Meeting</h3>
+              </div>
+              <p class="card-text summary" style="font-size: 1.0rem; font-weight: bold;">
+              Northern University Expands Academic Offerings and Strengthens Policies in Academic Council Meeting
+
+              </p>
+
+              <p class="card-text summary" style="font-size: 1.0rem;">
+              Nowshera, January 27 – Northern University held its <strong>13th Meeting of Academic Council</strong>, 
+              focusing on key developments in curriculum advancement, policy adoption, and strategic growth. 
+              The meeting, chaired by the<strong> Rector Prof. Dr. Syed Munawar Hussain Shah</strong>, was attended by esteemed members, 
+              including representatives from the <strong>Board of Trustees, Board of Governors, Nominee of HED, Pro-Rector, Registrar, 
+              Controller of Examinations, Deans, Departmental Heads and Other Members</strong>.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+                <!-- Full text content here -->
+                The session aimed to enhance academic programs, align university policies with Higher Education Commission (HEC) guidelines,
+                 and introduce new degree programs to cater educational and industrial demands.<br/><br/>
+
+               <strong> Curriculum Advancements Aligned with HEC Policies:</strong><br/><br/>
+
+               The Academic Council reviewed and approved curriculum advancements in line with 
+               the Graduate and Undergraduate Policies guided by the Higher Education Commission (HEC). 
+               These updates ensure that Northern University maintains high academic standards and provides 
+               students with cutting-edge education.<br/><br/>
+
+               A major milestone of the meeting was the approval of new degree programs at both the 
+               graduate and undergraduate levels, broadening academic opportunities for students.<br/><br/>
+
+               <strong>New Degree Programs Approved:</strong> <br/><br/>
+
+               <strong>✔ Graduate Level: </strong><br/><br/>
+                Master of Science in Computer Science (MSCS)<br/>
+                Doctor of Philosophy in English<br/><br/>
+
+               <strong>✔ Undergraduate Level: </strong><br/> <br/>
+               Bachelor of Science in Nursing <br/>
+               Bachelor of Science in Medical Laboratory Technology (MLT)<br/>
+               Bachelor of Science in Radiology<br/>
+               Bachelor of Science in Anesthesia Technology <br/>
+               Bachelor of Science in Surgical Technology<br/>
+               Associate Degree Program (ADP) in Mathematics (Two-Year Program)<br/>
+               Bachelor of Science in Mathematics with Machine Learning<br/>
+               Bachelor of Science in Mathematics with Cyber Security<br/><br/>
+
+               The introduction of these programs marks a significant step in expanding educational disciplines, 
+               particularly in the health and technology sectors, 
+               ensuring that students gain specialized knowledge in high-demand fields.<br/><br/>
+
+               <strong>Adoption of HEC Policies and Academic Reforms:</strong> <br/><br/>
+
+               To further enhance the quality of education and student services, 
+               Northern University has adopted key HEC policies, including:<br/>
+               🔹 <strong>Fee Refund Policy:</strong> Establishing a structured and transparent process for 
+               student fee refunds.<br/>
+               🔹 <strong>Admission Criteria for Postgraduate Programs:</strong> Defining clear guidelines for student 
+               eligibility and admission processes at the postgraduate level.<br/>
+               🔹 <strong>Rules Regarding the Awarding of Degrees:</strong> Ensuring compliance with HEC’s 
+               academic and assessment standards for awarding degrees. <br/><br/>
+
+               <strong>Stepping into the Health Sector:</strong> <br/><br/>
+
+               A landmark decision in this meeting was Northern University’s official entry into the health 
+               sector with the launch of multiple healthcare-related degree programs. With the introduction 
+               of Nursing, Medical Laboratory Technology, Radiology, Anesthesia Technology, and Surgical 
+               Technology programs, the university aims to contribute to the healthcare industry 
+               by producing highly skilled professionals.<br/><br/>
+
+               <strong>Commitment to Excellence and Growth:</strong> <br/><br/>
+
+
+
+
+The Academic Council reaffirmed Northern University’s commitment to academic excellence, 
+policy-driven governance, and student-focused initiatives. With the expansion of academic programs and implementation of HEC policies, 
+the university is moving towards a stronger and more diverse educational framework. <br/>
+
+The strategic decisions made in this meeting will play an effective role in enhancing the 
+university’s reputation, fostering innovation, and ensuring that students receive a high-quality,
+ industry-relevant education. Northern University continues to take 
+such initiatives to ensure a brighter future for its students and the broader community.
+
+
+
+
+
+              </p>
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="2">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+
+
+      <!-- News Item 3 -->
+      <div class="row mb-4">
+        <div class="news-item col-md-12" id="content-5">
+          <div class="card news-card-body" style="padding: 10px;">
+            <img src="assets/img/all-img/HECVisit.webp" class="card-img-top4" alt="HEC officials visiting Northern University for quality assurance and collaboration"
+              style="height: 200px; object-fit: cover;" />
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h3 class="text-center">A visit of HEC</h3>
+              </div>
+              <p class="card-text summary" style="font-size: 1.0rem;">
+                An exclusive delegation from the Higher Education Commission (HEC) undertook a visit to Northern
+                University from the 3rd to the 5th of January in the year 2018. During this period, the delegation
+                engaged in a comprehensive assessment of various aspects of the university's academic, administrative,
+                and research endeavours.
+              </p>
+              <p class="card-text details" style="font-size: 1.0rem;">
+                <!-- Full text content here -->
+                This visit exemplified a significant step in fostering collaboration and mutual understanding between
+                the HEC and Northern University, aimed at enhancing the quality and standards of higher education in the
+                country.
+              </p>
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="2">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- News Item 1 -->
+      <div class="row mb-4">
+        <div class="news-item col-md-12" id="content-7">
+          <div class="card news-card-body" style="padding: 10px;">
+            <img src="assets/img/all-img/convo2.webp" class="card-img-top" alt="Announcement of new degree programs at Northern University for academic session"
+              style="height: 200px; object-fit: cover;" />
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h3 class="text-center">New Degree programs being introduced</h3>
+              </div>
+              <p class="card-text summary" style="font-size: 1.0rem;">
+                In the academic year 2018-19, Northern University introduced a selection of esteemed Bachelor of Science
+                degree programs, reflecting the institution's commitment to providing diverse and high-quality
+                educational opportunities.</p>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                <!-- Full text content here -->
+                These programs were thoughtfully designed to cater to a wide array of academic interests and career
+                aspirations.
+                The new offerings included:
+              </p>
+
+              <ul class="card-text details" style="color: #192335;">
+                <li>BS Urdu</li>
+                <li>BS Mathematics</li>
+                <li>BS Environmental Sciences</li>
+                <li>BS Pakistan Studies</li>
+                <li>BS Political Science</li>
+                <li>BS Psychology</li>
+              </ul>
+
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="3">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- News Item 2 -->
+
+      <div class="row mb-4">
+        <div class="news-item col-md-12" id="content-10">
+          <div class="card news-card-body" style="padding: 10px;">
+            <img src="assets/img/all-img/BOG.webp" class="card-img-top3" alt="Board of Governors Meeting held at Northern University to discuss strategic plans" />
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h3 class="text-center">Board of Governors Meeting at Northern University</h3>
+              </div>
+
+              <p class="card-text summary" style="font-size: 1.0rem;">
+                Northern University (NU) convened its latest Board of Governors Meeting, gathering the institution's
+                leadership to discuss important matters and make decisions for the university's future. The meeting
+                focused on a broad range of topics, including academic programs, infrastructural developments, and
+                financial planning.
+              </p>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                During the meeting, the board reviewed recent achievements and progress reports from various
+                departments, emphasising the university's dedication to providing quality education and fostering a
+                vibrant learning environment. The discussions aimed to address current challenges and explore new
+                opportunities to enhance the overall experience at NU.
+              </p>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                The Board of Governors Meeting serves as a vital platform for sharing ideas, setting strategic
+                directions, and making decisions that will shape the university's path forward. The outcomes of this
+                meeting are expected to have a positive impact on the university's growth and its commitment to academic
+                excellence.
+              </p>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                Northern University continues to strive for excellence, and the Board of Governors plays a crucial role
+                in supporting the institution's mission and vision.
+              </p>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                For more information on the outcomes of the Board of Governors Meeting, please stay tuned for further
+                updates.
+              </p>
+
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="4">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- News Item 4 -->
+
+      <!-- <div class="row mb-4">
+        <div class="news-item col-md-12" id="content-4">
+          <div class="card news-card-body" style="padding: 10px;">
+            <img src="assets/img/about/DLD31.jpg" class="card-img-top" alt="img"
+              style="height: 200px; object-fit: cover;" />
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h4 class="text-center">Tree Plantation at NU main campus</h4>
+              </div>
+
+              <p class="card-text summary" style="font-size: 1.0rem;">
+                The Tree Plantation event at Northern University’s main campus was a meaningful step towards promoting a
+                greener and more sustainable environment. Faculty members, students, and staff all came together to
+                plant a variety of native trees, making our campus even more beautiful and environmentally friendly.
+                This event was not just about planting trees; it was also about learning the importance of caring for
+                our planet and taking action to protect it.
+              </p>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                Participants learned about the many benefits trees bring, such as cleaner air, better climate, and
+                support for local wildlife. The event helped strengthen the sense of community within the university, as
+                everyone worked together towards a common goal. This Tree Plantation is part of our ongoing efforts to
+                create a sustainable future for Northern University and its surrounding areas, reminding us of all of
+                the differences we can make when we come together to care for the environment.
+              </p>
+
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="4">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- News Item 5 -->
+
+      <!-- <div class="row mb-4">
+        <div class="news-item col-md-12" id="content-4">
+          <div class="card news-card-body" style="padding: 10px;">
+            <img src="assets/img/about/DLD31.jpg" class="card-img-top" alt="img"
+              style="height: 200px; object-fit: cover;" />
+            <div class="card-body" style="padding: 15px;">
+              <div class="date-style" style="font-size: 1.0rem;">
+                <h4 class="text-center">Coordination with Police training centre Nowshera</h4>
+              </div>
+
+              <p class="card-text summary" style="font-size: 1.0rem;">
+                Establishing a collaborative partnership aimed at enhancing professional development and educational
+                enrichment, Northern University has initiated a coordinated effort with the Police Training Center in
+                Nowshera. This collaboration seeks to provide comprehensive and specialised training programs for police
+                officials, catering to a diverse range of critical areas.
+              </p>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                The collaboration endeavours to bridge the gap between academic insights and practical application,
+                equipping police officials with the knowledge and tools necessary to excel in their demanding roles.
+                This partnership not only reflects Northern University's commitment to societal advancement but also
+                showcases its dedication to supporting the law enforcement community through valuable educational
+                initiatives.
+              </p>
+
+              <p class="card-text details" style="font-size: 1.0rem;">
+                Together, Northern University and the Police Training Center in Nowshera aspire to contribute to the
+                professional growth and competence of police officials, thereby reinforcing the effectiveness and
+                efficiency of law enforcement efforts within our society.
+              </p>
+
+              <div class="d-flex justify-content-end">
+                <a class="right-arrow-text fw-600 read-more" style="cursor: pointer; font-size: 0.9rem;" id="4">
+                  Read More <i class="fa fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+    </div>
+  </main>
+  <a href="https://wa.me/+923115373846" class="whatsapp-icon" target="_blank" title="Chat with us on WhatsApp">
+    <img src="assets1/icons/whatsapp1.png" alt="WhatsApp">
+  </a>
+
+
+  <?php include 'footer.php'; ?>
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/bootstrap.min.js"></script>
+  <script src="assets/js/fontawesome.min.js"></script>
+  <script src="assets/js/magnific.min.js"></script>
+  <script src="assets/js/nice-select.min.js"></script>
+  <script src="assets/js/slick.min.js"></script>
+  <script src="assets/js/owl.min.js"></script>
+  <script src="assets/js/counter-up.min.js"></script>
+  <script src="assets/js/circle-progress.js"></script>
+  <script src="assets/js/waypoint.min.js"></script>
+  <script src="assets/js/wow.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    function hideLoader() {
+      $('.preloader').fadeOut('fast');
+    }
+
+    function scrollToContent(articleNumber) {
+      var contentId = '#content-' + articleNumber;
+      var $content = $(contentId);
+
+      // Check if the content element exists
+      if ($content.length) {
+        // Adjust scrollTop to account for overshooting (e.g., subtracting 50 pixels)
+        var scrollOffset = $content.offset().top - 100; // Adjust the 50px as needed
+
+        $('html, body').animate({
+          scrollTop: scrollOffset
+        }, 500); // Adjust duration for smooth scroll
+      } else {
+        console.error("Content section " + contentId + " not found.");
+      }
+    }
+
+    $(document).ready(function() {
+      setTimeout(hideLoader, 200);
+
+      // Get the Article parameter from the URL
+      var urlParams = new URLSearchParams(window.location.search);
+      var articleParam = urlParams.get('Article'); // Correct the typo here
+
+      // If the Article parameter is present, scroll to the respective content section
+      if (articleParam) {
+        scrollToContent(articleParam);
+      }
+
+      $('.read-more').click(function(e) {
+        e.preventDefault();
+
+        var $this = $(this);
+        var $details = $this.closest('.news-item').find('.details');
+
+        // Slide up all other details sections
+        $('.news-item').not($this.closest('.news-item')).find('.details').removeClass('expanded').slideUp({
+          duration: 300,
+          complete: function() {
+            $(this).css('max-height', 'auto'); // Reset max-height after sliding up
+          }
+        });
+        $('.news-item').not($this.closest('.news-item')).find('.read-more').text('Read More');
+
+        // Toggle the clicked details section
+        if ($details.hasClass('expanded')) {
+          $details.removeClass('expanded').slideUp({
+            duration: 300,
+            complete: function() {
+              $(this).css('max-height', 'auto'); // Reset max-height after sliding up
+            }
+          });
+          $this.html('Read More <i class="fa fa-arrow-right ms-2"></i>');
+        } else {
+          $details.addClass('expanded').slideDown({
+            duration: 300,
+            complete: function() {
+              $(this).css('max-height', 'auto'); // Set a large value to ensure full expansion
+            }
+          });
+          $this.html('Read Less <i class="fa fa-arrow-left ms-2"></i>');
+        }
+      });
+    });
+  </script>
+
+
+
+</body>
+
+</html>

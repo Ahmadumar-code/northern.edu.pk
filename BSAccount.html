@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+
+
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            text-align: center;
+        } */
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2,
+        h3 {
+            text-align: center;
+            /* color: #333; */
+        }
+
+        h4 {
+            margin-top: 20px;
+            color: #555;
+        }
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        @media (min-width: 768px) and (max-width: 991px){
+
+            #eng-container {
+                line-height: 1.6;
+                max-width: 700px;
+                margin: 0 auto;
+                padding: 30px;
+                background-color: white;
+            }
+            
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            .content {
+              margin-bottom: -150px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+
+            #main-head {
+                font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 14px !important;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-bottom: -150px;
+              /* margin-left: -46px;
+              width: 308px; */
+            }
+        }
+
+        @media (max-width: 480px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            #admin-sub-head {
+              font-size: 20px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+            }
+
+            .apply-para {
+              margin-left: -70px;
+            }
+
+            .apply-para-2 {
+              margin-top: 45px;
+            }
+
+            #admision-form {
+                margin-left: -70px;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            #text-center{
+                text-align: center;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 362px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 360px;
+              margin-bottom: -150px;
+            }
+
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .fixed-navbar {
+              border-bottom: 2px solid #3e4095;
+              position: fixed;
+              top: 0;
+              left: 0;
+              background-color: white;
+              padding: 10px 20px;
+              z-index: 1000;
+              margin-top: -30px;
+              margin-left: -30px;
+              width: 115% !important;
+            }
+        }   
+        
+        
+        @media (max-width: 400px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 335px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 330px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 380px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 17px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 327px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 318px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 360px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 16px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 312px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -11px;
+              width: 310px;
+              margin-bottom: -150px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+        } 
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+        }
+
+        
+
+    @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+.main-table td[rowspan] {
+    vertical-align: middle !important;
+    text-align: center;
+    background-color: #f8fafc; /* Optional: light highlight for the program name */
+}
+    </style>
+
+</head>
+<body>
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <body class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <img src="assets1/images/bsaccounting.webp" alt="">
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">4 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+     <div class="col-lg-12 mt-3 bottom">
+    
+    <!-- Degree Description Section -->
+<div id="degree-desc" class="content">
+    <div class="empty"></div>
+    <h1 class="title" id="main-head">Degree Description</h1>
+    <p class="desc">
+        The BS Accounting & Finance program at Northern University, Nowshera, focuses on the development of business graduates by enhancing their core technical knowledge and analytical skills to prove their worth against modern financial challenges in an ethical way. This premium business degree equips students with specialized competencies in corporate finance, financial reporting, and strategic audit frameworks required to navigate today's complex global economy.
+        <br><br>
+        Our dynamic curriculum blends pragmatic accounting systems with emerging market trends, covering essential topics such as investment banking, taxation laws, data analytics for finance, corporate governance, and cost management. Further, the department continuously initiates research that enhances interactive teaching and directly benefits society. Through professional study tours, real-world case studies, and business symposia, students gain deep market insights and practical exposure under the guidance of experienced faculty.
+        <br><br>
+        Join us at Northern University to build a solid foundation in fiscal management, explore advanced business intelligence, and develop the leadership capabilities necessary for a successful and highly rewarding career in corporate banking, financial consultancy, entrepreneurship, and the modern public sector.
+    </p>
+    <br/>
+
+    <div class="accordion" id="accordionAccFinance">
+
+        <!-- 1 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOneAcc">
+                <button class="accordion-button collapsed" type="button" 
+                    data-bs-target="#collapseOneAcc" aria-expanded="false" aria-controls="collapseOneAcc">
+                    What are the primary career opportunities for BS Accounting & Finance graduates?
+                </button>
+            </h2>
+            <div id="collapseOneAcc" class="accordion-collapse collapse"
+                aria-labelledby="headingOneAcc" data-bs-parent="#accordionAccFinance">
+                <div class="accordion-body">
+                    <p class="desc">
+                        Graduates are highly sought after across diverse sectors. You can secure professional employment in multinational corporations (MNCs), banking institutions, investment firms, government audit bodies, or initiate your own entrepreneurial endeavors. Typical roles include financial analysts, corporate auditors, tax consultants, risk managers, and investment advisors.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwoAcc">
+                <button class="accordion-button collapsed" type="button" 
+                    data-bs-target="#collapseTwoAcc" aria-expanded="false" aria-controls="collapseTwoAcc">
+                    How does Northern University align this curriculum with modern market trends?
+                </button>
+            </h2>
+            <div id="collapseTwoAcc" class="accordion-collapse collapse"
+                aria-labelledby="headingTwoAcc" data-bs-parent="#accordionAccFinance">
+                <div class="accordion-body">
+                    <p class="desc">
+                        We design and constantly update our curricula involving core and elective subjects based on world reviews, contemporary research literature, and corporate innovations. By incorporating pragmatic research projects and practical training, we ensure our business graduates are fully equipped to handle evolving market trends and advanced financial systems.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThreeAcc">
+                <button class="accordion-button collapsed" type="button" 
+                    data-bs-target="#collapseThreeAcc" aria-expanded="false" aria-controls="collapseThreeAcc">
+                    What are the admission eligibility requirements for BS Accounting & Finance?
+                </button>
+            </h2>
+            <div id="collapseThreeAcc" class="accordion-collapse collapse"
+                aria-labelledby="headingThreeAcc" data-bs-parent="#accordionAccFinance">
+                <div class="accordion-body">
+                    <p class="desc">
+                        To secure admission in the BS Accounting & Finance program at Northern University, Nowshera, candidates must have passed their Intermediate (F.Sc / F.A / I.Com / ICS) or an equivalent certification from an accredited board with at least 45%  marks.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFourAcc">
+                <button class="accordion-button collapsed" type="button" 
+                    data-bs-target="#collapseFourAcc" aria-expanded="false" aria-controls="collapseFourAcc">
+                    How does the program integrate modern research into the business curriculum?
+                </button>
+            </h2>
+            <div id="collapseFourAcc" class="accordion-collapse collapse"
+                aria-labelledby="headingFourAcc" data-bs-parent="#accordionAccFinance">
+                <div class="accordion-body">
+                    <p class="desc">
+                        The program is built on a dynamic teaching system derived from global academic reviews, research literature, and innovations. The curriculum involving core and elective subjects is constantly updated to ensure that students are learning contemporary concepts that align directly with evolving business realities.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFiveAcc">
+                <button class="accordion-button collapsed" type="button" 
+                    data-bs-target="#collapseFiveAcc" aria-expanded="false" aria-controls="collapseFiveAcc">
+                    What is the academic focus of the research projects and specialized study areas?
+                </button>
+            </h2>
+            <div id="collapseFiveAcc" class="accordion-collapse collapse"
+                aria-labelledby="headingFiveAcc" data-bs-parent="#accordionAccFinance">
+                <div class="accordion-body">
+                    <p class="desc">
+                        The program focuses strongly on pragmatic research projects that take current market trends into account. By combining specialized subject areas with interactive field exercises and study tours, the curriculum is designed to produce business graduates whose insights benefit both professional industries and wider society.
+                   </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+</div>
+            <div class="container my-5">
+                <div id="hod-message" class="content mt-3 bottom">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">HoD Message</h2><br />
+
+                    <p class="desc">Welcome to the Department of Business Administration at Northern University.</p>
+                    <div>
+                        <p class="desc">The business world is evolving at an unprecedented pace, and it is imperative to equip future leaders with the knowledge, skills, and ethical foundation required to navigate and excel in this dynamic environment. At the Department of Business Administration, we are committed to fostering academic excellence, innovation, and a culture of critical thinking.
+                        </p>
+                        <p class="desc">Our programs are designed to bridge the gap between theory and practice, providing students with a comprehensive understanding of core business principles while preparing them to address real-world challenges. With a highly qualified faculty, a focus on research and practical learning, and strong industry linkages, we ensure our graduates are well-prepared to contribute meaningfully to the corporate sector, entrepreneurship, and beyond.
+                        </p>
+                        <p class="desc">As the Head of the Department, I am dedicated to creating an environment that inspires academic growth, nurtures talent, and promotes lifelong learning. Whether through our academic offerings, industry collaborations, or research initiatives, we strive to empower our students to become effective leaders and change-makers in their respective fields.
+                        </p>
+                        <p class="desc">Thank you for visiting our department's page. I encourage you to explore our programs and initiatives and look forward to welcoming you to our community of learners and leaders.</p>
+                    </div>
+                </div>
+
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue admission-head" id="main-head">Admission Requirements</h2>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                                    <p class="desc apply-para apply-para-2">Candidates with Intermediator equivalent qualifications and having second division (Minimum 45% marks) or higher are eligible to apply.</p>
+                                </div>
+                            </div>
+                           <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue" id="apply-head">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc apply-para" id="margin-top1">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                    </div>
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue" id="apply-head">2. Campus Visit</p>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Selection</h3>
+                                  <p class="desc apply-para apply-para-2">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+     <div id="credit-hours" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue fee" id="main-head">Degree Requirements (Credit Hours)</h2>
+       <div class="table-responsive">
+ <table class="table table-bordered main-table">
+    <thead>
+        <tr class="table-colored-row">
+            <th class="table-col">Area</th>
+            <th class="table-col">Credit Hours</th>
+           
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="table-row">
+            <td class="table-col">General Education</td>
+            <td class="table-col">34</td>
+        </tr>
+         <tr class="table-row">
+            <td class="table-col">Interdisciplinary/Foundation</td>
+            <td class="table-col">18</td>
+        </tr>
+         <tr class="table-row">
+            <td class="table-col">Major/Disciplinary Courses</td>
+            <td class="table-col">74</td>
+        </tr>
+        <tr class="table-row">
+            <td class="table-col">Internship</td>
+            <td class="table-col">3</td>
+        </tr>
+        <tr class="table-row">
+            <td class="table-col">Capstone Project</td>
+            <td class="table-col">3</td>
+        </tr>
+        <tr class="table-row">
+            <td class="table-col">Total</td>
+            <td class="table-col"><strong>132</strong></td>
+        </tr>
+    </tbody>
+</table>                                                                                                                                                                                                                            
+</div>
+</div>
+
+
+<div id="PLOs" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Learning Outcomes</h2><br />
+
+            <p class="desc">At the successful completion of the BS Accounting & Finance Degree Program, the graduate students will be expected to:</p>
+                    <div>
+                        <p class="desc">•   Demonstrate core technical knowledge and analytical skills to address modern financial challenges and complex global economic issues in an ethical and professional manner.</p>
+                        <p class="desc">•   Apply specialized competencies in corporate finance, financial reporting, and strategic audit frameworks to evaluate corporate governance and fiscal management systems.</p>
+                        <p class="desc">•   Utilize data analytics for finance and advanced business intelligence tools to interpret market trends, manage costs, and guide strategic investment banking decisions.</p>
+                        <p class="desc">•   Understand and navigate complex compliance environments, including domestic taxation laws, statutory auditing standards, and international financial frameworks.</p>
+                        <p class="desc">•   Translate pragmatic accounting systems and research-driven empirical findings into high-impact leadership choices within corporate banking, financial consultancy, entrepreneurship, and the public sector.</p>
+                    </div>
+         </div>
+
+       <div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <p class="desc" style="color: #3e4095;"></p>
+    <div class="table-responsive">
+<table class="table table-bordered main-table">
+    <thead>
+        <tr>
+            <th>Program</th>
+            <th>Semester</th>
+            <th>Academic Term</th>
+            <th>Tuition Fee</th>
+            <th>Admission Fee</th>
+            <th>Extracurricular Fees</th>
+            <th>Total Payable</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="3">BS Accounting & Finance</td> 
+            <td>1st Semester</td>
+            <td>Fall 2026</td>
+            <td>40,000</td>
+            <td>11,000</td>
+            <td>1000</td>
+            <td>52,000</td>
+        </tr>
+       
+    </tbody>
+</table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+                <!-- <li>Includes one-time admission fee</li> -->
+                <li>A fee increment of 10–15% may be applied at the beginning of next academic year</li>
+                <!-- <li>Other charges include extracurricular activities fee</li> -->
+            </ul>
+        </p>
+    </div>
+
+    <!-- Responsive Table Wrapper -->
+    
+</div>
+
+          <div id="4-year-timetable" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue fee" id="main-head">4 Year Plan</h2><br/>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 1</td> 
+                        </tr>
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 1</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>ECS-101</td>
+                            <td>Introduction to ICT</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                         <tr>
+                            <td>2</td>
+                            <td>ECS-214</td>
+                            <td>Introduction to Artificial Intelligence</td>
+                            <td>3 (2-3)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>HEN-101</td>
+                            <td>Functional English</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>HGE-101</td>
+                            <td>Islamic Studies</td>
+                            <td>2 (2-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>HPS-101</td>
+                            <td>Pakistan Studies</td>
+                            <td>2 (2-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>AMG-101</td>
+                            <td>Business Mathematics</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>AMG-101</td>
+                            <td>Introduction to Management</td>
+                            <td>2 (2-0)</td>
+
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>18</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 2</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>HEN-102</td>
+                            <td>Expository Writing</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>HGE-212</td>
+                            <td>Fehm-e-Quran I</td>
+                            <td>1 (1-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>SMT-101</td>
+                            <td>Quantitative Reasoning / Statistics</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>SBI-101</td>
+                            <td>Introduction to Biology</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG-101</td>
+                            <td>Microeconomics-I</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>AMG-103</td>
+                            <td>Fundamentals of Accounting</td>
+                            <td>2 (2-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>16</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 2</td> 
+                        </tr>
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 3</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>HGE-213</td>
+                            <td>Fehm-e-Quran II</td>
+                            <td>1 (1-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>HGE-202</td>
+                            <td>Ideology and Constitution of Pakistan</td>
+                            <td>2 (2-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG-211</td>
+                            <td>Macroeconomics-II</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>SMT-201</td>
+                            <td>Descriptive Statistics</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG-201</td>
+                            <td>Financial Accounting</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>AMG-202</td>
+                            <td>Business Law</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>15</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 4</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>HGE-203</td>
+                            <td>Civic and Community Engagement</td>
+                            <td>2 (2-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AMG-203</td>
+                            <td>Entrepreneurship</td>
+                            <td>2 (2-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>HEN-201</td>
+                            <td>Gender Studies</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG-204</td>
+                            <td>Management Accounting</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG-205</td>
+                            <td>Business Finance</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>AMG-206</td>
+                            <td>Research Methodology</td>
+                            <td>3 (2-3)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>16</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 3</td> 
+                        </tr>
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 5</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>HGE-301</td>
+                            <td>Professional Practices</td>
+                            <td>2 (2-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>HEN-301</td>
+                            <td>Intercultural Communication</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG-301</td>
+                            <td>Financial Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG-302</td>
+                            <td>Accounting Information Systems</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG-303</td>
+                            <td>Taxation</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>ECS-301</td>
+                            <td>AI in Accounting and Finance</td>
+                            <td>2 (2-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>16</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 6</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>AMG-304</td>
+                            <td>Audit and Assurance </td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AMG-305</td>
+                            <td>Financial Markets and Institutions</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG-306</td>
+                            <td>Banking and Financial Institutions</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG-307</td>
+                            <td>Computer Applications in Finance</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG-308</td>
+                            <td>Corporate Finance</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>AMG-309</td>
+                            <td>Internship / Field Training</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>18</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Year 4</td> 
+                        </tr>
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 7</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>AMG-401</td>
+                            <td>Financial Statement Analysis</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AMG-402</td>
+                            <td>Financial Reporting</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG-403</td>
+                            <td>Advanced Audit</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG-404</td>
+                            <td>Advanced Taxation</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG-405</td>
+                            <td>Financial Risk Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>15</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                        <tr>
+                          <td id="colspan" style="border: none;" colspan="4" class="text-center semester">Semester 8</td> 
+                        </tr>
+                        <tr class="table-head">
+                            <td>S.N0.</td>
+                            <td>Code</td>
+                            <td>Course Title</td>
+                            <td>Credit Hours.</td>
+                        </tr>
+                    <tbody class="table-body text-center">
+                        <tr>
+                            <td>1</td>
+                            <td>AMG-406</td>
+                            <td>Accounting Theory</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>AMG-407</td>
+                            <td>Advanced Financial Reporting</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>AMG-408</td>
+                            <td>International Financial Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>AMG-409</td>
+                            <td>Investment and Portfolio Management</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>AMG-410</td>
+                            <td>Mergers and Acquisitions</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                         <tr>
+                            <td>6</td>
+                            <td>AMG-499</td>
+                            <td>Capstone Research Project</td>
+                            <td>3 (3-0)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"></td>
+                            <td><strong>18</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div> 
+
+       
+<div id="advisors-career" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Guidance and Professional Development for BS Accounting & Finance Students</h2><br/>
+
+    <p class="desc">At Northern University, Nowshera, we recognize that navigating today's complex global economy and stepping into critical financial roles requires robust academic and professional steering. Our specialized Advisors and Careers support program for BS Accounting & Finance students is meticulously structured to provide industry-level mentorship, advanced financial intelligence resources, and professional network channels vital for shaping elite financial executives and corporate auditors.</p>
+
+    <p class="desc">Our experienced career advisors, consisting of senior corporate professionals, tax consultants, and academic mentors, are dedicated to driving your professional milestones. Right from the initial phase of your program, students are integrated into personal corporate readiness networks to align their academic timelines with finance career pursuits. These highly personalized counseling tracks assist candidates in identifying specialized analytical domains, validating corporate accounting strategies, and sharpening the fiscal management skills required in high-stakes financial markets.</p>
+
+    <div class="mb-5">
+        <p class="desc">To ensure our business graduates bridge the gap between academic theory and real-world executive demand, the Advisors and Careers program delivers professional support across key target milestones:</p>
+        <div>
+            <div>
+                <p class="desc"><strong>Advanced Financial Counselling:</strong> Candidates receive dedicated guidance on choosing specialized areas ranging from corporate finance and strategic audit frameworks to investment banking, corporate governance, and data analytics for finance tailored to long-term career benchmarks.</p>
+            </div>
+            <div>
+                <p class="desc"><strong>Career Coaching & Profiling:</strong> We provide executive-level resume auditing, professional corporate portfolio development, LinkedIn branding strategy, and comprehensive mock interview practice based on real-world tax laws, cost management case studies, and corporate simulations.</p>
+            </div>
+            <div>
+                <p class="desc"><strong>Industry Exposure & Market Insights:</strong> Through organized professional study tours, corporate business symposia, financial guest lectures, and collaborative research projects, students directly engage with prominent industrial leaders, audit stakeholders, and market trends.</p>
+            </div>
+            <div>
+                <p class="desc"><strong>Strategic Placement & Internship Drives:</strong> Our placement advisors actively assist students in landing pivotal internships and accounting jobs across top-tier corporate banking systems, commercial institutions, financial consultancy firms, and modern public sector entities.</p>
+            </div>
+        </div>   
+    </div>
+
+    <p class="desc">This tactical, industry-backed counseling program enables Northern University's BS Accounting & Finance students to convert technical financial knowledge into high-impact management choices. By the conclusion of their graduation, our professionals stand perfectly equipped with a solid foundation in fiscal management, ready to step confidently into rewarding paths like financial analysis, corporate auditing, tax advisory, entrepreneurship, and executive leadership pipelines worldwide.</p>
+</div>
+
+
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h2 class="title blue" id="main-head">Facilities</h2>
+                <div class="list-unstyled">
+                  <p class="mt-2">• Research Labs</p>
+                  <p class="mt-2">• Library Resources</p>
+                  <p class="mt-2">• Computing Facilities</p>
+                  <p class="mt-2">• Expert Advisors Guidance</p>
+                  <p class="mt-2">• Publication Assistance</p>
+                  <p class="mt-2">• Administrative Supports</p>
+                  <p class="mt-2">• Access to equipment</p>
+                  <p class="mt-2">• Technical Support</p>
+                </div>
+        </div>
+
+<div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Projects and Research Initiatives in the BS Accounting & Finance Program</h2>
+            <p class="desc">Northern University’s BS Accounting & Finance program places a strong emphasis on practical corporate experience and empirical financial research. The Final Year Project (FYP) and Research component is a unique, cornerstone experience that allows students to apply their theoretical knowledge to real-world financial challenges, evaluate dynamic market trends, and develop analytical skills critical for their professional careers.</p><br>
+
+            <h3 class="blue text-start" id="text-center">Final Year Project (FYP)</h3>
+            <p class="desc">The Final Year Project is a mandatory requirement for BS Accounting & Finance students in their final year of study. It provides a pragmatic opportunity to engage in a hands-on project that reflects the complex financial reporting and strategic audit frameworks of the modern global economy. Working individually or in groups, students analyze core business financial structures, corporate governance issues, or taxation laws, and propose innovative fiscal solutions.</p>
+
+            <p class="desc">Key objectives of the FYP include:</p>
+
+            <div class="span">
+                <div>
+                    <p class="desc"><strong>Financial Problem-Solving Skills:</strong> Students learn to approach contemporary financial challenges analytically, identifying structural cost management issues and evaluating investment banking strategies.</p>
+                </div>
+                <div>
+                    <p class="desc"><strong>Data Analytics & Research Proficiency:</strong> The FYP enhances students' ability to conduct thorough empirical research, apply data analytics for finance, and execute modern auditing methodologies based on real-market evidence.</p>
+                </div>
+                <div>
+                    <p class="desc"><strong>Professional Executive Presentation:</strong> Students prepare a detailed financial report and defend their findings before faculty and industry experts, simulating corporate board presentations and refining their business communication skills.</p>
+                </div>
+            </div>
+
+            <h3 class="blue text-start" id="text-center">Research Opportunities</h3>
+            <p class="desc">In addition to the FYP, the department continuously initiates research that enhances interactive teaching and directly benefits society. Northern University encourages students to explore emerging trends in advanced business intelligence, global trade, and corporate finance. Research-oriented students can collaborate with experienced faculty on specialized projects, contribute to business symposia, or publish papers in recognized accounting and commerce journals.</p><br>
+
+            <p class="desc">Our program's research component aims to:</p>
+
+            <div>
+                <div>                   
+                    <p class="desc">• Promote critical thinking and a deeper understanding of complex corporate accounting structures and fiscal management.</p>
+                </div>
+                <div>
+                    <p class="desc">• Equip students with specialized technical skills needed for forensic auditing, advanced data visualization, and quantitative financial modeling.</p>
+                </div>
+                <div>
+                    <p class="desc">• Encourage the exploration of specialized domains such as investment portfolios, domestic taxation structures, and international accounting standards.</p>
+                </div>
+            </div>
+        </div>
+</div>
+</div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': 'transparent',
+                 'color': '#3e4095'
+            });
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                    'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': 'transparent',
+                     'color': '#3e4095'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+            
+            
+           let currentOpenItem = null;
+            document.querySelectorAll('#accordionAccFinance .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Close all other items and reset their buttons
+                    document.querySelectorAll('#accordionAccFinance .accordion-collapse').forEach(item => {
+                        if (item.id !== targetId && item.classList.contains('show')) {
+                            item.classList.remove('show');
+                            const otherButton = document.querySelector(`#accordionAccFinance .accordion-button[data-bs-target="#${item.id}"]`);
+                            if (otherButton) {
+                                otherButton.classList.add('collapsed');
+                                otherButton.setAttribute('aria-expanded', 'false');
+                            }
+                        }
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        });
+    </script>
+    
+    </body>
+</html>

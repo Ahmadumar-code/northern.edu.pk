@@ -1,0 +1,984 @@
+[
+    {
+        "profile": {
+            "id": "7",
+            "name": "Abid Jamil",
+            "position": "Deputy Registrar \u2013 Admissions \/ Lecturer",
+            "department": "Administration \/ Business Administration",
+            "email": "abid@northern.edu.pk",
+            "phone": null,
+            "office_location": "Wattar Walai, Ziarat Kaka Sahib Road, Nowshera, KP, Pakistan",
+            "biography": "Abid Jamil serves as Deputy Registrar for Admissions and Lecturer with expertise in education and business administration.",
+            "research_interests": null,
+            "education": "Ph.D. in Education (In Progress) from Northern University; MS in Business Administration from Northern University; M.Sc. in Economics and Finance from International Islamic University, Islamabad (IIUI); M.Sc. in Human Resource Management from Virtual University (VU)",
+            "experience": null,
+            "publications": null,
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/Abid Jamil2.webp",
+            "created_at": "2025-10-09 13:06:47",
+            "updated_at": "2025-10-09 13:06:47"
+        },
+        "education": [
+            {
+                "id": 21,
+                "faculty_id": 7,
+                "degree": "Ph.D.",
+                "field": "Education (In Progress)",
+                "institution": "Northern University",
+                "year": "Ongoing"
+            },
+            {
+                "id": 22,
+                "faculty_id": 7,
+                "degree": "MS",
+                "field": "Business Administration",
+                "institution": "Northern University",
+                "year": "2019"
+            },
+            {
+                "id": 23,
+                "faculty_id": 7,
+                "degree": "M.Sc.",
+                "field": "Economics and Finance",
+                "institution": "International Islamic University, Islamabad (IIUI)",
+                "year": "2016"
+            },
+            {
+                "id": 24,
+                "faculty_id": 7,
+                "degree": "M.Sc.",
+                "field": "Human Resource Management",
+                "institution": "Virtual University (VU)",
+                "year": "2014"
+            }
+        ],
+        "experience": [
+            {
+                "id": 9,
+                "faculty_id": 7,
+                "designation": "Deputy Registrar \u2013 Admissions \/ Lecturer",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 8,
+                "faculty_id": 7,
+                "contact_type": "email",
+                "contact_value": "abid@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "8",
+            "name": "Dr. Khurram Javid",
+            "position": "Director Advanced Studies & Research, Associate Professor & Head of Mathematics Department",
+            "department": "Department of Mathematics",
+            "email": "khurram@northern.edu.pk",
+            "phone": null,
+            "office_location": "Department of Mathematics, Northern University",
+            "biography": "Dr. Khurram Javid is the Director of Advanced Studies & Research and Head of Mathematics Department at Northern University. He completed his Ph.D. in Applied Mathematics from International Islamic University, Islamabad with a perfect CGPA of 4.00\/4.00.",
+            "research_interests": "Fluid Mechanics, Bio-fluid Dynamics, Numerical Analysis, Non-Newtonian Fluids, Peristaltic Transport, Heat Transfer, Nanofluids, Magnetohydrodynamics",
+            "education": "Ph.D. in Applied Mathematics from International Islamic University, Islamabad (CGPA: 4.00\/4.00); M.S. in Applied Mathematics from International Islamic University, Islamabad (CGPA: 3.50\/4.00); M.Sc. in Mathematics from International Islamic University, Islamabad (CGPA: 3.66\/4.00); B.Sc. in Double Mathematics & Physics from Asghar Mall Degree College, Rawalpindi (1st Division)",
+            "experience": "Director Advanced Studies & Research - Northern University, Nowshera (2022 - Present); Head of Mathematics Department - Northern University, Nowshera (2019 - Present); Assistant Professor - Northern University, Nowshera (2016 - Present); Lecturer - Arid Agricultural University, Rawalpindi (2014); Lecturer - Punjab Group of Colleges, Rawalpindi (2011 - 2014)",
+            "publications": "Published 67+ research articles in reputable international journals; Total Impact Factor: 200+",
+            "awards": "Higher Education Commission (HEC) Scholarship during Ph.D. Studies (2013-2016); Best Researcher in the University (2020-2021); Published largest number of research articles in the university (2020-2021); Produced largest number of research students in mathematics department (2020-2021)",
+            "profile_image": "assets\/img\/faculty\/DrKhurramJ.webp",
+            "created_at": "2025-10-09 13:06:47",
+            "updated_at": "2025-10-09 13:06:47"
+        },
+        "education": [
+            {
+                "id": 25,
+                "faculty_id": 8,
+                "degree": "Ph.D.",
+                "field": "Applied Mathematics",
+                "institution": "International Islamic University, Islamabad",
+                "year": "2016"
+            },
+            {
+                "id": 26,
+                "faculty_id": 8,
+                "degree": "M.S.",
+                "field": "Applied Mathematics",
+                "institution": "International Islamic University, Islamabad",
+                "year": "2011"
+            },
+            {
+                "id": 27,
+                "faculty_id": 8,
+                "degree": "M.Sc.",
+                "field": "Mathematics",
+                "institution": "International Islamic University, Islamabad",
+                "year": "2008"
+            },
+            {
+                "id": 28,
+                "faculty_id": 8,
+                "degree": "B.Sc.",
+                "field": "Double Mathematics & Physics",
+                "institution": "Asghar Mall Degree College, Rawalpindi",
+                "year": "2006"
+            }
+        ],
+        "experience": [
+            {
+                "id": 10,
+                "faculty_id": 8,
+                "designation": "Director AS&R \/ Associate Professor \/ HOD Mathematics",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 9,
+                "faculty_id": 8,
+                "contact_type": "email",
+                "contact_value": "khurram@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "10",
+            "name": "Dr. M Asif Javed",
+            "position": "Associate Professor",
+            "department": "Department of Mathematics",
+            "email": "asif@northern.edu.pk",
+            "phone": null,
+            "office_location": "Department of Mathematics, Northern University",
+            "biography": "Dr. M Asif Javed is an Associate Professor in the Department of Mathematics with expertise in applied mathematics.",
+            "research_interests": null,
+            "education": "Ph.D. in Applied Mathematics from International Islamic University, Islamabad; M.Phil. in Applied Mathematics from International Islamic University, Islamabad; M.Sc. in Mathematics from International Islamic University, Islamabad; B.Sc. in Mathematics from University of the Punjab",
+            "experience": null,
+            "publications": null,
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/Dr Asif.webp",
+            "created_at": "2025-10-09 13:06:48",
+            "updated_at": "2025-10-09 13:06:48"
+        },
+        "education": [
+            {
+                "id": 32,
+                "faculty_id": 10,
+                "degree": "Ph.D.",
+                "field": "Applied Mathematics",
+                "institution": "International Islamic University, Islamabad",
+                "year": "2017"
+            },
+            {
+                "id": 33,
+                "faculty_id": 10,
+                "degree": "M.Phil.",
+                "field": "Applied Mathematics",
+                "institution": "International Islamic University, Islamabad",
+                "year": "2012"
+            },
+            {
+                "id": 34,
+                "faculty_id": 10,
+                "degree": "M.Sc.",
+                "field": "Mathematics",
+                "institution": "International Islamic University, Islamabad",
+                "year": "2008"
+            },
+            {
+                "id": 35,
+                "faculty_id": 10,
+                "degree": "B.Sc.",
+                "field": "Mathematics",
+                "institution": "University of the Punjab",
+                "year": "2006"
+            }
+        ],
+        "experience": [
+            {
+                "id": 12,
+                "faculty_id": 10,
+                "designation": "Associate Professor",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 11,
+                "faculty_id": 10,
+                "contact_type": "email",
+                "contact_value": "asif@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "1",
+            "name": "Dr. Mohsin Raza",
+            "position": "Rector \/ Dean FAS \/ Dean FS",
+            "department": "Department of Mathematics",
+            "email": "mohsin@northern.edu.pk",
+            "phone": null,
+            "office_location": "Ground floor Department of Mathematics, Stone ware Block",
+            "biography": "Dr. Mohsin Raza is the Rector, Dean of Faculty of Applied Sciences, and Dean of Faculty of Sciences with 8.5 years of teaching and research experience in Mathematics and Applied Sciences.",
+            "research_interests": "Newtonian & Non-Newtonian Fluids, Peristaltic Flows, Flows in Arteries, Flows in Porous Medium, Magnetohydrodynamic Flows, Unsteady Flows, Micropolar Fluids, Homotopy Analysis Method",
+            "education": "Ph.D. in Mathematics (Fluid Mechanics) from International Islamic University, Islamabad; M.Phil. in Mathematics from International Islamic University, Islamabad; B.S. in Mathematics",
+            "experience": "8.5 years of teaching and research experience; Supervision of 27 MPhil Students (2013\u20132024)",
+            "publications": "1. Anti-bacterial applications for new thermal conductivity model in arteries with CNT suspended nanofluid, J. Mech. Med. Biol. (2016).\n2. CNT suspended CuO+ H2O nanofluid and energy analysis for the peristaltic flow in a permeable channel, Alexandria Eng. J. (2015).\n3. Copper oxide nanoparticles analysis with water as base fluid for peristaltic flow in permeable tube with heat transfer, Comput. Methods Programs Biomed. (2016).",
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/Mohsin Raza.webp",
+            "created_at": "2025-10-09 13:06:47",
+            "updated_at": "2025-10-09 13:06:47"
+        },
+        "education": [
+            {
+                "id": 1,
+                "faculty_id": 1,
+                "degree": "Ph.D.",
+                "field": "Mathematics (Fluid Mechanics)",
+                "institution": "International Islamic University, Islamabad",
+                "year": "2016"
+            },
+            {
+                "id": 2,
+                "faculty_id": 1,
+                "degree": "M.Phil.",
+                "field": "Mathematics",
+                "institution": "International Islamic University, Islamabad",
+                "year": "2012"
+            },
+            {
+                "id": 3,
+                "faculty_id": 1,
+                "degree": "B.S.",
+                "field": "Mathematics",
+                "institution": "Not specified",
+                "year": "2008"
+            }
+        ],
+        "experience": [
+            {
+                "id": 1,
+                "faculty_id": 1,
+                "designation": "Rector \/ Dean FAS \/ Dean FS",
+                "institution": "Northern University",
+                "duration": "Current"
+            },
+            {
+                "id": 2,
+                "faculty_id": 1,
+                "designation": "Associate Professor",
+                "institution": "Northern University",
+                "duration": "8.5 years"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 1,
+                "faculty_id": 1,
+                "contact_type": "email",
+                "contact_value": "mohsin@northern.edu.pk"
+            },
+            {
+                "id": 2,
+                "faculty_id": 1,
+                "contact_type": "availability",
+                "contact_value": "FRIDAY 10:30 - 4:30PM, SUNDAY 10:30 - 4:30PM"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "14",
+            "name": "Dr. Mubashir Ahmad",
+            "position": "Director QEC \/ HoD BA \/ Assistant Professor",
+            "department": "Quality Enhancement Cell \/ Business Administration",
+            "email": "mubashir@northern.edu.pk",
+            "phone": null,
+            "office_location": "Wattar Walai, Ziarat Kaka Sahib Road, Nowshera, KP, Pakistan",
+            "biography": "Dr. Mubashir Ahmad serves as Director of Quality Enhancement Cell and Head of Business Administration Department with expertise in business administration and management sciences.",
+            "research_interests": null,
+            "education": "Ph.D. in Business Administration from SZABIST; MS in Management Science from COMSATS Institute of IT; MBA in HRM from IMS, University of Peshawar; BSc in Computer Science from University of Peshawar",
+            "experience": null,
+            "publications": null,
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/Mubsir Ahmad (Assistent Professor)2.webp",
+            "created_at": "2025-10-09 13:06:48",
+            "updated_at": "2025-10-09 13:06:48"
+        },
+        "education": [
+            {
+                "id": 49,
+                "faculty_id": 14,
+                "degree": "Ph.D.",
+                "field": "Business Administration",
+                "institution": "SZABIST",
+                "year": "2020"
+            },
+            {
+                "id": 50,
+                "faculty_id": 14,
+                "degree": "MS",
+                "field": "Management Science",
+                "institution": "COMSATS Institute of IT",
+                "year": "2015"
+            },
+            {
+                "id": 51,
+                "faculty_id": 14,
+                "degree": "MBA",
+                "field": "HRM",
+                "institution": "IMS, University of Peshawar",
+                "year": "2010"
+            },
+            {
+                "id": 52,
+                "faculty_id": 14,
+                "degree": "BSc",
+                "field": "Computer Science",
+                "institution": "University of Peshawar",
+                "year": "2006"
+            }
+        ],
+        "experience": [
+            {
+                "id": 16,
+                "faculty_id": 14,
+                "designation": "Director QEC \/ HoD BA \/ Assistant Professor",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 15,
+                "faculty_id": 14,
+                "contact_type": "email",
+                "contact_value": "mubashir@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "11",
+            "name": "Dr. Muhammad Sajjad Ali Khan",
+            "position": "Assistant Professor",
+            "department": "Department of Mathematics",
+            "email": "sajjad@northern.edu.pk",
+            "phone": null,
+            "office_location": "Department of Mathematics, Northern University",
+            "biography": "Dr. Muhammad Sajjad Ali Khan is an Assistant Professor in the Department of Mathematics. He earned his Ph.D. in Mathematics from Hazara University, Mansehra, where his thesis focused on \"Pythagorean hesitant fuzzy sets and their application to group decision making problems.\"",
+            "research_interests": "Fuzzy Algebra, Hyperalgebras, Decision Making, Hesitant Fuzzy Sets, Aggregation Operators, LA-semigroups, Pythagorean Fuzzy Sets",
+            "education": "Ph.D. in Mathematics from Hazara University, Mansehra (CGPA: 3.7); M.Phil. in Mathematics from Hazara University, Mansehra (CGPA: 3.4); M.Sc. in Mathematics from University of Science & Tech, Bannu (83%)",
+            "experience": "Visiting Lecturer - Khushal Khan Khattak University, Karak (May 2022 - Present); Assistant Professor (IPFP Fellow) - Khushal Khan Khattak University, Karak (May 2021 - May 2022); Lecturer - Institute of Numerical Science, KUST, Kohat (Feb 2020 - May 2021); Visiting Lecturer - G.P.G.C. Bannu & UST Bannu (Sep 2015 - Feb 2018)",
+            "publications": null,
+            "awards": "Top 2% Scientist (Stanford\/Elsevier) - 2021, 2022, 2024; Founder of the \"Pythagorean Hesitant Fuzzy Set\" concept; Cumulative Research Impact Factor: 106.511",
+            "profile_image": "assets\/img\/faculty\/drsajjad.webp",
+            "created_at": "2025-10-09 13:06:48",
+            "updated_at": "2025-10-09 13:06:48"
+        },
+        "education": [
+            {
+                "id": 36,
+                "faculty_id": 11,
+                "degree": "Ph.D.",
+                "field": "Mathematics",
+                "institution": "Hazara University, Mansehra",
+                "year": "2018"
+            },
+            {
+                "id": 37,
+                "faculty_id": 11,
+                "degree": "M.Phil.",
+                "field": "Mathematics",
+                "institution": "Hazara University, Mansehra",
+                "year": "2014"
+            },
+            {
+                "id": 38,
+                "faculty_id": 11,
+                "degree": "M.Sc.",
+                "field": "Mathematics",
+                "institution": "University of Science & Tech, Bannu",
+                "year": "2010"
+            }
+        ],
+        "experience": [
+            {
+                "id": 13,
+                "faculty_id": 11,
+                "designation": "Assistant Professor",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 12,
+                "faculty_id": 11,
+                "contact_type": "email",
+                "contact_value": "sajjad@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "3",
+            "name": "Dr. Shoaib Munawar",
+            "position": "Dean FEIT",
+            "department": "Faculty of Engineering and Information Technology",
+            "email": "shoaib@northern.edu.pk",
+            "phone": null,
+            "office_location": "Wattar Walai, Ziarat Kaka Sahib Road, Nowshera, KP, Pakistan",
+            "biography": "Dr. Shoaib Munawar is the Dean of Faculty of Engineering and Information Technology with expertise in electrical and computer engineering.",
+            "research_interests": null,
+            "education": "Ph.D. in Electrical and Computer Engineering from International Islamic University, Islamabad (IIUI); MS in Electrical Engineering from University of Engineering and Technology (UET); BS in Electrical Engineering from University of WAH",
+            "experience": null,
+            "publications": null,
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/Dr Shoaib Munawar.webp",
+            "created_at": "2025-10-09 13:06:47",
+            "updated_at": "2025-10-09 13:06:47"
+        },
+        "education": [
+            {
+                "id": 8,
+                "faculty_id": 3,
+                "degree": "Ph.D.",
+                "field": "Electrical and Computer Engineering",
+                "institution": "International Islamic University, Islamabad (IIUI)",
+                "year": "2020"
+            },
+            {
+                "id": 9,
+                "faculty_id": 3,
+                "degree": "MS",
+                "field": "Electrical Engineering",
+                "institution": "University of Engineering and Technology (UET)",
+                "year": "2015"
+            },
+            {
+                "id": 10,
+                "faculty_id": 3,
+                "degree": "BS",
+                "field": "Electrical Engineering",
+                "institution": "University of WAH",
+                "year": "2012"
+            }
+        ],
+        "experience": [
+            {
+                "id": 5,
+                "faculty_id": 3,
+                "designation": "Dean FEIT",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 4,
+                "faculty_id": 3,
+                "contact_type": "email",
+                "contact_value": "shoaib@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "13",
+            "name": "Dr. Shumaila Malik",
+            "position": "Controller of Examinations \/ Assistant Professor",
+            "department": "Department of Business Administration",
+            "email": "shumaila@northern.edu.pk",
+            "phone": null,
+            "office_location": "Northern University, Nowshera",
+            "biography": "Dr. Shumaila Malik serves as Controller of Examinations and Assistant Professor in Business Administration with extensive experience in academic administration and teaching.",
+            "research_interests": null,
+            "education": "Ph.D. in Education from Northern University (2025); M.S. in Education from Northern University (2016); M.S. in Business Administration (HR) from Northern University (2014); Master of Education from Northern University (2011); M.B.A. from Northern University (2010); B.Ed. from University of Peshawar (2010)",
+            "experience": "Controller of Examinations - Northern University, Nowshera (April 2024 - Present); Controller of Examinations (A) - Northern University, Nowshera (September 2022 - March 2024); Additional Controller of Examinations - Northern University, Nowshera (April 2021 - September 2022); Assistant Professor, Business Administration - Northern University, Nowshera (2016 - Present); Head of Department, Business Administration - Northern University, Nowshera (2016 - 2020); Lecturer, Business Administration - Northern University, Nowshera (2011 - 2015); Teacher - Army Public School & College, Nowshera Cantt (2007 - 2011)",
+            "publications": null,
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/Shumaila Malik2.webp",
+            "created_at": "2025-10-09 13:06:48",
+            "updated_at": "2025-10-09 13:06:48"
+        },
+        "education": [
+            {
+                "id": 43,
+                "faculty_id": 13,
+                "degree": "Ph.D.",
+                "field": "Education",
+                "institution": "Northern University",
+                "year": "2025"
+            },
+            {
+                "id": 44,
+                "faculty_id": 13,
+                "degree": "M.S.",
+                "field": "Education",
+                "institution": "Northern University",
+                "year": "2016"
+            },
+            {
+                "id": 45,
+                "faculty_id": 13,
+                "degree": "M.S.",
+                "field": "Business Administration (HR)",
+                "institution": "Northern University",
+                "year": "2014"
+            },
+            {
+                "id": 46,
+                "faculty_id": 13,
+                "degree": "Master of Education",
+                "field": "Education",
+                "institution": "Northern University",
+                "year": "2011"
+            },
+            {
+                "id": 47,
+                "faculty_id": 13,
+                "degree": "M.B.A.",
+                "field": "Business Administration",
+                "institution": "Northern University",
+                "year": "2010"
+            },
+            {
+                "id": 48,
+                "faculty_id": 13,
+                "degree": "B.Ed.",
+                "field": "Education",
+                "institution": "University of Peshawar",
+                "year": "2010"
+            }
+        ],
+        "experience": [
+            {
+                "id": 15,
+                "faculty_id": 13,
+                "designation": "Controller of Examinations \/ Assistant Professor",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 14,
+                "faculty_id": 13,
+                "contact_type": "email",
+                "contact_value": "shumaila@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "4",
+            "name": "Dr. Syed Tahir Ali Shah",
+            "position": "Registrar \/ HoD Urdu \/ Associate Professor",
+            "department": "Department of Urdu \/ Administration",
+            "email": "tahir@northern.edu.pk",
+            "phone": null,
+            "office_location": "Wattar Walai, Ziarat Kaka Sahib Road, Nowshera, KP, Pakistan",
+            "biography": "Dr. Syed Tahir Ali Shah serves as the Registrar of the university and Head of Urdu Department with extensive experience in academic administration and Urdu literature.",
+            "research_interests": null,
+            "education": "Ph.D. in Urdu from Northern University; M.Phil. in Urdu from Northern University; MA in Urdu from University of Peshawar; BA in Urdu from University of Peshawar",
+            "experience": null,
+            "publications": null,
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/Tahir Ali Shah.webp",
+            "created_at": "2025-10-09 13:06:47",
+            "updated_at": "2025-10-09 13:06:47"
+        },
+        "education": [
+            {
+                "id": 11,
+                "faculty_id": 4,
+                "degree": "Ph.D.",
+                "field": "Urdu",
+                "institution": "Northern University",
+                "year": "2020"
+            },
+            {
+                "id": 12,
+                "faculty_id": 4,
+                "degree": "M.Phil.",
+                "field": "Urdu",
+                "institution": "Northern University",
+                "year": "2015"
+            },
+            {
+                "id": 13,
+                "faculty_id": 4,
+                "degree": "MA",
+                "field": "Urdu",
+                "institution": "University of Peshawar",
+                "year": "2010"
+            },
+            {
+                "id": 14,
+                "faculty_id": 4,
+                "degree": "BA",
+                "field": "Urdu",
+                "institution": "University of Peshawar",
+                "year": "2008"
+            }
+        ],
+        "experience": [
+            {
+                "id": 6,
+                "faculty_id": 4,
+                "designation": "Registrar \/ HoD Urdu",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 5,
+                "faculty_id": 4,
+                "contact_type": "email",
+                "contact_value": "tahir@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "9",
+            "name": "Fiaz Ur Rehman",
+            "position": "Coordinator Mathematics Department \/ Assistant Director AS&R",
+            "department": "Department of Mathematics",
+            "email": "fiaz@northern.edu.pk",
+            "phone": null,
+            "office_location": "Department of Mathematics, Northern University",
+            "biography": "Fiaz Ur Rehman is a Lecturer and Coordinator of the Mathematics Department at Northern University, Nowshera. With over 8.5 years of teaching experience across multiple institutions, he has developed strong expertise in mathematics education and departmental coordination.",
+            "research_interests": "Fluid Mechanics, Numerical Analysis, Artificial Intelligence, Differential Equations, Bio-fluid Dynamics, Mathematical Modeling, Algorithm Development",
+            "education": "M.Phil in Applied Mathematics from Northern University; M.Sc in Mathematics from International Islamic University, Islamabad; B.Sc in Double Mathematics & Physics from Asghar Mall Degree College, Rawalpindi",
+            "experience": "Lecturer & Coordinator - Northern University, Nowshera (2020 - Present); Lecturer & Course Coordinator - EPICS, Institute of Management Sciences, Rawalpindi (2013 - 2017); Lecturer - Prince Salman Colleges of Professional Education (2009 - 2010)",
+            "publications": "Co-author: \"Biomechanics of electro-kinetically modulated peristaltic motion of bio-fluid through a divergent complex wavy channel\" - Canadian Journal of Physics (2020) | Impact Factor: 1.032",
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/FiazzMath.webp",
+            "created_at": "2025-10-09 13:06:47",
+            "updated_at": "2025-10-09 13:06:47"
+        },
+        "education": [
+            {
+                "id": 29,
+                "faculty_id": 9,
+                "degree": "M.Phil",
+                "field": "Applied Mathematics",
+                "institution": "Northern University",
+                "year": "2019"
+            },
+            {
+                "id": 30,
+                "faculty_id": 9,
+                "degree": "M.Sc",
+                "field": "Mathematics",
+                "institution": "International Islamic University, Islamabad",
+                "year": "2013"
+            },
+            {
+                "id": 31,
+                "faculty_id": 9,
+                "degree": "B.Sc",
+                "field": "Double Mathematics & Physics",
+                "institution": "Asghar Mall Degree College, Rawalpindi",
+                "year": "2009"
+            }
+        ],
+        "experience": [
+            {
+                "id": 11,
+                "faculty_id": 9,
+                "designation": "Coordinator Mathematics Department \/ Assistant Director AS&R",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 10,
+                "faculty_id": 9,
+                "contact_type": "email",
+                "contact_value": "fiaz@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "6",
+            "name": "Khurram Shahzad",
+            "position": "Deputy Registrar - Administration \/ Assistant Professor",
+            "department": "Administration \/ Business Administration",
+            "email": "khurram@northern.edu.pk",
+            "phone": null,
+            "office_location": "Wattar Walai, Ziarat Kaka Sahib Road, Nowshera, KP, Pakistan",
+            "biography": "Khurram Shahzad serves as Deputy Registrar for Administration and Assistant Professor in Business Administration with expertise in management sciences.",
+            "research_interests": null,
+            "education": "Ph.D. in Management Science (In Progress) from Qurtuba University; MS in Business Administration from Northern University; MBA from Northern University; BBA from Northern University",
+            "experience": null,
+            "publications": null,
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/Khurram Shahzad2.webp",
+            "created_at": "2025-10-09 13:06:47",
+            "updated_at": "2025-10-09 13:06:47"
+        },
+        "education": [
+            {
+                "id": 17,
+                "faculty_id": 6,
+                "degree": "Ph.D.",
+                "field": "Management Science (In Progress)",
+                "institution": "Qurtuba University",
+                "year": "Ongoing"
+            },
+            {
+                "id": 18,
+                "faculty_id": 6,
+                "degree": "MS",
+                "field": "Business Administration",
+                "institution": "Northern University",
+                "year": "2018"
+            },
+            {
+                "id": 19,
+                "faculty_id": 6,
+                "degree": "MBA",
+                "field": "Business Administration",
+                "institution": "Northern University",
+                "year": "2015"
+            },
+            {
+                "id": 20,
+                "faculty_id": 6,
+                "degree": "BBA",
+                "field": "Business Administration",
+                "institution": "Northern University",
+                "year": "2012"
+            }
+        ],
+        "experience": [
+            {
+                "id": 8,
+                "faculty_id": 6,
+                "designation": "Deputy Registrar - Administration \/ Assistant Professor",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 7,
+                "faculty_id": 6,
+                "contact_type": "email",
+                "contact_value": "khurram@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "12",
+            "name": "Mehik Ikram",
+            "position": "HOD\/Assistant Professor - Allied Health Department",
+            "department": "Department of Allied Health Sciences",
+            "email": "mehikikram3131@gmail.com",
+            "phone": null,
+            "office_location": "Northern University Peshawar",
+            "biography": "Mehik Ikram is HOD and Assistant Professor in the Allied Health Department at Northern University Peshawar. With extensive experience in medical laboratory technology and molecular biology, she brings both academic expertise and practical clinical knowledge to her teaching role.",
+            "research_interests": "Molecular Biology, Genetics, Medical Laboratory Technology, Dyslipidemia, Diabetes Management, Malaria Diagnosis, Hematology",
+            "education": "M.Phil in Molecular Biology and Genetics from Khyber Medical University (KMU) (2020-2023); BS HONS in Medical Laboratory Technology from Khyber Medical University (KMU) (2014-2018); F.Sc Pre-Medical from BISE Peshawar (2014); Matric Science from BISE Mardan (2012)",
+            "experience": "HOD\/Assistant Professor - Northern University Peshawar (Current); Lecturer - Premier Institute of Health and Management Sciences, Peshawar (November 2022 - October 2024); Lecturer - Imperial Education System (July 2021 - August 2022); Lab Technologist - New DOCTOR Medical Laboratory (January 2019 - December 2020); Clinical Training - Hayatabad Medical Complex & Lady Reading Hospital (18 months program)",
+            "publications": null,
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/Madam Mehak.webp",
+            "created_at": "2025-10-09 13:06:48",
+            "updated_at": "2025-10-09 13:06:48"
+        },
+        "education": [
+            {
+                "id": 39,
+                "faculty_id": 12,
+                "degree": "M.Phil",
+                "field": "Molecular Biology and Genetics",
+                "institution": "Khyber Medical University (KMU)",
+                "year": "2023"
+            },
+            {
+                "id": 40,
+                "faculty_id": 12,
+                "degree": "BS HONS",
+                "field": "Medical Laboratory Technology",
+                "institution": "Khyber Medical University (KMU)",
+                "year": "2018"
+            },
+            {
+                "id": 41,
+                "faculty_id": 12,
+                "degree": "F.Sc",
+                "field": "Pre-Medical",
+                "institution": "BISE Peshawar",
+                "year": "2014"
+            },
+            {
+                "id": 42,
+                "faculty_id": 12,
+                "degree": "Matric",
+                "field": "Science",
+                "institution": "BISE Mardan",
+                "year": "2012"
+            }
+        ],
+        "experience": [
+            {
+                "id": 14,
+                "faculty_id": 12,
+                "designation": "HOD\/Assistant Professor - Allied Health Department",
+                "institution": "Northern University Peshawar",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 13,
+                "faculty_id": 12,
+                "contact_type": "email",
+                "contact_value": "mehikikram3131@gmail.com"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "5",
+            "name": "Muhammad Ihsan",
+            "position": "Additional Registrar \/ Deputy Director QEC",
+            "department": "Administration \/ Quality Enhancement Cell",
+            "email": "ihsan@northern.edu.pk",
+            "phone": null,
+            "office_location": "Wattar Walai, Ziarat Kaka Sahib Road, Nowshera, KP, Pakistan",
+            "biography": "Muhammad Ihsan serves as Additional Registrar and Deputy Director of Quality Enhancement Cell with expertise in management and administration.",
+            "research_interests": null,
+            "education": "MS in Management Science from Abasyn University, Islamabad; MBA in Marketing from NUML University, Islamabad",
+            "experience": null,
+            "publications": null,
+            "awards": null,
+            "profile_image": "assets\/img\/faculty\/IhsanSb.webp",
+            "created_at": "2025-10-09 13:06:47",
+            "updated_at": "2025-10-09 13:06:47"
+        },
+        "education": [
+            {
+                "id": 15,
+                "faculty_id": 5,
+                "degree": "MS",
+                "field": "Management Science",
+                "institution": "Abasyn University, Islamabad",
+                "year": "2018"
+            },
+            {
+                "id": 16,
+                "faculty_id": 5,
+                "degree": "MBA",
+                "field": "Marketing",
+                "institution": "NUML University, Islamabad",
+                "year": "2015"
+            }
+        ],
+        "experience": [
+            {
+                "id": 7,
+                "faculty_id": 5,
+                "designation": "Additional Registrar \/ Deputy Director QEC",
+                "institution": "Northern University",
+                "duration": "Current"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 6,
+                "faculty_id": 5,
+                "contact_type": "email",
+                "contact_value": "ihsan@northern.edu.pk"
+            }
+        ]
+    },
+    {
+        "profile": {
+            "id": "2",
+            "name": "Prof. Dr. Muhammad Naeemullah Bajwa",
+            "position": "Dean FASS \/ Professor (Education)",
+            "department": "Department of Education",
+            "email": "naeemullah@northern.edu.pk",
+            "phone": null,
+            "office_location": "Northern University, Nowshera",
+            "biography": "Professor Dr. Muhammad Naeemullah Bajwa is the Dean of Faculty of Arts and Social Sciences and Professor of Education with extensive experience in educational research and teacher education.",
+            "research_interests": "Educational Research, Teacher Education, Curriculum Development",
+            "education": "Ph.D. in Education from UIER, University of Arid Agriculture, Rawalpindi (2007); M.A. in English from University of the Punjab, Lahore (1993); B.Ed. from University of the Punjab, Lahore (1986); B.Sc. from University of the Punjab, Lahore (1982)",
+            "experience": "Dean FASS - Northern University, Nowshera (August 2025 - Present); Professor\/HOD - Northern University, Nowshera (March 2024 - Present); Associate Professor\/HOD - Northern University, Nowshera (February 2020 - February 2024); Director\/Professor - SOUL Institute, Riphah International University (April 2014 - January 2020)",
+            "publications": "Published 45+ research papers in national and international journals; Author of 2 books on education",
+            "awards": "HEC Approved Supervisor; Recipient of awards and appreciation certificates from HEC and Ministry of Education",
+            "profile_image": "assets\/img\/faculty\/Dr. M Naeemullah.webp",
+            "created_at": "2025-10-09 13:06:47",
+            "updated_at": "2025-10-09 13:06:47"
+        },
+        "education": [
+            {
+                "id": 4,
+                "faculty_id": 2,
+                "degree": "Ph.D.",
+                "field": "Education",
+                "institution": "UIER, University of Arid Agriculture, Rawalpindi",
+                "year": "2007"
+            },
+            {
+                "id": 5,
+                "faculty_id": 2,
+                "degree": "M.A.",
+                "field": "English",
+                "institution": "University of the Punjab, Lahore",
+                "year": "1993"
+            },
+            {
+                "id": 6,
+                "faculty_id": 2,
+                "degree": "B.Ed.",
+                "field": "Education",
+                "institution": "University of the Punjab, Lahore",
+                "year": "1986"
+            },
+            {
+                "id": 7,
+                "faculty_id": 2,
+                "degree": "B.Sc.",
+                "field": "Science",
+                "institution": "University of the Punjab, Lahore",
+                "year": "1982"
+            }
+        ],
+        "experience": [
+            {
+                "id": 3,
+                "faculty_id": 2,
+                "designation": "Dean FASS \/ Professor",
+                "institution": "Northern University",
+                "duration": "Current"
+            },
+            {
+                "id": 4,
+                "faculty_id": 2,
+                "designation": "Professor\/HOD",
+                "institution": "Northern University",
+                "duration": "March 2024 - Present"
+            }
+        ],
+        "contact_info": [
+            {
+                "id": 3,
+                "faculty_id": 2,
+                "contact_type": "email",
+                "contact_value": "naeemullah@northern.edu.pk"
+            }
+        ]
+    }
+]

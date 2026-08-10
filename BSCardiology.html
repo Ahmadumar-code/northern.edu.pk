@@ -1,0 +1,1495 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css" />
+    <link rel="stylesheet" href="assets1/css/academic_program.css" />
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/animate.min.css" />
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="assets/css/nice-select.min.css" />
+    <link rel="stylesheet" href="assets/css/magnific.min.css" />
+    <link rel="stylesheet" href="assets/css/slick.min.css" />
+    <link rel="stylesheet" href="assets/css/inpage-style.css" />
+    <link rel="stylesheet" href="assets/css/owl.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <style>
+      .list-group-item.active {
+        border-color: transparent;
+      }
+
+      .main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+      }
+      .table-bordered td,
+      .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+      }
+      .table-head td {
+    color: #ffffff !important;
+    background-color: #3b3f95;
+    font-weight: 600;
+}
+      /* Make text wrap for small screens */
+      @media (max-width: 600px) {
+        .table-bordered td,
+        .table-bordered th {
+          white-space: normal;
+        }
+      }
+      .content h2 {
+        text-align: center;
+        color: #333;
+      }
+
+      /* h4 {
+            text-align: center;
+        } */
+
+      .content {
+        text-align: justify;
+        font-weight: 500;
+        color: black;
+      }
+
+      h2 {
+        text-align: center;
+      }
+
+      p {
+        margin-top: 1em;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        color: #333;
+      }
+
+      .content {
+        margin: 20px auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      h2,
+      h3 {
+        text-align: center;
+        color: #333;
+      }
+
+      /* h4 {
+            margin-top: 20px;
+            color: #555;
+        } */
+
+      p,
+      ul {
+        text-align: justify;
+        margin: 10px 0;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 10px;
+      }
+
+      .example-project {
+        font-style: italic;
+        color: #666;
+      }
+
+      .white-icon {
+        color: white;
+      }
+
+      .enhanced-logo img {
+        width: 150px;
+        height: auto;
+      }
+
+      .apply-now-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 20px;
+        font-size: 16px;
+        white-space: nowrap;
+        min-width: 120px;
+        height: 40px;
+        line-height: 1;
+      }
+
+      @media (min-width: 768px) and (max-width: 991px) {
+        #eng-container {
+          line-height: 1.6;
+          max-width: 700px;
+          margin: 0 auto;
+          padding: 30px;
+          background-color: white;
+        }
+
+        #margin-bottom {
+          margin-bottom: 30px;
+        }
+
+        #margin-top {
+          margin-top: 30px;
+        }
+
+        .content {
+          margin-bottom: -130px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 105px !important;
+          margin-top: 50px !important;
+        }
+
+        #main-head {
+          font-size: 22px !important;
+        }
+
+        #admin-sub-head {
+          font-size: 14px !important;
+        }
+
+        .fee {
+          margin-top: 30px !important;
+        }
+
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          /* margin-left: -46px;
+              width: 308px; */
+          margin-bottom: -130px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        #main-head {
+          font-size: 22px !important;
+        }
+
+        #admin-sub-head {
+          font-size: 20px !important;
+        }
+
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+        }
+
+        .apply-para {
+          margin-left: -70px;
+        }
+
+        .apply-para-2 {
+          margin-top: 45px;
+        }
+
+        #admision-form {
+          margin-left: -70px;
+        }
+
+        .fee {
+          margin-top: 30px !important;
+        }
+
+        #text-center {
+          text-align: center;
+        }
+
+        .table-colored-row {
+          background-color: #3e4095;
+          color: #fff;
+          font-weight: bold;
+          font-size: 14px;
+        }
+
+        .table-col {
+          font-size: 14px;
+        }
+
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 100%;
+        }
+
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 100%;
+          margin-bottom: -130px;
+        }
+
+        #margin-bottom {
+          margin-bottom: 30px;
+        }
+
+        #margin-top {
+          margin-top: 30px;
+        }
+
+        .fixed-navbar {
+          border-bottom: 2px solid #3e4095;
+          position: fixed;
+          top: 0;
+          left: 0;
+          background-color: white;
+          padding: 10px 20px;
+          z-index: 1000;
+          margin-top: -30px;
+          margin-left: -30px;
+          width: 115% !important;
+        }
+      }
+
+      @media (max-width: 400px) {
+        #main-head {
+          font-size: 22px !important;
+        }
+
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 335px;
+        }
+
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 330px;
+          margin-bottom: -130px;
+        }
+      }
+
+      @media (max-width: 380px) {
+        #main-head {
+          font-size: 22px !important;
+        }
+
+        #admin-sub-head {
+          font-size: 17px !important;
+        }
+
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+          font-size: 16px !important;
+        }
+
+        .table-colored-row {
+          background-color: #3e4095;
+          color: #fff;
+          font-weight: bold;
+          font-size: 14px;
+        }
+
+        .table-col {
+          font-size: 14px;
+        }
+
+        .main-table {
+          width: 300px !important;
+        }
+
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 327px;
+        }
+
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0px;
+          width: 318px;
+          margin-bottom: -130px;
+        }
+      }
+
+      @media (max-width: 100%) {
+        #main-head {
+          font-size: 22px !important;
+        }
+
+        #admin-sub-head {
+          font-size: 16px !important;
+        }
+
+        #apply-head {
+          margin-top: 40px;
+          margin-left: -70px;
+          font-size: 16px !important;
+        }
+
+        #degree-desc {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: 0;
+          width: 312px;
+        }
+
+        .content {
+          padding: 20px;
+          background: #fff;
+          border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          color: black;
+          margin-top: 25px;
+          margin-left: -11px;
+          width: 310px;
+          margin-bottom: -130px;
+        }
+
+        .main-table {
+          width: 300px !important;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .footer-area {
+          padding-left: 10px !important;
+          padding-right: 10px !important;
+        }
+
+        .custom-container-footer {
+          padding-left: 10px !important;
+          padding-right: 10px !important;
+        }
+
+        .widget_about .details {
+          text-align: center !important;
+        }
+
+        .widget_nav_menu {
+          text-align: center !important;
+        }
+
+        .widget_contact {
+          text-align: center !important;
+        }
+      }
+
+      @media (max-width: 768px) {
+        /* Hide the menu initially */
+        .navbar-collapse {
+          display: none;
+        }
+
+        /* Show the menu when the show class is added */
+        .navbar-collapse.show {
+          display: block;
+        }
+      }
+
+      @media (max-width: 448px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 105px !important;
+          margin-top: 30px !important;
+        }
+      }
+
+      @media (max-width: 400px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 90px !important;
+          margin-top: 30px !important;
+        }
+      }
+
+      @media (max-width: 380px) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 80px !important;
+          margin-top: 30px !important;
+        }
+      }
+
+      @media (max-width: 100%) {
+        .apply-now-btn {
+          font-size: 16px !important;
+          padding: 25px 40px !important;
+          margin-right: 75px !important;
+          margin-top: 30px !important;
+        }
+      }
+
+      .preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        /* Ensure it's above other content */
+      }
+
+      .preloader .loader {
+        border: 6px solid #f3f3f3;
+        /* Light grey */
+        border-top: 6px solid #3e4095;
+        /* Blue */
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* MSBusiness-style FAQ / Accordion tweaks */
+      /* #BSAnesthesiaAccordion .accordion-item {
+                    border: 1px solid rgba(62,64,149,0.12);
+                    border-radius: 8px;
+                    overflow: hidden;
+                    margin-bottom: 12px;
+                    background: #fff;
+                }
+
+                #BSAnesthesiaAccordion .accordion-button {
+                    background: linear-gradient(90deg,#3e4095 0%, #5a5fcf 100%);
+                    color: #fff;
+                    font-weight: 600;
+                    padding: 0.9rem 1.2rem;
+                    border: none;
+                }
+
+                #BSAnesthesiaAccordion .accordion-button:not(.collapsed) {
+                    background: #2f3180;
+                    color: #fff;
+                    box-shadow: none;
+                }
+
+                #BSAnesthesiaAccordion .accordion-button::after {
+                    filter: invert(1) brightness(1.2);
+                }
+
+                #BSAnesthesiaAccordion .accordion-body {
+                    background: #ffffff;
+                    color: #333;
+                    padding: 1rem 1.2rem;
+                    border-left: 4px solid #3e4095;
+                    font-weight: 500;
+                } */
+
+      @media (max-width: 576px) {
+        #BSAnesthesiaAccordion .accordion-button {
+          font-size: 14px;
+          padding: 0.7rem 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+    <body class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <img src="assets1/images/bscardiologytec.webp" alt="BS Cardiology program - Expert training in cardiology care at Northern University"  style="max-width: 100%; height: auto;" />
+
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">4 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <!-- <li class="list-group-item" id="program-list" type="button" data-target="accreditation">Accreditation</li> -->
+                        <li class="list-group-item" id="program-list" type="button" data-target="Teaching-hospital">Teaching Hospital</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        
+        
+        
+        
+        
+        <div id="credit-hours" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Degree Requirements</h2>
+            <table class="table table-bordered main-table">
+                <thead>
+                    <tr class="table-colored-row">
+                        <th class="table-col">Areas</th>
+                        <th class="table-col">Credit Hours</th>
+                        <th class="table-col">Courses</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td class="table-col">General Education</td>
+                        <td class="table-col">37</td>
+                        <td class="table-col">16</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Allied Health Common Core</td>
+                        <td class="table-col">37</td>
+                        <td class="table-col">15</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Discipline-Specific Major Courses</td>
+                        <td class="table-col">59</td>
+                        <td class="table-col">20</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Supervised Clinical Internship</td>
+                        <td class="table-col">3</td>
+                        <td class="table-col">-</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Capstone/Research project</td>
+                        <td class="table-col">03</td>
+                        <td class="table-col">-</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Total</td>
+                        <td class="table-col"><strong>139</strong></td>
+                        <td class="table-col"><strong>51</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+         </div>
+        
+        
+        
+                     <!-- <div id="credit-hours" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Degree Requirements</h2>
+            <table class="table table-bordered main-table">
+                <thead>
+                    <tr class="table-colored-row">
+                        <th class="table-col">Areas</th>
+                        <th class="table-col">Credit Hours</th>
+                        <th class="table-col">Courses</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td class="table-col">Allied Health Common Core</td>
+                        <td class="table-col">37</td>
+                        <td class="table-col">15</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">General Education Requirements</td>
+                        <td class="table-col">34</td>
+                        <td class="table-col">15</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Interdisciplinary</td>
+                        <td class="table-col">12</td>
+                        <td class="table-col">5</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Major Domain Core</td>
+                        <td class="table-col">49</td>
+                        <td class="table-col">19</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Internship</td>
+                        <td class="table-col">03</td>
+                        <td class="table-col">-</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Capstone/Research project</td>
+                        <td class="table-col">03</td>
+                        <td class="table-col">-</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Total</td>
+                        <td class="table-col"><strong>138</strong></td>
+                        <td class="table-col"><strong>54</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+         </div> -->
+
+<div id="fyp-research" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Final Year Project (FYP) and Research</h2>
+
+    <p class="desc">
+        The program culminates in a Research or clinical/lab based project where students demonstrate their technical expertise in cardiovascular sciences. Examples include comparative studies on non-invasive cardiac diagnostic techniques, efficacy of advanced echocardiography or ETT protocols, and efficiency analysis of cardiac catheterization and imaging technologies. This process includes a formal viva and a practical technical demonstration.
+    </p>
+
+    <p class="desc">
+        <strong>Research Areas:</strong> Non-invasive cardiac testing methods, automated electrocardiography (ECG/EKG) interpretation, advances in echocardiography (Echo), stress testing innovations, and safety tracking protocols within Intensive Cardiac Care Units (ICCU) and cath labs.
+    </p>
+
+    <p class="desc">
+        <strong>Research Opportunities:</strong> Northern University promotes a culture of scientific research. Students have the opportunity to engage in clinical projects that address current challenges in the diagnosis, monitoring, and treatment of heart diseases and vascular disorders at the Qazi Hussain Ahmed Medical Complex, Nowshera. With guidance from experienced faculty mentors, students can publish their clinical findings, contributing directly to advancements in the field of cardiovascular technology.
+    </p>
+</div>
+
+
+        
+<div id="hod-message" class="content">
+  <div class="empty"></div>
+  <h2 class="title blue" id="main-head">HoD Message</h2>
+  <br />
+  <div>
+    
+    <p class="desc">
+      Welcome to the Department of Allied Health at Northern University, Nowshera.
+    </p>
+    <p class="desc">
+      The Department of Allied Health at Northern University warmly welcomes students who are passionate about healthcare, diagnostics, and patient rehabilitation.
+    </p>
+    
+    <p class="desc">
+      Our programs are designed to provide a rich blend of theory, hands-on clinical training, and academic excellence. We aim to develop students' practical skills, professional ethics, and research-driven thinking while fostering a deep understanding of modern healthcare.
+    </p>
+    
+    <p class="desc">
+      Our curriculum offers HEC-recognized programs (Dental, MLT, Radiology, Surgical, Anesthesia, Aesthetic Technology, Cardiology, Speech & Language Pathology , Optometry, Emergency Care, Clinical Psychology, and DPT), encouraging students to explore advanced medical practices. Through interactive teaching, state-of-the-art lab work, and clinical training in affiliated hospitals, we ensure an engaging learning experience. Additionally, our department provides career-ready opportunities in hospitals and diagnostic centers, allowing students to refine their clinical skills, conduct research, and showcase their talents.
+    </p>
+
+    <p class="desc mt-4">
+      We are committed to guiding our students toward academic and personal success, preparing them to handle the responsibility of human lives. If you are passionate about the study of Allied Health Sciences, we would be delighted to have you join us!
+    </p>
+    
+    <br />
+    <p>
+      <strong class="blue fs-5">Mehik Ikram</strong><br />
+      <span class="desc">Head of Department, Allied Health, Northern University, Nowshera</span>
+    </p>
+  </div>
+</div>
+
+       <div class="col-lg-12 mt-3 bottom">
+
+<div id="degree-desc" class="content">
+    <div class="empty"></div>
+    <h1 class="title" id="main-head">Degree Description</h1>
+    <p class="desc">
+        The BS Cardiology Technology program at Northern University, Nowshera, provides a comprehensive education in cardiovascular sciences, non-invasive cardiac diagnostic testing, and advanced cardiac care technologies. As a highly demanding and critical allied health sciences degree, this program equips students with the essential clinical skills to assist in the diagnosis, monitoring, and treatment of heart diseases and vascular disorders.
+        <br><br>
+        Our modern curriculum covers a wide range of essential topics, including cardiac anatomy and physiology, electrocardiography (ECG/EKG), echocardiography (Echo), exercise tolerance testing (ETT), cardiac catheterization, and intensive cardiac care unit (ICCU) protocols, with a strong focus on hands-on technical training. Guided by experienced faculty, students gain invaluable clinical experience and real-world exposure through dedicated clinical rotations at the Qazi Hussain Ahmed Medical Complex.
+        <br><br>
+        Join us at Northern University to explore the dynamic field of cardiovascular technology and develop the specialized skills required for a successful and rewarding career in cardiac perfusion, clinical diagnostics, health rehabilitation, and the rapidly growing healthcare sector.
+    </p>
+    <br/>
+
+    <div class="accordion" id="accordionCardioTech">
+
+        <!-- 1 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOneCardio">
+                <button class="accordion-button collapsed" type="button" 
+                     data-bs-target="#collapseOneCardio" aria-expanded="false" aria-controls="collapseOneCardio">
+                    What is the scope of BS Cardiology Technology in Pakistan?
+                </button>
+            </h2>
+            <div id="collapseOneCardio" class="accordion-collapse collapse"
+                aria-labelledby="headingOneCardio" data-bs-parent="#accordionCardioTech">
+                <div class="accordion-body">
+                    <p class="desc">
+                        The scope of BS Cardiology Technology in Pakistan is exceptionally bright due to the increasing focus on specialized cardiac care centers. Graduates can find premium career opportunities as cardiac technologists, echocardiographers, ETT technicians, and cath lab assistants in public and private cardiology hospitals, specialized heart institutes, diagnostic clinics, and emergency trauma centers.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwoCardio">
+                <button class="accordion-button collapsed" type="button" 
+                     data-bs-target="#collapseTwoCardio" aria-expanded="false" aria-controls="collapseTwoCardio">
+                    Does Northern University provide practical hands-on training for cardiology students?
+                </button>
+            </h2>
+            <div id="collapseTwoCardio" class="accordion-collapse collapse"
+                aria-labelledby="headingTwoCardio" data-bs-parent="#accordionCardioTech">
+                <div class="accordion-body">
+                    <p class="desc">
+                        Yes, intensive practical training is a mandatory part of our allied health curriculum. Students at Northern University complete structured clinical rotations at the Qazi Hussain Ahmed Medical Complex. Under expert medical supervision, you will learn to run standard ECGs, observe echocardiograms, monitor vital cardiac data, and manage state-of-the-art diagnostic machinery in real healthcare settings.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThreeCardio">
+                <button class="accordion-button collapsed" type="button" 
+                     data-bs-target="#collapseThreeCardio" aria-expanded="false" aria-controls="collapseThreeCardio">
+                    What are the admission eligibility requirements for BS Cardiology Technology?
+                </button>
+            </h2>
+            <div id="collapseThreeCardio" class="accordion-collapse collapse"
+                aria-labelledby="headingThreeCardio" data-bs-parent="#accordionCardioTech">
+                <div class="accordion-body">
+                    <p class="desc">
+                        To secure admission in the BS Cardiology Technology program at Northern University, Nowshera, candidates must have successfully completed their F.Sc (Pre-Medical) or an equivalent pre-medical certification from a recognized board with at least 50% aggregate marks.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFourCardio">
+                <button class="accordion-button collapsed" type="button" 
+                     data-bs-target="#collapseFourCardio" aria-expanded="false" aria-controls="collapseFourCardio">
+                    What primary technical skills will I learn in this program?
+                </button>
+            </h2>
+            <div id="collapseFourCardio" class="accordion-collapse collapse"
+                aria-labelledby="headingFourCardio" data-bs-parent="#accordionCardioTech">
+                <div class="accordion-body">
+                    <p class="desc">
+                        The program equips you with crucial technical competencies. You will become highly proficient in reading and interpreting standard electrocardiograms (ECGs), preparing patients for angiographies or angioplasties in cath labs, conducting exercise tolerance tests (ETTs), performing basic ultrasound screenings of the heart chambers, and applying life-saving emergency protocols during cardiac stress situations.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFiveCardio">
+                <button class="accordion-button collapsed" type="button" 
+                     data-bs-target="#collapseFiveCardio" aria-expanded="false" aria-controls="collapseFiveCardio">
+                    What is the difference between a Cardiologist and a Cardiology Technologist?
+                </button>
+            </h2>
+            <div id="collapseFiveCardio" class="accordion-collapse collapse"
+                aria-labelledby="headingFiveCardio" data-bs-parent="#accordionCardioTech">
+                <div class="accordion-body">
+                    <p class="desc">
+                        A Cardiologist is a licensed medical doctor (MBBS followed by specialized MD/FCPS) who diagnoses illnesses, prescribes medications, and performs complex heart surgeries. On the other hand, a Cardiology Technologist is an allied health professional who directly operates the diagnostic machinery (like Echo, ETT, and ECG monitors), manages high-tech cath lab installations, and coordinates medical data to assist the cardiologist during critical procedures.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+       <div class="col-lg-12 mt-3 bottom">
+    <div id="Teaching-hospital" class="content">
+        <div class="empty"></div>
+        <h1 class="title" id="main-head">Teaching Hospital</h1>
+
+        <!-- Hospital Logo -->
+        <div class="text-center mb-3">
+            <img src="assets/img/all-img/image.webp" alt="Qazi Hussain Ahmad Medical Complex Logo" style="max-width: 200px;">
+        </div>
+
+        <!-- Hospital Name -->
+        <h2 class="title blue text-center">Qazi Hussain Ahmad Medical Complex (QHAMC), Nowshera</h2>
+
+        <!-- Hospital Images -->
+        <div class="row mt-4 mb-4">
+            <div class="col-md-6">
+                <img src="assets/img/all-img/building.webp" alt="QHAMC Building" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-6">
+                <img src="assets/img/all-img/facility.webp" alt="QHAMC Clinical Facilities" class="img-fluid rounded shadow">
+            </div>
+        </div>
+
+        <!-- Hospital Description -->
+        <p class="desc">
+            <strong>Qazi Hussain Ahmad Medical Complex (QHAMC)</strong> is a state-of-the-art tertiary care hospital located in Nowshera, Khyber Pakhtunkhwa.
+            It serves as the primary clinical training and teaching hospital for students of the <strong>Department of Allied Health </strong> at Northern University.
+            Equipped with modern medical technology, advanced diagnostic laboratories, and fully functional departments, QHAMC provides a rich, real-world learning
+            environment for students pursuing careers in health sciences.
+        </p>
+        <p class="desc">
+            The hospital offers comprehensive services across various disciplines including General Medicine, Surgery, Pediatrics, Gynecology, Orthopedics, ENT,
+            Radiology, Pathology, and Emergency Medicine. With over 500 beds, highly qualified staff, and a patient-centered approach, QHAMC ensures students
+            are exposed to diverse medical cases and ethical healthcare practices.
+        </p>
+        <p class="desc">
+            During their rotations at QHAMC, students receive hands-on training under the supervision of experienced doctors and clinical staff. This exposure
+            enhances their practical skills, builds confidence, and prepares them to become competent and compassionate healthcare professionals ready
+            to serve the community.
+        </p>
+    </div>
+</div>
+
+
+            <div class="container my-5">
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue" id="main-head">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Eligibility criteria icon - Admission requirements at Northern University">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                                  <p class="desc apply-para apply-para-2">The applicant pursuing admission in BS Anesthesia Technology  must: </p>
+                                    <div class="custom-list">
+                                        <p class="desc apply-para">a.	Complete HSSC/A-levels/Equivalent (12 years of schooling) in Pre-Medical Group with minimum of 50% marks</p>
+                                        <p class="desc apply-para">b.	Age Limit: 14 - 39 years</p>
+                                        <p class="desc apply-para">c.	Later, the admission committee will do scrutiny of the document and will have an interview with candidates. If the committee is satisfied that the applicant’s knowledge of the primary area is sufficient for admission in BS Anesthesia Technology  admission will be granted.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission procedure icon - Step-by-step admission process at Northern University">
+                                <div>
+                                    <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <p class="desc fw-bolder blue" id="apply-head">1. Online</p>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc apply-para">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                    </div>
+
+                                            </div>
+
+                                            <p class="fw-bolder desc blue" id="apply-head">2. Campus Visit</p>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Selection process icon - Final selection criteria for university admission">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Selection</h3>
+                                    <p class="desc apply-para">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                               <!-- <div id="accreditation" class="content mt-3 bottom">
+
+    <div>
+        <h2 class="title blue" id="main-head">Accreditation</h2>
+
+        <p class="desc">
+            The <strong>BS Audiology Technology</strong> degree is accredited by the <strong>Allied Health Professionals Council (AHPC)</strong>.
+        </p>
+       <div class="mt-3 text-center">
+    <img src="assets/img/AHPC.webp" alt="AHPC Logo" style="max-width: 150px;">
+</div>
+    </div>
+</div> -->
+
+        <div id="fee-structure-content" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Fee Structure</h2>
+    <div class="table-responsive">
+        <table class="table table-bordered main-table">
+            <thead>
+                <tr >
+                    <th style="color: #fff !important" >Program</th>
+                    <th style="color: #fff !important" >Semester</th>
+                    <th style="color: #fff !important" >Academic Term</th>
+                    <th style="color: #fff !important" >Tuition Fee</th>
+                    <th style="color: #fff !important" >Admission Fee</th>
+                    <th style="color: #fff !important" >Extracurricular Fee</th>
+                    <th style="color: #fff !important" >Total Payable</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2" class="text-center align-middle">BS Cardiology Technology</td>
+                    <td>1st Semester</td>
+                    <td>Fall 2026</td>
+                    <td>40,500</td>
+                    <td>16,000</td>
+                    <td>1000</td>
+                    <td>57,500</td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="desc"><strong>Note:</strong>
+            <ul style="margin-bottom: 0;">
+                <li>A fee increment of 10–15% may be applied at the beginning of each academic year</li>
+            </ul>
+        </p>
+    </div>
+</div> 
+
+<div id="PLOs" class="content mt-3 bottom">
+    <div class="empty"></div>
+    <h2 class="title blue" id="main-head">Learning Outcomes</h2><br />
+    <p class="desc">Upon successful completion of the BS Cardiology Technology program, graduates will be able to:</p>
+
+    <div>
+        <!-- 1 -->
+        <div>
+            <p><strong class="blue">1. Evaluate Cardiovascular Systems:</strong></p>
+            <p class="desc ms-4">Conduct non-invasive cardiac diagnostic testing, including electrocardiography (ECG/EKG), echocardiography (Echo), and exercise tolerance testing (ETT) to diagnose heart diseases and vascular disorders.</p>
+        </div>
+
+        <!-- 2 -->
+        <div>
+            <p><strong class="blue">2. Design and Assist in Cardiac Interventions:</strong></p>
+            <p class="desc ms-4">Develop and implement technical support plans for cardiac catheterization, monitor intensive cardiac care unit (ICCU) protocols, and assist in specialized cardiovascular treatment modalities.</p>
+        </div>
+
+        <!-- 3 -->
+        <div>
+            <p><strong class="blue">3. Apply Clinical Reasoning in Cardiovascular Sciences:</strong></p>
+            <p class="desc ms-4">Integrate detailed patient case history, real-time physiological data tracking, and evidence-based practice to modify diagnostic approaches and ensure optimal cardiac clinical outcomes.</p>
+        </div>
+
+        <!-- 4 -->
+        <div>
+            <p><strong class="blue">4. Practice Patient-Centered Cardiac Care:</strong></p>
+            <p class="desc ms-4">Educate patients on cardiovascular health, ensure ethical medical practice, maintain safety protocols during stress tests, and collaborate effectively with multi-disciplinary healthcare teams during clinical rotations.</p>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+<div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Academic Advising</h2><br/>
+
+            <p class="desc">
+        Northern University is committed to providing personalised academic advising for students enrolled in the BS Cardiology Technology program. Our dedicated academic advisors support students throughout their academic journey by helping them achieve their educational and professional goals in the field of cardiovascular sciences. Academic advising includes:
+    </p>
+
+            <div class="mb-5">
+        <div>
+            <div>
+                <p><strong>1. Academic Planning:</strong> Advisors assist students in developing well-structured study plans that fulfill degree requirements while ensuring a balanced progression through theoretical and clinical courses.</p>
+            </div>
+
+            <div>
+                <p><strong>2. Career-Oriented Goal Setting:</strong> Advisors help students define academic and career objectives, aligning course selections with future opportunities in cardiac diagnostics, cardiovascular technology, and allied health sciences.</p>
+            </div>
+
+            <div>
+                <p><strong>3. Academic Support and Guidance:</strong> Advisors provide clarification regarding program requirements, clinical training, laboratory work, and emerging technologies used in cardiovascular healthcare.</p>
+            </div>
+
+            <div>
+                <p><strong>4. Progress Monitoring:</strong> Advisors regularly review students' academic performance and clinical progress, providing timely support to overcome challenges and ensure successful program completion.</p>
+            </div>
+
+            <div>
+                <p><strong>5. Professional Development Resources:</strong> Advisors encourage participation in workshops, seminars, research activities, and clinical skill development sessions related to ECG, Echocardiography, Cardiac Catheterization, and Critical Cardiac Care.</p>
+            </div>
+
+            <div>
+                <p><strong>6. Career Guidance:</strong> Advisors provide valuable guidance regarding internships, clinical placements, and career opportunities in hospitals, cardiac care centers, diagnostic laboratories, rehabilitation facilities, and other healthcare organizations.</p>
+            </div>
+        </div>
+    </div>
+        </div>
+        
+        
+        <!-- <div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Academic Advising</h2><br/>
+
+            <p class="desc">Career Opportunities for BS Anesthesia Technology Students BS Anesthesia Technology graduates can pursue careers in:
+            </p>
+
+            <div class="mb-5">
+              <div>
+                <div>
+                  <p class="desc">• Hospitals and Healthcare Systems</p>
+                </div>
+                <div>
+                  <p class="desc">• Operating Rooms (ORs) and Surgical Centers</p>
+                </div>
+                 <div>
+                  <p class="desc">• Ambulatory Surgical Centers (ASCs)</p>
+                </div>
+                <div>
+                  <p class="desc">• Clinics and Physician Offices</p>
+                </div>
+                <div>
+                  <p class="desc">• Research Institutions</p>
+                </div>
+                <div>
+                  <p class="desc">• Healthcare Management</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mb-5">
+              <div>
+                <div>
+                    <p><strong class="strong">Some specific job roles include:</strong></p>
+                </div>
+                <div>
+                  <p class="desc">• Certified Anesthesia Technician (CerAT)</p>
+                </div>
+                <div>
+                  <p class="desc">• Anesthesia Technologist</p>
+                </div>
+                 <div>
+                  <p class="desc">• Operating Room Anesthesia Technician</p>
+                </div>
+                <div>
+                  <p class="desc">• Anesthesia Equipment Specialist</p>
+                </div>
+                <div>
+                  <p class="desc">• Anesthesia Coordinator</p>
+                </div>
+                <div>
+                  <p class="desc">• Pain Management Technician</p>
+                </div>
+                <div>
+                  <p class="desc">• Educator/Instructor in Anesthesia Technology</p>
+                </div>
+              </div>
+            </div>
+        </div> -->
+
+
+
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h2 class="title blue" id="main-head">Facilities</h2>
+                <p class="mt-2 desc">Northern University, Nowshera provides a range of facilities to support students' academic and personal growth, including:</p>
+
+            <div class="mb-5">
+              <div>
+                <div>
+                  <p class="desc">• Science Lab and Anatomy Lab for Allied Health students </p>
+                </div>
+                <div>
+                  <p class="desc">• Well-stocked library and digital resources</p>
+                </div>
+                 <div>
+                  <p class="desc">• Dedicated research labs</p>
+                </div>
+                <div>
+                  <p class="desc">• Transport facility for students (pick and drop service)</p>
+                </div>
+                <div>
+                  <p class="desc">• Hostel facility for both male and female students</p>
+                </div>
+                <div>
+                  <p class="desc">• Sports ground for students to promote physical fitness and teamwork</p>
+                </div>
+                <div>
+                  <p class="desc">• Solar power facility </p>
+                </div>
+                <div>
+                  <p class="desc">• Cafeteria and food court with hygienic and nutritious food options</p>
+                </div>
+                <div>
+                  <p class="desc">• 24/7 security and CCTV surveillance</p>
+                </div>
+              </div>
+            </div>
+        </div>
+
+</div>
+</div>
+<script>
+    (function(){
+    const acc = document.getElementById('accordionArtificialIntelligence');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+        if(expanded){
+            panel.style.maxHeight = panel.scrollHeight + 'px';
+        } else {
+            panel.style.maxHeight = '0px';
+        }
+    }
+
+    function toggleItem(item){
+        const isOpen = item.getAttribute('aria-expanded') === 'true';
+        const btn = item.querySelector('.accordion-button');
+        const panel = item.querySelector('.accordion-collapse');
+
+        if(singleOpen){
+            acc.querySelectorAll('.accordion-item[aria-expanded="true"]').forEach(other=>{
+                if(other !== item){
+                    other.setAttribute('aria-expanded','false');
+                    const b = other.querySelector('.accordion-button');
+                    const p = other.querySelector('.accordion-collapse');
+                    b.setAttribute('aria-expanded','false');
+                    b.classList.add('collapsed'); // Add Bootstrap's collapsed class
+                    setMaxHeight(p,false);
+                }
+            });
+        }
+
+        item.setAttribute('aria-expanded', String(!isOpen));
+        btn.setAttribute('aria-expanded', String(!isOpen));
+        if(!isOpen) {
+            btn.classList.remove('collapsed');
+        } else {
+            btn.classList.add('collapsed');
+        }
+        setMaxHeight(panel, !isOpen);
+    }
+
+    // Initialize the accordion
+    if (acc) {
+        acc.querySelectorAll('.accordion-item').forEach(item=>{
+            const panel = item.querySelector('.accordion-collapse');
+            setMaxHeight(panel, false);
+
+            // Enable keyboard: Enter/Space
+            const btn = item.querySelector('.accordion-button');
+            btn.addEventListener('click', ()=>toggleItem(item));
+            btn.addEventListener('keydown', (e)=>{
+                if(e.key === 'Enter' || e.key === ' '){
+                    e.preventDefault();
+                    toggleItem(item);
+                }
+            });
+        });
+    }
+})();
+</script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#3e4095',
+                'color': 'white'
+            });
+
+
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                     'color': '#3e4095'
+                });
+
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#3e4095',
+                    'color': 'white'
+                });
+
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+
+                return false;
+            });
+        //                 let currentOpenItem = null;
+            document.querySelectorAll('#accordionCardioTech .accordion-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const targetId = this.getAttribute('data-bs-target') || this.getAttribute('data-target');
+                    const collapseElement = document.querySelector(targetId);
+                    
+                    if (!collapseElement) return;
+                    
+                    const isCurrentlyOpen = collapseElement.classList.contains('show');
+                    
+                    // Close all other items and reset button states
+                    document.querySelectorAll('#accordionCardioTech .accordion-button').forEach(btn => {
+                        const btnTarget = btn.getAttribute('data-bs-target') || btn.getAttribute('data-target');
+                        if (btn !== this) {
+                            btn.classList.add('collapsed');
+                            btn.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                    document.querySelectorAll('#accordionCardioTech .accordion-collapse').forEach(item => {
+                        if (item !== collapseElement) {
+                            item.classList.remove('show');
+                        }
+                    });
+                    
+                    // Toggle the clicked item
+                    if (isCurrentlyOpen) {
+                        collapseElement.classList.remove('show');
+                        this.classList.add('collapsed');
+                        this.setAttribute('aria-expanded', 'false');
+                        currentOpenItem = null;
+                    } else {
+                        collapseElement.classList.add('show');
+                        this.classList.remove('collapsed');
+                        this.setAttribute('aria-expanded', 'true');
+                        currentOpenItem = targetId;
+                    }
+                });
+            });
+        });
+    </script>
+<!-- Your custom accordion script -->
+<script>
+(function(){
+    // Get the accordion container
+    const acc = document.getElementById('accordionArtificialIntelligence');
+
+    // Set to true if only one item should be open at a time
+    const singleOpen = true;
+
+    // Function to set max-height for smooth animation
+    function setMaxHeight(panel, expanded){
+        if(expanded){
+            panel.style.maxHeight = panel.scrollHeight + 'px';
+        } else {
+            panel.style.maxHeight = '0px';
+        }
+    }
+
+    // Function to toggle accordion items
+    function toggleItem(item){
+        const isOpen = item.getAttribute('aria-expanded') === 'true';
+        const btn = item.querySelector('.accordion-button');
+        const panel = item.querySelector('.accordion-collapse');
+
+        // If single open mode, close other open items
+        if(singleOpen){
+            acc.querySelectorAll('.accordion-item').forEach(other => {
+                if(other !== item){
+                    const otherBtn = other.querySelector('.accordion-button');
+                    const otherPanel = other.querySelector('.accordion-collapse');
+
+                    if(otherPanel.classList.contains('show')){
+                        otherBtn.classList.add('collapsed');
+                        otherBtn.setAttribute('aria-expanded', 'false');
+                        otherPanel.classList.remove('show');
+                        setMaxHeight(otherPanel, false);
+                    }
+                }
+            });
+        }
+
+        // Toggle current item
+        if(!isOpen) {
+            btn.classList.remove('collapsed');
+            btn.setAttribute('aria-expanded', 'true');
+            panel.classList.add('show');
+            setMaxHeight(panel, true);
+        } else {
+            btn.classList.add('collapsed');
+            btn.setAttribute('aria-expanded', 'false');
+            panel.classList.remove('show');
+            setMaxHeight(panel, false);
+        }
+    }
+
+    // Initialize the accordion
+    if (acc) {
+        // Clean up any unwanted symbols in button text
+        acc.querySelectorAll('.accordion-button').forEach(btn => {
+            const text = btn.textContent.trim();
+            // Remove any ✓ symbols from the text
+            const cleanText = text.replace(/[✓]+/g, '').trim();
+            btn.textContent = cleanText;
+        });
+
+        // Set up click events for each accordion item
+        acc.querySelectorAll('.accordion-item').forEach(item => {
+            const panel = item.querySelector('.accordion-collapse');
+            const btn = item.querySelector('.accordion-button');
+
+            // Initialize all panels as closed
+            setMaxHeight(panel, false);
+
+            // Add click event
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                toggleItem(item);
+            });
+
+            // Add keyboard support
+            btn.addEventListener('keydown', (e) => {
+                if(e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleItem(item);
+                }
+            });
+        });
+    }
+})();
+</script>
+<script>
+document.querySelectorAll(".accordion-button").forEach(btn => {
+
+  btn.addEventListener("click", function () {
+
+    const targetSelector = this.getAttribute("data-target");
+    const target = document.querySelector(targetSelector);
+
+    console.log("Clicked:", targetSelector);
+    console.log("Before:", target.classList.contains("show"));
+
+    // Close all other accordions
+    document.querySelectorAll(".accordion-collapse").forEach(el => {
+      if (el !== target) {
+        el.classList.remove("show");
+      }
+    });
+
+    // Toggle current
+    if (target.classList.contains("show")) {
+      target.classList.remove("show");
+      this.classList.add("collapsed");
+      console.log("Closed");
+    } else {
+      target.classList.add("show");
+      this.classList.remove("collapsed");
+      console.log("Opened");
+    }
+
+    console.log("After:", target.classList.contains("show"));
+  });
+
+});
+</script>
+    </body>
+</html>

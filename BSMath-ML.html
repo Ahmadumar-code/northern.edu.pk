@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active {
+   
+    border-color: transparent;
+}
+
+.main-table {
+        border: 2px solid #3e4095 !important;
+        width: 100%;
+    }
+    .table-bordered td, .table-bordered th {
+        border: 2px solid #3e4095 !important;
+        font-weight: bold;
+        white-space: nowrap; /* Prevents text from breaking awkwardly */
+    }
+    /* Make text wrap for small screens */
+    @media (max-width: 600px) {
+        .table-bordered td, .table-bordered th {
+            white-space: normal;
+        }
+    }
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* h4 {
+            text-align: center;
+        } */
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2,
+        h3 {
+            text-align: center;
+            color: #333;
+        }
+
+        h4 {
+            margin-top: 20px;
+            color: #555;
+        }
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        .blue {
+          color: #3e4095 !important;
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+        }
+
+
+        @media (min-width: 768px) and (max-width: 991px){
+
+            #eng-container {
+                line-height: 1.6;
+                max-width: 700px;
+                margin: 0 auto;
+                padding: 30px;
+                background-color: white;
+            }
+            
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            .content {
+              margin-bottom: -150px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+              font-size: 16px !important;
+              padding: 25px 40px !important;
+              margin-right: 105px !important;
+              margin-top: 50px !important;
+            }
+
+            #main-head {
+                font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 14px !important;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              /* margin-bottom: -150px;
+              margin-left: -46px; */
+              width: 308px;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .fixed-navbar {
+              border-bottom: 2px solid #3e4095;
+              position: fixed;
+              top: 0;
+              left: 0;
+              background-color: white;
+              padding: 10px 20px;
+              z-index: 1000;
+              margin-top: -30px;
+              margin-left: -30px;
+              width: 115% !important;
+            }
+            
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            .admission-head{
+                margin-bottom: -40px;
+            }
+
+            #admin-sub-head {
+              font-size: 20px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+            }
+
+            .apply-para {
+              margin-left: -70px;
+            }
+
+            .apply-para-2 {
+              margin-top: 45px;
+            }
+
+            #admision-form {
+                margin-left: -70px;
+            }
+
+            .fee {
+              margin-top: 30px !important;
+            }
+
+            #text-center{
+                text-align: center;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width:  100%;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width:  100%;
+              margin-bottom: -150px;
+            }
+
+            #margin-bottom{
+                margin-bottom: 30px;
+            }
+
+             #margin-top{
+                margin-top: 30px;
+            }
+        }   
+        
+        
+        @media (max-width: 400px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 335px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 330px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width: 380px) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 17px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            .table-colored-row {
+              background-color: #3e4095;
+              color: #fff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+        
+            .table-col {
+              font-size: 14px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 327px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0px;
+              width: 318px;
+              margin-bottom: -150px;
+            }
+        }  
+
+        @media (max-width:  100%) {
+            #main-head {
+              font-size: 22px !important;
+            }
+
+            #admin-sub-head {
+              font-size: 16px !important;
+            }
+
+            #apply-head {
+              margin-top: 40px;
+              margin-left: -70px;
+              font-size: 16px !important;
+            }
+
+            #degree-desc {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: 0;
+              width: 312px;
+            }
+
+            .content {
+              padding: 20px;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              color: black;
+              margin-top: 25px;
+              margin-left: -11px;
+              width: 310px;
+              margin-bottom: -150px;
+            }
+
+            .main-table{
+                width: 300px !important;
+            }
+        } 
+
+        @media (max-width: 448px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 105px !important;
+        margin-top: 30px !important;
+      }
+    }  
+
+    @media (max-width: 400px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 90px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 80px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+    @media (max-width:  100%) {
+      .apply-now-btn {
+        font-size: 16px !important;
+        padding: 25px 40px !important;
+        margin-right: 75px !important;
+        margin-top: 30px !important;
+      }
+    }
+
+        .carreer li{
+            list-style-type: disc !important;
+            color: #333333 !important;
+        }
+
+        .carreer-2 li{
+            list-style-type: disc !important;
+            color: #333333 !important;
+            margin-left: 20px;
+        }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #3e4095;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+</head>
+<body class="container-fluid">
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <body class="tab-pane fade show active" role="tabpanel">
+        <div class="row"  id="bs-eng-row">
+            <div class="col-lg-8 mt-4">
+                <!--<h3>Software Engineering</h3>-->
+                <img src="assets1/images/BSCSML.webp" alt="BS Mathematics with specialization in Machine Learning - Northern University">
+
+            </div>
+            <div class="col-lg-4 mt-4">
+                <div class="info-table programs-info-table">
+                    <ul class="info-table-list">
+                        <li class="list-group-item" id="program-list" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="hod-message">HoD Message</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fee-structure-content">Fee Structure</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="4-year-timetable">4 Year Plan</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" id="program-list" type="button" data-target="fyp-research">FYP & Research</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-12 mt-3 bottom">
+            
+            <div id="degree-desc" class="content">
+                <div class="empty"></div>
+                <h1 class="title" id="main-head">Degree Description</h1>
+                <p class="desc">The Bachelor of Science (Hons) in Mathematics Specialization in Machine Learning program is a four-year undergraduate degree designed to provide students with a strong foundation in mathematics and its application to Machine Learning. This program offers a comprehensive curriculum combining mathematical theory and practical machine learning skills.
+                </p>
+                <br/>
+            </div>
+            <div class="container my-5">
+                <div id="hod-message" class="content" class="content mt-3 bottom">
+                    <div class="empty"></div>
+                    <h2 class="title blue" id="main-head">HoD Message</h2><br />
+
+                    <p class="desc">Welcome to the Department of Mathematics at Northern University</p>
+
+                    <div>
+                        <p class="desc">Where innovation meets inspiration, the Department of Mathematics at Northern University is committed to excellence in education, groundbreaking research, and fostering intellectual curiosity. Whether you're just beginning your mathematical journey or pursuing advanced studies, our programs are designed to challenge, inspire, and prepare you for success in a rapidly evolving world.
+                        </p><br>
+
+                        <p class="desc"><strong class="blue">Why Choose Mathematics at Northern University?</strong></p>
+
+                        <ul class="carreer">
+                            <li><p class="desc">Our programs combine rigorous theoretical foundations with practical, real-world applications. With a blend of cutting-edge courses and hands-on learning, we equip students with the analytical and problem-solving skills needed in diverse industries.</p></li>
+
+                            <li><p class="desc">Our faculty are internationally recognized for their contributions to mathematics, engaging in pioneering research across fields like pure and applied mathematics, statistics, and computational mathematics.
+                            </p></li>
+
+                            <li><p class="desc">Provide plate-form through signing MOUs with leading degree awarding institutes of HEC recognized institutions.</p></li>
+
+                            <li><p class="desc">Our students and research scholars contributed in numerous international exchange programs, prestigious internships, and global conferences.</p></li>
+                        </ul>
+                         <br>
+                        <p class="desc"><strong class="blue">Research Areas of Excellence</strong></p>
+                        <p class="desc">Our department is know as a hub for innovative research, bridging theories and their applications. Key areas of expertise include:</p>
+
+                        <ul class="carreer">
+                            <li><p class="desc">Algebra, Number Theory, and Topology</p></li>
+                            <li><p class="desc">Geometry and Mathematical Modeling</p></li>
+                            <li><p class="desc">Computational Mathematics and Data Science</p></li>
+                            <li> <p class="desc">Applied Mathematics in Engineering and Machine Learning</p></li>
+                            <li><p class="desc">Machine Learning and Cyber Security </p></li>
+                            <li><p class="desc">Fluid Mechanics</p></li>
+                            <li><p class="desc">Thermodynamics</p></li>
+                        </ul>
+                        <br>
+
+                        <p class="desc"><strong class="blue">Student-Centered Opportunities</strong></p>
+                        <p class="desc">At Northern University, we go beyond the classroom to empower our students. Our vibrant community offers opportunities to, compete in national and international mathematics competitions, collaborate on impactful research projects, and Pursue internships and career paths in academia, technology, finance, and beyond.</p><br>
+
+                        <p class="desc"><strong class="blue">Join Our Dynamic Community</strong></p>
+                        <p class="desc">Discover a world of possibilities with the Department of Mathematics at Northern University! Whether you're a future student, researcher, or collaborator, we provide a platform for personal and professional growth. With a passion for innovation and excellence, we’re here to help you shape your future in mathematics.</p>
+                        <p class="desc">Explore our programs, connect with our faculty, and join a legacy of mathematical excellence. Your journey begins here.</p>
+                    </div>
+                </div>
+                <div id="procedure" class="content  mt-3 bottom">
+                    <div class="empty"></div>
+                    <div class="row">
+                        <div class="col-sm-12 text-left">
+                            <h2 class="title blue" id="main-head">Admission Requirements</h2>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/AdmissionRequirements.svg" id="AdmissionIcon" alt="Eligibility criteria icon - Admission requirements at Northern University">
+                                <div>
+                                  <h3 class="text-start fs-5 blue">Eligibility Criteria</h3>
+                                    <p class="desc apply-para apply-para-2">Candidates seeking admission to the BS (Hons) Mathematics Specialization in Machine Learning program must meet the following eligibility criteria:</p>
+
+                                    <div class="custom-list">
+
+                                      <p class="desc apply-para"><strong class="blue">1.	Intermediate with Mathematics:  </strong> Candidates must have completed their intermediate education with Mathematics as a compulsory subject.</p>
+
+                                      <p class="desc apply-para"><strong class="blue">2.	Minimum Marks:  </strong>Candidates must have secured a minimum of 45% marks in aggregate in their intermediate examination.</p>
+
+                                      <p class="desc apply-para">For candidates with foreign qualifications, the equivalence and percentage of marks will be determined by the Inter Board Committee of Chairmen (IBCC) or the relevant authority.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-5">
+                                <img src="assets/img/icon/ADMISSION FORM.svg" id="AdmissionIcon" alt="Admission procedure icon - Step-by-step admission process at Northern University">
+                                <div>
+                                    <h3 class="text-start fs-5 blue" id="admin-sub-head">Procedure for Admission</h3>
+                                    <div class="order-list">
+                                        <h4 class="desc fw-bolder blue" id="apply-head">1. Online</h4>
+                                            <div class="unordered-list">
+                                                <p class="desc apply-para" id="margin-bottom">Individuals interested in joining Northern University can apply online by clicking on the following link:</p>
+                                                <a id="admision-form" href="https://forms.gle/dFNEHSPhTbrQgkEY8">Admission Portal</a>
+                                                <p class="desc apply-para">Following documents will be required in soft to apply online:</p>
+                                                    <div class="desc-list">
+                                                        <p class="desc apply-para">•	Picture</p>
+                                                        <p class="desc apply-para">•	CNIC/B-Form</p>
+                                                        <p class="desc apply-para">•	Matric Result Card</p>
+                                                        <p class="desc apply-para">•	Intermediate Result Card</p>
+                                                    </div>
+                                                
+                                            </div>
+                                        
+                                            <h4 class="fw-bolder desc blue" id="apply-head">2. Campus Visit</h4>
+                                            <p class="desc apply-para">Individuals interested in joining Northern University can begin by visiting our office to obtain an application form. Once the form is filled out, they can either submit it in person or post it to us along with the required documents. </p>
+                                            <p class="desc apply-para">After submitting the application, they will need to wait for further communication from us. This could involve receiving a call from our admission team or being included in the merit list. Upon acceptance, successful candidates will be officially enrolled in our institution. They will then be provided with a fee challan, which must be submitted by a specified deadline to secure their position. Failure to meet this deadline may result in the cancellation of their enrollment and a seat will be offered to the next candidate on the waiting list.</p>
+                                        
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <img src="assets/img/icon/Merit-List.svg" id="AdmissionIcon" alt="Selection process icon - Final selection criteria for university admission">
+                                <div>
+                                    <h3 class="text-start fs-5 blue">Selection</h3>
+                                  <p class="desc apply-para apply-para-2">All admission for undergraduate and graduate student shall be regulated and recommended by the Admission Committee, after compiling a merit list based on the grade/marks obtained in previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+         <div id="credit-hours" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Degree Requirements</h2>
+            <table class="table table-bordered main-table">
+                <thead>
+                    <tr class="table-colored-row">
+                        <th class="table-col">Areas</th>
+                        <th class="table-col">Credit Hours</th>
+                        <th class="table-col">Courses</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td class="table-col">Major</td>
+                        <td class="table-col">72</td>
+                        <td class="table-col">24</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Interdisciplinary/Allied courses</td>
+                        <td class="table-col">12</td>
+                        <td class="table-col">3</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">General education courses</td>
+                        <td class="table-col">32</td>
+                        <td class="table-col">13</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Elective Core Courses Minor</td>
+                        <td class="table-col">12</td>
+                        <td class="table-col">4</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Capstone project</td>
+                        <td class="table-col">03</td>
+                        <td class="table-col">1</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Field Experience / Internship</td>
+                        <td class="table-col">03</td>
+                        <td class="table-col">1</td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="table-col">Total</td>
+                        <td class="table-col"><strong>134</strong></td>
+                        <td class="table-col"><strong>46</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+         </div>
+
+         <div id="fee-structure-content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Fee Structure</h2>
+            <p class="desc" style="color: #3e4095;">Fees Payable at the Time of Admission:</p>
+        
+            <!-- Responsive Table Wrapper -->
+            <div class="table-responsive">
+                <table class="table table-bordered main-table">
+                    <tbody>
+                        <tr class="table-row">
+                            <td class="table-col">Admission Fee </td>
+                            <td class="table-col">10,000/-</td>
+                        </tr>
+                        <tr class="table-row">
+                            <td class="table-col">Tuition Fee Per Semester</td>
+                            <td class="table-col">30,250/-</td>
+                        </tr>
+                       
+                    </tbody>
+                </table>
+                <p class="desc"><strong>Note:</strong> A fee increment of 10–15% will be applied at the beginning of each semester</p>
+            </div>
+        </div>
+
+         <div id="PLOs" class="content" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Learning Outcomes</h2><br />
+            <div>
+                
+              <p class="desc">The BS (Hons) in Mathematics Specialization in Machine Learning program is designed to achieve the following learning outcomes:</p>
+
+              <p class="desc mt-4"><strong>Mathematical Expertise : </strong></p>
+              <p class="desc">Develop a solid foundation in core mathematical concepts, including calculus, algebra, statistics, and optimization.</p>
+
+              <p class="desc mt-4"><strong>Machine Learning Proficiency : </strong></p>
+              <p class="desc">Gain theoretical and practical knowledge in machine learning methods, such as neural networks, pattern recognition, and computer vision.</p>
+
+              <p class="desc mt-4"><strong>Analytical Problem Solving : </strong></p>
+              <p class="desc">Utilize mathematical modelling and computational tools to analyze and solve real-world problems in data science and artificial intelligence.</p>
+
+              <p class="desc mt-4"><strong>Research Skills : </strong></p>
+              <p class="desc">Acquire the ability to conduct independent research and contribute to advancements in machine learning and related fields.</p>
+
+              <p class="desc mt-4"><strong>Interdisciplinary Integration : </strong></p>
+              <p class="desc">Enhance interdisciplinary skills by applying mathematics to emerging fields such as artificial intelligence, computer vision, and robotics.</p>
+
+              <p class="desc mt-4"><strong>Capstone Experience : </strong></p>
+              <p class="desc">Demonstrate a comprehensive understanding of machine learning applications through a capstone project showcasing practical and innovative solutions.</p>
+              
+              <p class="desc mt-4"><strong>Ethical and Social Responsibility : </strong></p>
+              <p class="desc">Develop an understanding of ethical considerations and the societal impacts of machine learning technologies.</p>
+            </div>
+         </div>
+
+
+
+         <div id="4-year-timetable" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">4 Year Plan</h2><br/>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 1</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 1</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>1</td>
+                    <td>SMT-101</td>
+                    <td></td>
+                    <td>Calculus and Analytical Geometry </td>
+                    <td>Core </td>
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>ECS-121</td>
+                    <td></td>
+                    <td>Programming Fundamentals</td>
+                    <td>IND</td>    
+                    <td>4(3-3)</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>ECS-101</td>
+                    <td></td>
+                    <td>Application of Information & Communication Technologies</td>
+                    <td>GER</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>HEN-111</td>
+                    <td></td>
+                    <td>Functional English </td>
+                    <td>GER</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>ECS-111</td>
+                    <td></td>
+                    <td>Quantitative Reasoning – 1 (Discrete Structures)</td>
+                    <td>GER</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>ECS-112</td>
+                    <td></td>
+                    <td>Quantitative Reasoning – 2 (Exploring Quantitative Skills)</td>
+                    <td>GER</td>    
+                    <td>3 (3-0) </td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>19(17-6)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 1</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 2</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>2</td>
+                    <td>SMT-102</td>
+                    <td></td>
+                    <td>Linear Algebra</td>
+                    <td>Core</td>
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>SMT-103</td>
+                    <td></td>
+                    <td>Mathematical Methods</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>SMT-112</td>
+                    <td>SMT-111</td>
+                    <td>Multivariable Calculus</td>
+                    <td>Core</td>    
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>SMT-115</td>
+                    <td></td>
+                    <td>Complex Analysis</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>ECS-122</td>
+                    <td>ECS-121</td>
+                    <td>Object-Oriented Programming</td>
+                    <td>IND</td>    
+                    <td>4(3-3)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>16(14-6)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 2</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 3</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>3</td>
+                    <td>SMT-203</td>
+                    <td></td>
+                    <td>Differential Equation</td>
+                    <td>Core</td>
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>SMT-209</td>
+                    <td></td>
+                    <td>Real Analysis</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>HEN-212</td>
+                    <td>HEN-111</td>
+                    <td>Expository Writing </td>
+                    <td>GER </td>    
+                    <td>3 (3-0)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>ECS-xxx</td>
+                    <td></td>
+                    <td>Machine Learning Fundamentals</td>
+                    <td>IND</td>    
+                    <td>4(3-3)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>ECS-254</td>
+                    <td></td>
+                    <td>Natural Sciences (Applied Physics) </td>
+                    <td>GER</td>    
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>SMT-310</td>
+                    <td></td>
+                    <td>Probability and Statistics</td>
+                    <td>Core</td>    
+                    <td>3 (2-3)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>19(16-9)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 2</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 4</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>4</td>
+                    <td>SMT-202</td>
+                    <td></td>
+                    <td>Computational Methods</td>
+                    <td>Core</td>
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>SMT-205</td>
+                    <td></td>
+                    <td>Differential Geometry</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>SMT-206</td>
+                    <td></td>
+                    <td>Game theory</td>
+                    <td>Core </td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>SMT-207</td>
+                    <td></td>
+                    <td>Number Theory</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>SMT-208</td>
+                    <td></td>
+                    <td>Partial Differential Equations</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>HGE-211</td>
+                    <td></td>
+                    <td>Islamic Studies</td>
+                    <td>GER</td>    
+                    <td>2 (2-0) </td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>17(16-3)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 3</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 5</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>5</td>
+                    <td>SMT-301</td>
+                    <td></td>
+                    <td>Graph theory</td>
+                    <td>Core</td>
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>SMT-308</td>
+                    <td></td>
+                    <td>Rings and Fields</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>SMT-303</td>
+                    <td></td>
+                    <td>Introduction to Group Theory</td>
+                    <td>Core </td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>SMT-304</td>
+                    <td></td>
+                    <td>Mathematical Models in Data Science/Machine Learning</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>SMT-305</td>
+                    <td></td>
+                    <td>Numerical Analysis</td>
+                    <td>Core</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>AMG-302</td>
+                    <td></td>
+                    <td>Social Sciences (Example: Introduction to Management)</td>
+                    <td>GER</td>    
+                    <td>2 (2-0) </td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>17(16-3)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 3</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 6</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>6</td>
+                    <td>SMT-302</td>
+                    <td></td>
+                    <td>Introduction to Fluid Mechanics</td>
+                    <td>Core</td>
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>SMT-306</td>
+                    <td></td>
+                    <td>Optimization Theory</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>SMT-309</td>
+                    <td></td>
+                    <td>Special Functions</td>
+                    <td>Core </td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>SMT-317</td>
+                    <td></td>
+                    <td>Topological Space</td>
+                    <td>Core</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>ECS-xxx</td>
+                    <td></td>
+                    <td>Research Methods in Machine Learning</td>
+                    <td>ELE</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>SMT-311</td>
+                    <td></td>
+                    <td>Vector Calculus</td>
+                    <td>GER</td>    
+                    <td>3(3-0)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>18(17-3)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 4</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 7</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>7</td>
+                    <td>SMT-401</td>
+                    <td></td>
+                    <td>Stochastic Processes</td>
+                    <td>Core</td>
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>HGE-423</td>
+                    <td></td>
+                    <td>Entrepreneurship</td>
+                    <td>GRE</td>    
+                    <td>2(2-0)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>ECS-xxx</td>
+                    <td></td>
+                    <td>Computer Vision</td>
+                    <td>ELE</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>ECS-xxx</td>
+                    <td></td>
+                    <td>Pattern Classification and Recognition</td>
+                    <td>ELE</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>HED-401</td>
+                    <td></td>
+                    <td>Pedagogical skill in Mathematics</td>
+                    <td>FE</td>    
+                    <td>3(0-9)</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>HPS-112</td>
+                    <td></td>
+                    <td>Pakistan Studies</td>
+                    <td>GER</td>    
+                    <td>2(2-0)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>16(10-18)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Year 4</td> 
+                </tr>
+                <tr>
+                  <td id="colspan" style="border: none;" colspan="7" class="text-center semester">Semester 8</td> 
+                </tr>
+                <tr class="table-head">
+                    <td>#</td>
+                    <td>Code</td>
+                    <td>Pre-Reqs</td>
+                    <td>Course Title</td>
+                    <td>Domain</td>
+                    <td>Credit Hours</td>
+                </tr>
+                    <tbody class="table-body text-center">
+                       <tr>
+                    <td>8</td>
+                    <td>HGE-421</td>
+                    <td></td>
+                    <td>Ideology and Constitution of Pakistan</td>
+                    <td>GRE</td>
+                    <td>2(2-0)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>HGE-431</td>
+                    <td></td>
+                    <td>Arts & Humanities (Professional Practices)</td>
+                    <td>GRE</td>    
+                    <td>2(2-0)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>HGE-422</td>
+                    <td></td>
+                    <td>Civics and Community Engagement</td>
+                    <td>GRE </td>    
+                    <td>2(2-0)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>ECS-xxx</td>
+                    <td></td>
+                    <td>Artificial Neural Networks & Deep Learning</td>
+                    <td>ELE</td>    
+                    <td>3(2-3)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>SMT-499</td>
+                    <td></td>
+                    <td>Project in Machine Learning</td>
+                    <td>CP</td>    
+                    <td>3(0-9)</td>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                    <td><strong>12(8-12)</strong></td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+
+       
+        <div id="advisors-career" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">Advisors and Career</h2><br/>
+            <div class="mb-5">
+              <div>
+                <p class="desc"><strong>Advisors </strong></p>
+                <p>Students will have access to experienced faculty members specializing in mathematics, machine learning, and interdisciplinary domains. Advisors will provide:</p>
+
+                <ul class="carreer">
+                    <li><p class="desc">Personalized academic and research guidance.</p></li>
+                    <li><p class="desc">Support for internships and career planning.</p></li>
+                    <li><p class="desc">Mentorship for advanced studies and research in mathematics or artificial intelligence.</p></li>
+                </ul>
+                <br>
+
+
+                <p class="desc"><strong>Career Prospects</strong></p>
+                <p class="desc mb-3">Graduates of this program will be well-positioned for roles such as:</p>
+
+                <p class="desc mt-4"><span class="blue"><b>1. Machine Learning Engineers : </b></span></p>
+                <p class="desc">Building and deploying machine learning models.</p>
+
+                <p class="desc mt-4"><span class="blue"><b>2. Data Scientists : </b></span></p>
+                <p class="desc">Analyzing complex datasets and deriving actionable insights.</p>
+
+                <p class="desc mt-4"><span class="blue"><b>3. AI Specialists : </b></span></p>
+                <p class="desc">Working on cutting-edge artificial intelligence technologies.</p>
+
+                <p class="desc mt-4"><span class="blue"><b>4. Operations Research Analysts : </b></span></p>
+                <p class="desc">Optimizing organizational processes using mathematical tools.</p>
+
+                <p class="desc mt-4"><span class="blue"><b>5. Software Developers : </b></span></p>
+                <p class="desc">Designing and implementing software solutions with integrated AI.</p>
+
+                <p class="desc mt-4"><span class="blue"><b>6. Academia and Research : </b></span></p>
+                <p class="desc">Pursuing advanced degrees or academic roles in applied mathematics and AI.</p>
+
+                <p class="desc mt-3">Industries hiring graduates include tech companies, financial services, healthcare, robotics, and more.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="facilities" class="content mt-3 bottom">
+            <div class="empty"></div>
+                <h1 class="title" id="main-head">Facilities</h1>
+            <p class="mt-2 desc">Students in the program will benefit from state-of-the-art facilities, including:</p>
+
+            <p class="desc mt-4"><span class="blue"><b>Dedicated Labs : </b></span><br></p>
+            <p class="desc">0.	Machine Learning Lab equipped with high-performance computing systems and software like TensorFlow, PyTorch, and MATLAB<br>
+            1.	Data Science Lab for hands-on experience in big data analysis and visualization.</p>
+        
+            <p class="desc mt-4"><span class="blue"><b>Library Resources : </b></span></p>
+            <p class="desc">Access to an extensive collection of books, journals, and research papers in mathematics, artificial intelligence, and allied disciplines.</p>
+
+            <p class="desc mt-4"><span class="blue"><b>Collaborative Spaces : </b></span></p>
+            <p class="desc">Modern classrooms and collaboration spaces designed to foster teamwork and innovation.</p>
+
+            <p class="desc mt-4"><span class="blue"><b>Online Learning Platforms : </b></span></p>
+            <p class="desc">Subscriptions to online resources like Coursera, edX, and research databases.</p>
+
+            <p class="desc mt-4"><span class="blue"><b>Seminars and Workshops : </b></span></p>
+            <p class="desc">Regularly conducted by leading industry professionals and researchers.</p>
+
+            <p class="desc mt-4"><span class="blue"><b>Capstone Project Support : </b></span></p>
+            <p class="desc">Dedicated support for final-year projects, including funding opportunities and collaboration with industry partners.</p>
+
+        </div>
+
+        <div id="fyp-research" class="content mt-3 bottom">
+            <div class="empty"></div>
+            <h2 class="title blue" id="main-head">FYP & Research</h2><br>
+
+            <p><strong>Capstone Project:</strong></p>
+
+            <p class="desc">The program requires students to undertake a final semester capstone project in machine learning, comprising:</p><br>
+
+            <p class="desc"><strong>Project in Machine Learning (3 credit hours): </strong>A comprehensive, hands-on project focused on problem identification, literature review, methodology development, implementation, testing, and presentation of a functional machine learning solution. This capstone project enables students to apply their knowledge to real-world challenges.</p>
+
+            
+            <br>
+
+            <p><strong>Research Opportunities:</strong></p>
+            <p class="desc">Students will engage in research-driven courses like "Research Methods in Machine Learning" to prepare for independent studies. Areas of research include:</p>
+
+            <ul class="carreer-2">
+                <li><p class="desc">Development of efficient algorithms for neural networks.</p></li>
+                <li><p class="desc">Applications of machine learning in healthcare, robotics, and finance.</p></li>
+                <li><p class="desc">Exploration of optimization techniques for large-scale data problems.</p></li>
+            </ul>
+
+            <p class="desc mt-3">Research collaborations with industry and academic partners will provide opportunities for internships, publications, and potential patents.</p>
+        </div>
+</div>
+</div>
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn(100);
+        }
+    
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut(100);
+        }
+    
+        $(document).ready(function() {
+            // showLoader();
+            // Hide all content initially
+            $(".content").hide();
+    
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            // hideLoader();
+    
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#3e4095',
+                'color': 'white'
+            });
+    
+            $("ul li").click(function() {
+                var targetId = $(this).data("target");
+    
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                     'color': '#3e4095'
+                });
+    
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#3e4095',
+                    'color': 'white'
+                });
+    
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+    
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+    
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function() {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top -150
+                    }, {
+                        duration: 100, // Adjusted duration
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+    
+                return false;
+            });
+        });
+    </script>
+    </body>
+</html>
